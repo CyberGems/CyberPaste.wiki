@@ -10,7 +10,7 @@ General questions about CyberPaste features, configuration, and troubleshooting.
 CyberPaste is a free, open-source clipboard history manager for Windows. It stores everything you copy — text, code, images, files, URLs — in a local SQLite database, allowing you to recall any clip at any time.
 
 ### Is CyberPaste free?
-Yes. CyberPaste is completely free and open source under the GPLv3 license. There are no paid features, ads, or tracking. You can help keep it free [here](https://github.com/CyberGems/CyberPaste#-donate).
+Yes. CyberPaste is completely free and open source under the GPLv3 license. There are no paid features, ads, or tracking. You can help keep it free [here](https://github.com/CyberGems/CyberPaste#%EF%B8%8F-donate).
 
 ### What Windows versions are supported?
 Windows 10 (64-bit) or later, including Windows 11.
@@ -146,4 +146,4 @@ Open an issue on [GitHub Issues](https://github.com/CyberGems/CyberPaste/issues)
 UI strings are in JSON files under `frontend/src/i18n/locales/`. Submit a PR with your translation.
 
 ### How can I donate?
-See the [Donate section](https://github.com/CyberGems/CyberPaste#-donate) on the main README.
+See the [Donate section](https://github.com/CyberGems/CyberPaste#%EF%B8%8F-donate) on the main README.
