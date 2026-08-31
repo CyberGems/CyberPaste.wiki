@@ -24,6 +24,7 @@ CyberPaste provides extensive configuration options accessible through the multi
 |---|---|
 | **Theme** | Dark, Light, CyberPaste (neon), System |
 | **Mica effect** | Mica, Mica-Alt, or None |
+| **Acrylic blur** | Frosted glass background blur |
 | **Round corners** | Window corner rounding radius |
 | **Title bar animation** | Animated title bar effects |
 

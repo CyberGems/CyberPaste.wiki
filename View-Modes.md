@@ -23,6 +23,13 @@ Each card displays:
 - **Clip number** — Sequential capture number
 - **Pin indicator** — Visual badge for pinned clips
 
+### Hover Peek
+Hover over a card to see a large preview without opening the clip:
+- **Images** — Full-size image preview with metadata (dimensions, file size)
+- **Text** — Up to 4000 characters of content
+- **Positioning** — Centers on the card, clamped to viewport bounds
+- **Dismiss** — Move mouse away or press Escape to close
+
 ### Grid Settings
 | Setting | Description |
 |---|---|
@@ -54,6 +61,7 @@ Compact Mode provides a high-density list for maximum clip visibility.
 - **Row height** — Configurable compact row height
 - **Hover peek** — Hover over a clip to see full preview
 - **Auto-height** — Row height adjusts to content
+- **Image peek** — Image clips show a thumbnail preview on hover
 
 ### Folder Navigation
 Two folder navigation styles:
@@ -90,6 +98,12 @@ Each row displays:
 
 ### Keyboard Shortcut
 Press `Ctrl+M` to toggle between Full and Compact modes.
+
+### Morph Transition
+Switching between views uses a smooth morph animation:
+- No background flash during transition
+- Animated loader indicates the view is changing
+- Preserves scroll position and selection
 
 ### Mode Persistence
 - Last used mode is remembered per window
