@@ -16,4 +16,4 @@
 
 ---
 
-[Changelog](https://github.com/CyberGems/CyberPaste/releases) · [Donate](https://github.com/CyberGems/CyberPaste#-donate) · [GitHub](https://github.com/CyberGems/CyberPaste)
+[Changelog](https://github.com/CyberGems/CyberPaste/releases) · [Donate](https://github.com/CyberGems/CyberPaste#%EF%B8%8F-donate) · [GitHub](https://github.com/CyberGems/CyberPaste)
