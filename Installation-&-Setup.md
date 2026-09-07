@@ -10,7 +10,7 @@ This guide covers installing CyberPaste, building from source, and keeping it up
 |---|---|
 | **OS** | Windows 10 (64-bit) or later |
 | **Architecture** | x64 |
-| **WebView2** | Required — installed automatically if missing |
+| **WebView2** | Required — the installer bootstraps it automatically; the portable build requires it already present |
 | **Runtime** | None (Tauri bundles all other dependencies) |
 | **Disk space** | ~50 MB |
 | **RAM** | 2 GB |
@@ -31,9 +31,18 @@ winget install CyberGems.CyberPaste
 3. Follow the setup wizard
 4. Launch CyberPaste
 
-> Release notes include **SHA256 checksums** so you can verify the downloaded installer.
+### Portable
+1. Download the latest `CyberPaste_<version>_x64-portable.zip` from [Releases](https://github.com/CyberGems/CyberPaste/releases/latest)
+2. Extract to a writable folder
+3. Run `CyberPaste.exe`
 
-> ⚠️ There is no portable distribution — releases ship the NSIS setup only.
+**Portable vs installed:**
+- Shares the same user data and settings as the installed build — deleting the portable folder does **not** delete your clipboard history
+- Does not register Windows autostart and does not auto-update (to update: close CyberPaste, download the next ZIP, replace the executable)
+- Do not run the portable and installed builds at the same time — they share the same clipboard monitor, global shortcut, tray integration, and profile
+- WebView2 must already be available on the system (it is not bundled)
+
+> Release notes include **SHA256 checksums** so you can verify the downloaded installer or portable ZIP.
 
 ---
 
@@ -110,6 +119,8 @@ CyberPaste ships signed updates through the Tauri updater plugin.
 ### Manual Update
 1. Open **About** (title-bar menu or window branding) → **Check Now**
 2. Or: download the latest NSIS setup from [Releases](https://github.com/CyberGems/CyberPaste/releases/latest) and run it
+
+> ℹ️ **Portable builds** do not check for or install updates automatically — download the next portable ZIP, close CyberPaste, and replace the executable.
 
 ---
 
