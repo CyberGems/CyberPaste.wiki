@@ -94,7 +94,7 @@ CyberPaste provides extensive configuration options accessible through the multi
 ### AI
 | Setting | Description |
 |---|---|
-| **Provider** | OpenAI, DeepSeek, Ollama, Groq, OpenRouter, Custom |
+| **Provider** | OpenAI, DeepSeek, Kimi, Gemini, Grok, Custom |
 | **API key** | Provider API key |
 | **Model** | Model name |
 | **Base URL** | Custom API endpoint |
