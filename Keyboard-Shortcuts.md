@@ -10,8 +10,8 @@ These work from any application:
 
 | Shortcut | Action | Configurable |
 |---|---|---|
-| **Ctrl+Shift+V** | Toggle clipboard window | Yes |
-| **Ctrl+M** | Toggle Full/Compact view | Yes |
+| **Ctrl+Shift+V** | Toggle clipboard window | Yes (Settings → Hotkeys) |
+| **Ctrl+M** | Toggle Full/Compact view | Yes (Settings → Hotkeys) |
 
 ---
 
@@ -21,13 +21,14 @@ Navigate clips within the clipboard window:
 
 | Shortcut | Action |
 |---|---|
-| **↑ ↓ ← →** | Navigate clips in grid or list |
+| **↑ ↓** | Navigate clips (list direction) |
+| **← →** | Move between cards (Full mode) or switch folders (Compact mode) |
+| **Ctrl+← / Ctrl+→** | Switch folders (Full mode) |
 | **Enter** | Paste selected clip |
-| **Space** | Open detail panel / preview |
-| **PageUp** | Scroll up one page |
-| **PageDown** | Scroll down one page |
-| **Home** | Jump to first clip |
-| **End** | Jump to last clip |
+| **Ctrl+Enter** | Copy selected clip as plain text (no paste) |
+| **Shift+Enter** | Open full-screen preview of selected clip |
+| **PageUp / PageDown** | Scroll up/down one page |
+| **Home / End** | Jump to first / last clip |
 
 ---
 
@@ -37,12 +38,29 @@ Perform actions on selected clips:
 
 | Shortcut | Action |
 |---|---|
-| **Ctrl+C** | Copy selected clip to clipboard |
-| **Ctrl+F** | Focus search input |
-| **Ctrl+A** | Select all visible clips (bulk mode) |
-| **P** | Pin / unpin selected clip |
+| **Space** | Open the selected clip's action menu (arrows + Enter to choose) |
+| **I** | Toggle the clip detail panel |
+| **Ctrl+P** | Pin / unpin selected clip |
 | **Delete** | Delete selected clip |
-| **Escape** | Clear search / close modal / exit bulk mode |
+| **Ctrl+Z** | Undo delete |
+| **Ctrl+A** | Select all clips (bulk mode) |
+| **Ctrl+F** | Focus search input |
+| **Ctrl+1 … Ctrl+9** | Paste clip #N directly (Compact mode) |
+| **Shift+F10 / Context Menu key** | Open the selected clip's context menu |
+| **Escape** | Clear search / close modal / close window |
+
+> ℹ️ The title bar cycles these hints in the HUD: `Ctrl+F`, `Enter`, `Del`, `Ctrl+P`, `I`, `Esc`.
+
+---
+
+## Search
+
+| Shortcut | Action |
+|---|---|
+| **Ctrl+F** | Focus search box |
+| **Any typing** | Type-to-search (a printable key activates and fills the search) |
+| **Ctrl+Backspace** | Clear search (while search is focused) |
+| **Escape** | Clear search query, then close |
 
 ---
 
@@ -53,7 +71,7 @@ Adjust the view and zoom:
 | Shortcut | Action |
 |---|---|
 | **Ctrl+M** | Toggle Full / Compact mode |
-| **Ctrl+Wheel** | Adjust grid zoom (Full mode) |
+| **Ctrl+Wheel** | Adjust grid zoom in Full mode (0.6× – 1.75×) |
 
 ---
 
@@ -70,20 +88,9 @@ When editing a clip:
 
 ---
 
-## Search
-
-| Shortcut | Action |
-|---|---|
-| **Ctrl+F** | Focus search box |
-| **Escape** | Clear search query |
-| **Any typing** | Auto-search (if enabled) |
-
----
-
 ## Customizing Hotkeys
 
-### Main Hotkey
-The main window hotkey can be changed:
+Both global hotkeys can be changed:
 1. Go to Settings → Hotkeys
 2. Click the hotkey field
 3. Press your desired key combination
@@ -96,20 +103,6 @@ The main window hotkey can be changed:
 
 ---
 
-## Single-Key Shortcuts
-
-These work when the clipboard window is focused and search is not active:
-
-| Key | Action |
-|---|---|
-| **P** | Pin/unpin |
-| **Delete** | Delete |
-| **Enter** | Paste |
-| **Space** | Preview |
-| **Escape** | Close/cancel |
-
----
-
 ## Modifier Behaviors
 
 | Modifier | Effect |
@@ -118,3 +111,14 @@ These work when the clipboard window is focused and search is not active:
 | **Shift+Click** | Range select |
 | **Ctrl+Wheel** | Zoom (Full mode) |
 | **Ctrl+A** | Select all |
+
+---
+
+## Window Menus
+
+Not keyboard shortcuts, but related quick access:
+
+| Menu | Items |
+|---|---|
+| **Title-bar menu (⋯)** | Clear History (with confirmation), documentation, wiki, changelog, GitHub, About |
+| **Clip context menu** | Paste, copy, edit, pin, **move to top/bottom**, move to folder, AI actions, delete |
