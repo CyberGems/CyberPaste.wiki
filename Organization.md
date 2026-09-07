@@ -1,6 +1,6 @@
 # Organization
 
-CyberPaste provides powerful organization tools to manage your clipboard history: folders, favorites, pinning, and bulk management.
+CyberPaste provides organization tools to manage your clipboard history: folders, pinning, bulk management, and flexible sorting.
 
 ---
 
@@ -14,46 +14,37 @@ CyberPaste provides powerful organization tools to manage your clipboard history
 ### Managing Folders
 | Action | Description |
 |---|---|
-| **Rename** | Right-click folder → Rename |
-| **Delete** | Right-click folder → Delete |
-| **Move position** | Drag to reorder in list |
+| **Rename** | Folder context menu → Rename |
+| **Delete** | Folder context menu → Delete |
+| **Reorder** | Drag folders within the list (drop before/after another folder) |
 
 ### Assigning Clips to Folders
 - **Drag & drop** — Drag clips onto a folder
 - **Context menu** — Right-click clip → Move to folder
-- **Bulk assign** — Select multiple clips → Move to folder
+- **Bulk move** — Select multiple clips → Move to folder
 
 ### Folder Navigation
 - Click a folder to filter clips to that folder
-- "All Clips" shows everything regardless of folder
+- **Main Clipboard** shows everything regardless of folder
 - Folder counts show number of clips per folder
-
-### Edge Auto-Scrolling
-When dragging a clip toward the edge of the list:
-- The list auto-scrolls in the drag direction
-- Allows dropping into folders at the top/bottom of the list
 
 ---
 
-## Favorites & Pinning
+## Pinning Clips
 
-### Pinning Clips
 Pinned clips stay at the top of the list for quick access:
-- Press `P` to pin/unpin selected clip
-- Right-click → Pin/Unpin
+- Press `Ctrl+P` to pin/unpin the selected clip
+- Right-click clip → Pin/Unpin
 - Pinned clips show a pin badge
+- The newest clip cannot be pinned (it is already at the top)
 
 ### Pin Behavior
 - Pinned clips always appear first in the list
-- Pinned clips are never auto-deleted
-- Pinned clips are visible in all folders
-- Sort order: pinned first, then by recency
+- Pinned clips are never auto-deleted by retention limits
+- Sort order: pinned clips first, then the rest by recency
+- **Move to top** in Main Clipboard with an unpinned clip also copies it back to the live clipboard
 
-### Favorites
-Mark clips as favorites for quick filtering:
-- Right-click → Add to favorites
-- Filter to show only favorites
-- Favorites are separate from pinning
+> ℹ️ CyberPaste does not have a separate "favorites" feature — pinning is the way to keep clips at hand.
 
 ---
 
@@ -69,19 +60,14 @@ Select multiple clips for bulk operations:
 | **Ctrl+A** | Select all visible clips |
 
 ### Bulk Actions
-Once multiple clips are selected:
-| Action | Description |
-|---|---|
-| **Delete** | Remove all selected clips |
-| **Move to folder** | Assign all to a folder |
-| **Pin/Unpin** | Toggle pin on all selected |
-| **Copy** | Copy all selected to clipboard |
+The bulk action bar appears with the selection count ("N clips selected"):
 
-### Bulk Action Bar
-When in bulk mode, an action bar appears with:
-- Selection count ("N clips selected")
-- Action buttons (Delete, Move, Pin, Copy)
-- Cancel button to exit bulk mode
+| Action | Full Mode | Compact Mode |
+|---|---|---|
+| **Move to folder** | ✅ | ✅ |
+| **Delete** | ✅ | ✅ |
+| **Copy** | — | ✅ |
+| **Cancel / exit bulk mode** | ✅ | ✅ |
 
 ---
 
@@ -89,26 +75,24 @@ When in bulk mode, an action bar appears with:
 
 ### Context Menu
 Right-click any clip for actions:
+
 | Action | Description |
 |---|---|
-| **Paste** | Paste clip into active application |
-| **Copy** | Copy clip back to clipboard |
-| **Edit** | Open clip in editor |
-| **Pin/Unpin** | Toggle pin status |
+| **View** | Open the preview modal (image clips) |
+| **Open full viewer** | Open the image in the full viewer (image clips) |
+| **Extract text (OCR)** | Run local OCR on an image clip |
+| **Open external viewer** | Open an image in your configured external editor |
+| **Edit** | Open the clip in the editor |
+| **Copy** | Copy clip back to the clipboard |
+| **Copy as plain text** | Copy without rich formatting |
+| **Pin / Unpin** | Toggle pin status |
+| **Move to top / Move to bottom** | Promote the clip to either end of the list |
 | **Move to folder** | Assign to a folder |
-| **Open in viewer** | Open image in full viewer |
-| **Open URL** | Open link in browser |
-| **Open containing folder** | Show file in Explorer |
-| **AI Actions** | Summarize, translate, etc. |
-| **Delete** | Remove clip from history |
+| **AI Actions** | Summarize, Translate, Explain Code, Fix Grammar (submenu) |
+| **Delete** | Remove the clip from history |
 
 ### Detail Panel
-Press `Space` or click to open the detail panel:
-- Full content preview
-- Metadata (source, time, size, type)
-- Edit button
-- AI actions
-- Copy/Paste buttons
+Press `I` to toggle the clip detail sidebar, with full content preview, metadata, edit and copy actions.
 
 ### Edit Clip
 Open the editor to modify clip content:
@@ -121,21 +105,20 @@ Open the editor to modify clip content:
 
 ## Clip Numbering
 
-Optional sequential numbering of clips:
-- Each clip gets a capture number
-- Numbers displayed on clip cards/rows
-- Helps with quick reference ("paste clip #42")
-- Configurable: enable/disable numbering
+Clips can show a sequential number on cards/rows. Configurable in Settings → Appearance:
+- **Positional** — The clip's position in the list (1 is the newest)
+- **Countdown** — Numbering from the history limit down
+- The numbers also drive `Ctrl+1 … Ctrl+9` quick paste in Compact mode
 
 ---
 
 ## Sorting
 
 ### Default Sort
-Clips are sorted by capture time (newest first).
+Clips are sorted by an explicit order (top to bottom), falling back to capture time (newest first).
 
 ### With Pinned Clips
-Pinned clips always appear at the top, then by recency.
+Pinned clips always appear at the top, then the rest by recency.
 
 ### Folder View
 Within a folder, clips are sorted by the same rules.
