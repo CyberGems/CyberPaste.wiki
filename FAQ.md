@@ -64,18 +64,18 @@ Yes. Search is case-insensitive by default.
 ## AI Assistant
 
 ### What AI providers are supported?
-- OpenAI (GPT-4, GPT-4o, GPT-3.5)
+- OpenAI
 - DeepSeek
-- Groq
-- OpenRouter
-- Ollama (local)
-- Any OpenAI-compatible API
+- Kimi (Moonshot AI)
+- Gemini
+- Grok (xAI)
+- Custom — any OpenAI-compatible endpoint (local Ollama, Meta Muse Spark, …)
 
 ### Is my data sent to the AI provider?
 Only the selected clip content is sent. No history or metadata is included.
 
 ### Can I use AI offline?
-Yes, if you use Ollama or another local AI provider.
+Yes — select the Custom provider and point it at a local endpoint such as Ollama (`http://localhost:11434/v1`).
 
 ### Can I customize AI prompts?
 Yes. Each action's prompt template can be edited in Settings → AI.

@@ -41,19 +41,25 @@ Create your own AI actions with:
 
 ## Supported Providers
 
-### Cloud Providers
-| Provider | Description |
-|---|---|
-| **OpenAI** | GPT-4, GPT-4o, GPT-3.5-turbo |
-| **DeepSeek** | DeepSeek chat models |
-| **Groq** | Fast inference with open models |
-| **OpenRouter** | Access to multiple model providers |
+### Built-in Providers
+Selecting a provider auto-fills its base URL and default model — you only add your API key. Any other model from the same provider can be typed into the model field.
 
-### Self-Hosted / Local
-| Provider | Description |
-|---|---|
-| **Ollama** | Run models locally (Llama, Mistral, etc.) |
-| **Custom** | Any OpenAI-compatible API endpoint |
+| Provider | Default Base URL | Default Model |
+|---|---|---|
+| **OpenAI** | `https://api.openai.com/v1` | `gpt-5.6-luna` |
+| **DeepSeek** | `https://api.deepseek.com` | `deepseek-v4-flash` |
+| **Kimi** (Moonshot AI) | `https://api.moonshot.ai/v1` | `kimi-k2.6` |
+| **Gemini** | `https://generativelanguage.googleapis.com/v1beta/openai` | `gemini-3.5-flash` |
+| **Grok** (xAI) | `https://api.x.ai/v1` | `grok-4.6` |
+
+### Custom Provider
+CyberPaste talks to every provider through the OpenAI Chat Completions format (`POST {base_url}/chat/completions`), so anything speaking that protocol works:
+
+| Endpoint | Base URL | Model |
+|---|---|---|
+| **Ollama** (local, fully offline) | `http://localhost:11434/v1` | Any pulled model (e.g., `llama3`) |
+| **Meta Muse Spark** | `https://api.meta.ai/v1` | `muse-spark-1.3` |
+| **Any OpenAI-compatible API** | Your endpoint URL | Your model name |
 
 ### Provider Configuration
 | Setting | Description |
@@ -116,5 +122,5 @@ After processing, the result dialog shows:
 When using AI:
 - Clip content is sent to the configured API provider
 - No data is sent anywhere else
-- For maximum privacy, use a local Ollama instance
+- For maximum privacy, use a local Ollama instance (Custom provider → `http://localhost:11434/v1`)
 - API keys are stored locally only
