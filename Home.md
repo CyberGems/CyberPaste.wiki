@@ -49,3 +49,20 @@ Here you can learn about the functions and detailed usage of CyberPaste.
 ### Reference
 - [FAQ](FAQ) — Frequently asked questions
 - [Changelog](https://github.com/CyberGems/CyberPaste/releases) — Release history
+
+---
+
+## What's New
+
+### v1.20.0 (2026-09-07)
+- **AI Settings** — New **Meta (Muse Spark)** provider, prompt editor with rename/reset and descriptions, themed tooltips, and improved bidirectional translation defaults
+- **Window menus** — More menus across the main and image viewer windows; window branding opens **About** directly
+- **Navigation** — `Space` opens the selected clip's action menu; clips can be **moved to top/bottom** of the live list
+- **Clear History** — Available directly from the title-bar menu; the history limit now correctly counts pinned items
+
+### v1.19.x (2026-09-06)
+- **Title-bar update button** — A collapsible pill appears when a new version is available, in sync with About and the tray LED
+- **Help menus** — Documentation, wiki, changelog, GitHub, and About from both the title bar and the tray
+- **Autostart fix** — Windows autostart now works when installed under `Program Files`
+
+See the full [Changelog](https://github.com/CyberGems/CyberPaste/releases) for every version.
