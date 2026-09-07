@@ -23,10 +23,12 @@ Here you can learn about the functions and detailed usage of CyberPaste.
 
 ## Getting Started
 
-1. Install via `winget install CyberGems.CyberPaste` or download from [Releases](https://github.com/CyberGems/CyberPaste/releases/latest)
+1. Download the latest installer from [Releases](https://github.com/CyberGems/CyberPaste/releases/latest)
 2. Copy anything — CyberPaste captures it automatically
 3. Press `Ctrl+Shift+V` to open the clipboard window
 4. Search, click, or navigate to paste any previous clip
+
+> **WinGet status:** WinGet support is planned but the `CyberGems.CyberPaste` package has not yet been published in the official WinGet community source. The `winget install CyberGems.CyberPaste` command will not work until that publication is complete.
 
 ---
 

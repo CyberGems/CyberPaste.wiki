@@ -19,11 +19,15 @@ This guide covers installing CyberPaste, building from source, and keeping it up
 
 ## Installation Methods
 
-### winget (Recommended)
+### WinGet (Coming soon)
+
+WinGet support is planned, but `CyberGems.CyberPaste` has not yet been published in the official WinGet community source. The following command is therefore **not available yet**:
 
 ```powershell
 winget install CyberGems.CyberPaste
 ```
+
+Until the package is published, use the NSIS installer or portable ZIP below. This section will be updated when the official package identifier is available.
 
 ### Installer (NSIS)
 1. Download the latest `*-setup.exe` installer from [Releases](https://github.com/CyberGems/CyberPaste/releases/latest)
