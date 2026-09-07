@@ -51,6 +51,7 @@ Selecting a provider auto-fills its base URL and default model — you only add 
 | **Kimi** (Moonshot AI) | `https://api.moonshot.ai/v1` | `kimi-k2.6` |
 | **Gemini** | `https://generativelanguage.googleapis.com/v1beta/openai` | `gemini-3.5-flash` |
 | **Grok** (xAI) | `https://api.x.ai/v1` | `grok-4.6` |
+| **Meta** (Muse Spark) | `https://api.meta.ai/v1` | `muse-spark-1.3` |
 
 ### Custom Provider
 CyberPaste talks to every provider through the OpenAI Chat Completions format (`POST {base_url}/chat/completions`), so anything speaking that protocol works:
@@ -58,7 +59,6 @@ CyberPaste talks to every provider through the OpenAI Chat Completions format (`
 | Endpoint | Base URL | Model |
 |---|---|---|
 | **Ollama** (local, fully offline) | `http://localhost:11434/v1` | Any pulled model (e.g., `llama3`) |
-| **Meta Muse Spark** | `https://api.meta.ai/v1` | `muse-spark-1.3` |
 | **Any OpenAI-compatible API** | Your endpoint URL | Your model name |
 
 ### Provider Configuration

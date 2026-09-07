@@ -69,7 +69,8 @@ Yes. Search is case-insensitive by default.
 - Kimi (Moonshot AI)
 - Gemini
 - Grok (xAI)
-- Custom — any OpenAI-compatible endpoint (local Ollama, Meta Muse Spark, …)
+- Meta (Muse Spark)
+- Custom — any OpenAI-compatible endpoint (local Ollama, …)
 
 ### Is my data sent to the AI provider?
 Only the selected clip content is sent. No history or metadata is included.
