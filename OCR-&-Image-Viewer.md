@@ -1,97 +1,74 @@
 # OCR & Image Viewer
 
-CyberPaste includes a full-screen image viewer with OCR text extraction, allowing you to view clipboard images and extract text from them.
+CyberPaste includes a full-screen image viewer with local OCR text extraction, allowing you to view clipboard images and pull text out of them without leaving the app.
 
 ---
 
 ## Image Viewer
 
 ### Opening the Viewer
-- Double-click an image clip
-- Right-click image → **Open in viewer**
-- Click the viewer icon on image clip cards
+- Right-click an image clip → **View** (preview modal) or **Open full viewer** (full-screen window)
+- **Extract text (OCR)** from the same context menu opens the viewer with the OCR drawer
 
 ### Viewer Features
 | Feature | Description |
 |---|---|
-| **Full-screen display** | Image fills the window |
-| **Zoom** | Mouse wheel or buttons to zoom in/out |
+| **Zoom** | Mouse wheel or buttons, 5% – 800% |
 | **Pan** | Click and drag when zoomed in |
-| **Fit to window** | Auto-scale to fit |
-| **Actual size** | 1:1 pixel mapping |
-| **Rotate** | Rotate image 90° |
-| **Copy** | Copy image to clipboard |
-| **Save** | Export image to file |
+| **Fit to window** | Auto-fits the image when opened |
+| **Actual size** | Double-click toggles between fit and 1:1 |
+| **Copy** | Copy the image back to the clipboard |
+| **OCR drawer** | In-viewer panel with the extracted text (copy / close) |
+| **Window memory** | Size, position and maximized state are remembered |
+| **Title-bar menu** | Full window menu (since v1.20) |
 
-### Viewer Settings
-| Setting | Description |
-|---|---|
-| **Window width** | Default viewer width |
-| **Window height** | Default viewer height |
-| **Editor path** | External editor for advanced editing |
+> ℹ️ The viewer does not rotate or export images to files — for that, use an external editor.
+
+### External Editor
+Configure an external image editor:
+1. Go to Settings → General
+2. Set **Image editor path** to your preferred editor
+3. Right-click an image clip → **Open external viewer**
 
 ---
 
 ## OCR Text Extraction
 
 ### How OCR Works
-1. Open an image clip in the viewer
-2. Click the **OCR** button
-3. CyberPaste uses Windows Media OCR API
-4. Text extraction runs locally on your machine
-5. Results appear in the OCR Result modal
+1. Right-click an image clip → **Extract text (OCR)** (or open the OCR drawer from the viewer)
+2. CyberPaste uses the Windows.Media.Ocr API — fully local, nothing leaves your machine
+3. The image is preprocessed and upscaled before recognition for better accuracy
+4. Text is reconstructed with layout awareness (line grouping and indentation estimation)
+5. Results appear in the viewer's OCR drawer and can be opened as an editable result dialog
+
+### Smart Post-Processing
+- **Indent estimation** — Median character width is used to convert pixel indents into spaces
+- **Spanish diacritics correction** — Common missing-accent patterns are fixed automatically
+
+### OCR Result Dialog
+- Extracted text in an editable text box
+- **Copy** button
+- **Save to clip** button (creates a new text clip)
+- **Auto-copy** toggle (persisted per installation; on by default)
+
+> ℹ️ The dialog does not show detected language or confidence scores.
 
 ### Supported Languages
-Windows Media OCR supports:
-- English, Spanish, French, German, Italian, Portuguese
-- Chinese (Simplified and Traditional), Japanese, Korean
-- Russian, Arabic, Dutch, Polish, Swedish
-- And more (based on Windows language packs)
-
-### OCR Result Modal
-After extraction, the modal displays:
-- Extracted text in an editable text box
-- Detected language
-- Confidence indicator
-- **Copy** button
-- **Save to clip** button (creates new text clip)
+Windows Media OCR works with the languages installed on your system:
+- CyberPaste requests your chosen language and falls back to the user profile languages
+- Coverage depends on your Windows language packs
 
 ### OCR Tips
-1. **High resolution** — Larger images give better results
+1. **High resolution** — Larger images give better results (upscaling is applied automatically)
 2. **Good contrast** — Dark text on light background works best
 3. **Straight orientation** — Avoid skewed or rotated text
-4. **Clean background** — Remove noise behind text
 
 ---
 
-## Image Formats
+## Image Storage
 
-### Supported Formats
-| Format | Support |
-|---|---|
-| **PNG** | Full support (lossless) |
-| **JPEG** | Full support |
-| **BMP** | Full support |
-| **GIF** | Static frames |
-| **TIFF** | Supported via Windows Imaging |
-
-### Image Capture
-Images are captured from the clipboard in the highest available resolution:
-- PNG preferred for lossless quality
-- DPI information preserved
-- Color profile retained
-
----
-
-## External Editor
-
-Configure an external image editor for advanced editing:
-1. Go to Settings → General
-2. Set **Image editor path** to your preferred editor
-3. The viewer will open images in that editor
-
-Supported editors:
-- Paint.NET
-- Photoshop
-- GIMP
-- Any editor with command-line open support
+### Capture
+Images are captured from the clipboard:
+- Full image bytes stored in the SQLite database
+- Thumbnails generated for the grid
+- Full files persisted under `%APPDATA%\CyberPaste\images` and cleaned up when clips are pruned
