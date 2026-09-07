@@ -14,43 +14,38 @@ Plain text clips are stored with full formatting preservation. The engine detect
 
 ### Code
 Code clips are automatically detected and rendered with syntax highlighting:
-- Language auto-detection based on content patterns
-- Syntax highlighting via syntect engine
+- Language from the clip metadata (e.g. source file extension) or an explicit parameter
+- Syntax highlighting via the syntect engine
 - Language badge displayed on clip card
-- Support for 100+ programming languages
 
 ### HTML
-HTML-formatted clipboard content is preserved:
-- Rich text formatting (bold, italic, lists, tables)
-- Hyperlinks preserved
-- Source HTML accessible for editing
+HTML-formatted clipboard content is preserved — but only when it adds real value:
+- Browsers place both `text/plain` and `text/html` on the clipboard; CyberPaste prefers the plain text
+- HTML is only classified as an HTML clip when it contains structural rich elements (tables, images, iframes) or when no plain text was provided
+- This keeps web copies clean instead of storing DOM wrappers
 
 ### RTF
-Rich Text Format content from word processors and editors:
-- Formatting preserved (fonts, colors, alignment)
-- Converted to plain text for search indexing
-- Original RTF data retained
+Rich Text Format content is detected and cleaned:
+- RTF tags are stripped to extract the plain text
+- Trivial/noise RTF bodies (e.g. only font tables) are skipped
 
 ### Images
 Clipboard images are captured and stored:
-- High-resolution preservation
-- PNG and JPEG formats supported
+- Full image bytes stored in the database; files on disk under `%APPDATA%\CyberPaste\images`
+- Thumbnail generation for fast grids
 - OCR text extraction available
 - Full-screen image viewer with zoom
 
 ### URLs
 Web links are automatically detected and categorized:
 - URL detection via pattern matching
-- Domain extraction for display
-- Quick-open in browser action
-- Favicon display on clip card
+- Quick paste action
 
 ### Files
 File paths from copy operations in Explorer:
-- Full path preservation
-- File name and extension display
-- Quick-open containing folder
-- File type icon display
+- Captured via `CF_HDROP` (checked before text, since Explorer sets both)
+- JSON list of all paths with a `file_count` in metadata
+- Preview shows the first file name (e.g. `report.docx (+3 más)`)
 
 ---
 
@@ -60,28 +55,25 @@ File paths from copy operations in Explorer:
 | Method | Description |
 |---|---|
 | **Copy (Ctrl+C)** | Standard clipboard copy detection |
-| **Cut (Ctrl+X)** | Cut operation detection via global keyboard hook |
-| **Shift+Delete** | Alternative cut detection |
-| **Manual paste** | Paste from CyberPaste itself |
+| **Cut (Ctrl+X)** | Detected by a global keyboard hook (600 ms window) |
+| **Cut (Shift+Delete)** | Alternative cut detection via the same hook |
 
 ### Duplicate Detection
-When the same content is copied consecutively:
-- A duplicate toast notification appears
-- The existing clip's timestamp is refreshed
+When the same content is copied again:
+- The content is hashed (SHA-256) and matched against existing clips
+- A duplicate toast notification appears (configurable)
 - No duplicate entry is created
-- Configurable: show/hide duplicate notifications
 
 ### Ghost Clip Filtering
 Ghost clips are empty or minimal clipboard events:
 - Option to ignore clips with no meaningful content
 - Filters out single-character or whitespace-only clips
-- Configurable via `ignore_ghost_clips` setting
+- Configurable via the `ignore_ghost_clips` setting
 
 ### Smart Monitoring
-- **Process-aware**: Identifies which application the clip came from
-- **Timestamp precision**: Millisecond-accurate capture time
-- **Content hashing**: SHA-256 hash for duplicate detection
-- **Size tracking**: Tracks content size for storage management
+- **Process-aware**: Identifies which application the clip came from (name + icon)
+- **Content hashing**: SHA-256 for duplicate detection
+- **Cut awareness**: Cut events mark the source app so captures can be labeled
 
 ---
 
@@ -90,29 +82,34 @@ Ghost clips are empty or minimal clipboard events:
 Each clip stores:
 | Field | Description |
 |---|---|
-| `id` | Unique UUID identifier |
-| `content` | Text content (for search/indexing) |
-| `content_type` | Type classification (text/code/html/rtf/image/url/file) |
-| `preview` | Short preview text for display |
-| `source_app` | Source application name |
-| `source_path` | Source executable path |
-| `created_at` | Capture timestamp |
-| `size_bytes` | Content size in bytes |
-| `is_pinned` | Pin status |
-| `is_favorite` | Favorite status |
+| `id` | Numeric primary key |
+| `uuid` | Unique identifier |
+| `clip_type` | Type classification (text/code/html/rtf/image/url/file) |
+| `content` | Full content (text bytes, image bytes, or JSON file list) |
+| `text_preview` | Short preview text used for display and search |
+| `content_hash` | SHA-256 hash for duplicate detection |
 | `folder_id` | Assigned folder (if any) |
-| `ocr_text` | OCR-extracted text (for images) |
-| `syntax_language` | Detected programming language (for code) |
+| `is_deleted` | Soft-delete flag |
+| `is_thumbnail` | Whether `content` holds a thumbnail |
+| `source_app` | Source application name |
+| `source_icon` | Source application icon |
+| `metadata` | JSON metadata (file paths, image dimensions, language hints…) |
+| `sort_order` | Explicit ordering (used by move to top/bottom) |
+| `is_pinned` | Pin status |
+| `created_at` | Capture timestamp |
+| `last_accessed` | Last access timestamp |
+
+> OCR results and code language are not stored as columns — OCR "Save to clip" creates a new text clip, and code language lives in metadata.
 
 ---
 
-## Search Indexing
+## Search
 
-All clips are indexed for instant full-text search:
-- SQLite FTS5 (Full-Text Search) for fast queries
-- Indexes: content, preview, OCR text, source app
-- Real-time results as you type
-- Live counters per content type
+Search is a paginated SQL query against the local database:
+- Case-insensitive `LIKE` matching over `text_preview` and `content`
+- Server-side type filtering in Full mode (client-side in Compact mode)
+- Paginated results (limit/offset) with lazy, preview-only loading for large content
+- Virtual scrolling in the UI for smooth lists
 
 ---
 
@@ -128,7 +125,7 @@ All clips are indexed for instant full-text search:
 When limits are reached:
 - Oldest non-pinned clips are deleted first
 - Pinned clips are never auto-deleted
-- Configurable retention period (days or unlimited)
+- Deleted images are removed from disk and orphaned files cleaned up
 
 ---
 
@@ -136,11 +133,9 @@ When limits are reached:
 
 ### SQLite Configuration
 - **Location:** `%APPDATA%\CyberPaste\cyber_paste.db`
-- **Mode:** WAL (Write-Ahead Logging) for performance
+- **Format:** Standard SQLite file via sqlx (no encryption at rest)
 - **Indexes:** Optimized for search and filtering
-- **Backup:** Manual export/import supported
 
 ### Performance
-- Sub-millisecond search on 10,000+ clips
-- Lazy loading for large content
+- Paginated queries with preview-only loading for large content
 - Virtual scrolling for smooth UI
