@@ -10,7 +10,8 @@ This guide covers installing CyberPaste, building from source, and keeping it up
 |---|---|
 | **OS** | Windows 10 (64-bit) or later |
 | **Architecture** | x64 |
-| **Runtime** | None (Tauri bundles all dependencies) |
+| **WebView2** | Required — installed automatically if missing |
+| **Runtime** | None (Tauri bundles all other dependencies) |
 | **Disk space** | ~50 MB |
 | **RAM** | 2 GB |
 
@@ -24,16 +25,15 @@ This guide covers installing CyberPaste, building from source, and keeping it up
 winget install CyberGems.CyberPaste
 ```
 
-### Installer
-1. Download the latest `.msi` installer from [Releases](https://github.com/CyberGems/CyberPaste/releases/latest)
-2. Run the installer
+### Installer (NSIS)
+1. Download the latest `*-setup.exe` installer from [Releases](https://github.com/CyberGems/CyberPaste/releases/latest)
+2. Run the installer — the setup lets you choose a **per-user** or **per-machine (Program Files)** install
 3. Follow the setup wizard
 4. Launch CyberPaste
 
-### Portable
-1. Download the portable zip from releases
-2. Extract to any folder
-3. Run `CyberPaste.exe`
+> Release notes include **SHA256 checksums** so you can verify the downloaded installer.
+
+> ⚠️ There is no portable distribution — releases ship the NSIS setup only.
 
 ---
 
@@ -42,9 +42,9 @@ winget install CyberGems.CyberPaste
 ### Prerequisites
 | Tool | Version |
 |---|---|
-| **Node.js** | 18+ |
+| **Node.js** | 18+ (CI uses Node 20) |
 | **Rust** | 1.77+ |
-| **pnpm** | Latest |
+| **npm** | Ships with Node.js |
 
 ### Setup
 
@@ -54,21 +54,21 @@ git clone https://github.com/CyberGems/CyberPaste.git
 cd CyberPaste
 
 # Install dependencies
-pnpm install
+npm install
 
 # Run in development mode
-pnpm tauri dev
+npm run tauri dev
 ```
 
 ### Build for Production
 
 ```powershell
-pnpm tauri build
+npm run tauri build
 ```
 
 The built installer will be in:
 ```
-src-tauri/target/release/bundle/nsis/
+src-tauri/target/release/bundle/nsis/CyberPaste_<version>_x64-setup.exe
 ```
 
 ---
@@ -82,28 +82,34 @@ CyberPaste can launch automatically when you sign in:
 - Or: Windows Settings → Apps → Startup → Toggle CyberPaste
 
 ### How It Works
-CyberPaste registers itself in the Windows startup via the Tauri autostart plugin.
+CyberPaste registers itself in the Windows startup via the Tauri autostart plugin, writing an entry under `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`.
+
+> Since **v1.19.1**, the Run entry is written with a **quoted executable path**, fixing autostart when CyberPaste is installed under `C:\Program Files\...` (previously the unquoted path with spaces never launched, even with the toggle ON).
 
 ---
 
 ## Auto-Update
 
+CyberPaste ships signed updates through the Tauri updater plugin.
+
 ### How It Works
-1. CyberPaste periodically checks GitHub Releases for new versions
-2. When an update is available, a toast notification appears
-3. Click **Download** to get the update
-4. The installer launches when download completes
-5. CyberPaste restarts with the new version
+1. When **Auto-check updates** is enabled, CyberPaste checks the update feed (`latest.json` on GitHub Releases) at startup
+2. When an update is available you are notified in three places:
+   - A toast notification
+   - A collapsible **update pill** in the window title bar (since v1.19.0)
+   - The **About** window, with a **Check Now** control
+3. Open the update modal and click **Download**
+4. The update is downloaded and its **signature is verified** before install
+5. CyberPaste relaunches with the new version
 
 ### Update Settings
 | Setting | Description |
 |---|---|
-| **Check for updates** | Enable/disable automatic checking |
-| **Auto-check on startup** | Check when app launches |
+| **Auto-check updates** | Check for new versions on startup (About window toggle) |
 
 ### Manual Update
-1. Go to Settings → General → **Check for Updates**
-2. Or: Download the latest installer from releases
+1. Open **About** (title-bar menu or window branding) → **Check Now**
+2. Or: download the latest NSIS setup from [Releases](https://github.com/CyberGems/CyberPaste/releases/latest) and run it
 
 ---
 
@@ -113,11 +119,11 @@ CyberPaste registers itself in the Windows startup via the Tauri autostart plugi
 | Data | Location |
 |---|---|
 | **Database** | `%APPDATA%\CyberPaste\cyber_paste.db` |
-| **Settings** | `%APPDATA%\CyberPaste\settings.json` |
-| **Logs** | `%APPDATA%\CyberPaste\logs\` |
+| **Images** | `%APPDATA%\CyberPaste\images\` |
+| **Settings** | `%APPDATA%\me.cybergems.cyberpaste\settings.json` |
+| **Logs** (release builds) | `%LOCALAPPDATA%\me.cybergems.cyberpaste\logs\` |
 
-### Portable Mode
-In portable mode, all data is stored in the application folder.
+> ℹ️ The database and images live under `CyberPaste`; the settings file and logs use the app identifier `me.cybergems.cyberpaste` (Tauri's app data/log directories). In debug builds, logs go to stdout/webview instead of files.
 
 ---
 
@@ -130,9 +136,13 @@ In portable mode, all data is stored in the application folder.
 ### What Gets Removed
 - Program files
 - Start Menu shortcuts
-- Auto-start entry
 
 ### What Is Kept
-- Database and settings (in `%APPDATA%\CyberPaste`)
+- Database and images (`%APPDATA%\CyberPaste`)
+- Settings (`%APPDATA%\me.cybergems.cyberpaste`)
 
-> ⚠️ To remove all data, manually delete `%APPDATA%\CyberPaste` after uninstalling.
+### Auto-Start Entry
+- If you disable **Start with Windows** in Settings before uninstalling, the Run entry is removed cleanly
+- If the toggle was ON, the entry under `HKCU\Software\Microsoft\Windows\CurrentVersion\Run` may remain — remove it manually (or re-run the old app, toggle OFF, uninstall)
+
+> ⚠️ To remove all data, manually delete `%APPDATA%\CyberPaste` and `%APPDATA%\me.cybergems.cyberpaste` after uninstalling.
