@@ -1,41 +1,46 @@
-# AI Assistant
+# AI Actions
 
-CyberPaste includes an AI assistant that can process your clipboard content with smart actions like summarizing, translating, explaining code, and fixing grammar. It works with any OpenAI-compatible API provider.
+CyberPaste includes AI-powered actions that process your clipboard content — summarizing, translating, explaining code, and fixing grammar. They work with any OpenAI-compatible API provider.
 
 ---
 
 ## Overview
 
-The AI assistant processes clip content through customizable prompts:
+The AI actions process clip content through customizable prompts:
 - Right-click any clip → **AI Actions** → Choose action
 - Or use the detail panel AI buttons
-- Results appear in a dialog with copy option
+- Results appear in a dialog with a copy option
 
 ### Workflow
-1. Select a clip (text or code)
+1. Select a clip (text, code, URL — or HTML/RTF, which are stripped to plain text)
 2. Open AI actions (right-click or detail panel)
 3. Choose an action (Summarize, Translate, etc.)
 4. AI processes the content
 5. View result in dialog
-6. Copy result or replace original clip
+6. Copy the result
+
+> ℹ️ An API key is required. Images are not supported — AI works on text content only.
+
+> ℹ️ The last result of each action is cached in the clip's metadata (`ai_summary`, `ai_translation`, `ai_explanation`, `ai_grammar_fix`).
 
 ---
 
 ## Smart Actions
 
-### Default Actions
-| Action | Description |
+### Built-in Actions
+| Action | Default Prompt |
 |---|---|
-| **Summarize** | Condense long text into key points |
-| **Translate** | Translate text to another language |
-| **Explain Code** | Explain what code does in plain language |
-| **Fix Grammar** | Correct grammar and spelling errors |
+| **Summarize** | "Summarize this content concisely." |
+| **Translate** | Bidirectional: Spanish ↔ English; any other language is translated to English |
+| **Explain Code** | "Explain this code snippet." |
+| **Fix Grammar** | "Fix grammar and spelling." |
 
-### Custom Actions
-Create your own AI actions with:
-- Custom name (displayed in menu)
-- Custom prompt template
-- Independent provider settings
+### Customization
+Each of the four actions can be customized:
+- **Custom display name** (shown in menus; defaults to the localized label)
+- **Custom prompt** (used as the system prompt)
+
+> ℹ️ You cannot create new actions beyond these four, and there are no per-action provider settings — the provider is global (Settings → AI).
 
 ---
 
@@ -81,16 +86,15 @@ CyberPaste talks to every provider through the OpenAI Chat Completions format (`
 5. For custom providers, enter base URL
 
 ### Custom Prompts
-Each action uses a prompt template:
+Each action uses a prompt that is sent as the **system prompt**; the clip content is always sent as the user message:
 - Default prompts are pre-configured
-- Edit prompts to customize behavior
-- Use `{content}` placeholder for clip content
-- Use `{language}` for target language (translate)
+- Edit prompts in Settings → AI (Enter confirms each field)
+- The v1.20 prompt editor adds rename/reset controls and descriptions for every field, with truthful default placeholders
 
 ### Example Custom Prompt
+Since the clip content arrives as the user message, your prompt just describes what to do with it:
 ```
-Summarize the following text in 3 bullet points:
-{content}
+Summarize the following text in 3 bullet points.
 ```
 
 ---
@@ -98,22 +102,20 @@ Summarize the following text in 3 bullet points:
 ## AI Result Dialog
 
 After processing, the result dialog shows:
-- Action name and provider used
-- Original content (collapsible)
+- The action title
 - AI-generated result
-- **Copy** button to copy result
-- **Replace** button to overwrite original clip
-- **Regenerate** button to retry
+- **Copy** button to copy the result
+
+> ℹ️ There are no Replace or Regenerate buttons — run the action again from the context menu to regenerate, and paste or edit manually to replace content.
 
 ---
 
 ## Tips for Better Results
 
-1. **Be specific in prompts** — Include desired format, length, style
-2. **Use code blocks** — For code explanation, specify the language
-3. **Set temperature** — Lower for factual, higher for creative
-4. **Chunk large content** — Very long clips may exceed token limits
-5. **Use local models** — Ollama for privacy-sensitive content
+1. **Be specific in prompts** — Your prompt is the system message; include desired format, length, and style
+2. **Use code blocks** — For code explanation, specify the language in your prompt
+3. **Chunk large content** — Very long clips may exceed the provider's token limits
+4. **Use local models** — Ollama for privacy-sensitive content
 
 ---
 

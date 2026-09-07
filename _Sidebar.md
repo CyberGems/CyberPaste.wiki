@@ -5,7 +5,7 @@
 - [Clipboard Engine](Clipboard-Engine)
 - [View Modes](View-Modes)
 - [Organization](Organization)
-- [AI Assistant](AI-Assistant)
+- [AI Actions](AI-Actions)
 - [OCR & Image Viewer](OCR-&-Image-Viewer)
 - [Notifications](Notifications)
 - [Privacy & Security](Privacy-&-Security)

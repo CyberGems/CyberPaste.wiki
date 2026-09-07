@@ -61,7 +61,7 @@ Yes. Search is case-insensitive by default.
 
 ---
 
-## AI Assistant
+## AI Actions
 
 ### What AI providers are supported?
 - OpenAI

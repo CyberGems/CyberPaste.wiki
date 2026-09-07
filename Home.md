@@ -13,7 +13,7 @@ Here you can learn about the functions and detailed usage of CyberPaste.
 | **Clipboard Engine** | Rich content: text, code, HTML, RTF, images, URLs, files |
 | **View Modes** | Full Mode (grid) and Compact Mode (high-density list) |
 | **Organization** | Folders, favorites, pinning, bulk management |
-| **AI Assistant** | Summarize, translate, explain code, fix grammar |
+| **AI Actions** | Summarize, translate, explain code, fix grammar |
 | **OCR** | Extract text from images via Windows Media OCR |
 | **Notifications** | Smart HUD toasts with countdown timers |
 | **Privacy** | 100% local-first, ignore sensitive apps, ghost clip filtering |
@@ -36,7 +36,7 @@ Here you can learn about the functions and detailed usage of CyberPaste.
 - [Clipboard Engine](Clipboard-Engine) — Content types, monitoring, capture
 - [View Modes](View-Modes) — Full Mode and Compact Mode
 - [Organization](Organization) — Folders, favorites, bulk management
-- [AI Assistant](AI-Assistant) — Smart actions, providers, prompts
+- [AI Actions](AI-Actions) — Smart actions, providers, prompts
 - [OCR & Image Viewer](OCR-&-Image-Viewer) — Text extraction, image viewing
 - [Notifications](Notifications) — HUD toasts, sounds, feedback
 
