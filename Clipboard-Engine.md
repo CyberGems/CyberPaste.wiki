@@ -65,10 +65,12 @@ When the same content is copied again:
 - No duplicate entry is created
 
 ### Ghost Clip Filtering
-Ghost clips are empty or minimal clipboard events:
-- Option to ignore clips with no meaningful content
-- Filters out single-character or whitespace-only clips
-- Configurable via the `ignore_ghost_clips` setting
+Empty or meaningless clipboard content is always discarded automatically:
+- Empty or whitespace-only text is never stored
+- Trivial/noise RTF bodies (font tables only) are skipped
+- No configuration needed — this is built into the capture pipeline
+
+> ℹ️ The legacy `ignore_ghost_clips` flag (no longer exposed in Settings) additionally skips clips whose source application cannot be identified. It defaults to off.
 
 ### Smart Monitoring
 - **Process-aware**: Identifies which application the clip came from (name + icon)
@@ -118,7 +120,7 @@ Search is a paginated SQL query against the local database:
 ### Storage Limits
 | Setting | Default | Description |
 |---|---|---|
-| `max_items` | 300 | Maximum number of clips to retain |
+| `max_items` | 300 | Maximum number of clips to retain (slider 50 – 1000, step 50) |
 | `auto_delete_days` | 30 | Auto-delete clips older than this |
 
 ### Auto-Delete
