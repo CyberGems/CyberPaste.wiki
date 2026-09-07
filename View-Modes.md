@@ -24,31 +24,29 @@ Each card displays:
 - **Pin indicator** — Visual badge for pinned clips
 
 ### Hover Peek
-Hover over a card to see a large preview without opening the clip:
-- **Images** — Full-size image preview with metadata (dimensions, file size)
+Hover over a card to see an expanded preview without opening the clip (toggle: `full_peek_enabled`):
+- **Images** — High-res preview with metadata (dimensions, file size), scaled up to 1280×800 px fitting the natural aspect ratio
 - **Text** — Up to 4000 characters of content
-- **Positioning** — Centers on the card, clamped to viewport bounds
+- **Positioning** — Centers on the card, clamped on all four sides to the viewport
 - **Dismiss** — Move mouse away or press Escape to close
+- Does not open when the window appears under an unmoved cursor (since v1.19)
 
 ### Grid Settings
 | Setting | Description |
 |---|---|
-| **Grid scale** | Zoom level (0.6× – 1.75×) |
-| **Grid columns** | Number of columns (auto or fixed) |
+| **Grid scale** | Zoom level (0.6× – 1.75×, step 0.1, persisted) |
+| **Grid columns** | Number of columns (0 = automatic) |
 | **Show scrollbar** | Display scrollbar overlay |
 | **Show source icon** | Application icon on cards |
 | **Show time** | Capture timestamp on cards |
 | **Show type icon** | Content type icon on cards |
 | **Show number** | Sequential number on cards |
-| **Type filter** | Filter chips for content types |
-| **Show HUD** | Heads-up display with stats |
+| **Type filter** | Default filter chip |
+| **Show HUD** | Heads-up display in the title bar |
+| **Show peek** | Hover peek toggle |
 
 ### HUD (Heads-Up Display)
-The Full Mode HUD shows:
-- Total clip count
-- Filtered clip count
-- Current filter type
-- Storage usage
+When enabled, the title bar shows a cycling **keyboard shortcut hints** badge (`Ctrl+F`, `Enter`, `Del`, `Ctrl+P`, `I`, `Esc`) plus the configured **global hotkey**.
 
 ---
 
@@ -75,7 +73,7 @@ Each row displays:
 - **Content preview** — Single-line text or thumbnail
 - **Type icon** — Compact content type indicator
 - **Source icon** — Small application icon
-- **Timestamp** — Relative time (e.g., "2m ago")
+- **Timestamp** — Relative time (e.g., "2m ago") in a reserved column so type and source icons stay aligned
 - **Clip number** — Small sequential number
 
 ### Compact Settings
@@ -100,13 +98,13 @@ Each row displays:
 Press `Ctrl+M` to toggle between Full and Compact modes.
 
 ### Morph Transition
-Switching between views uses a smooth morph animation:
+Switching between views animates the window resize (~200 ms ease) behind an animated overlay loader:
 - No background flash during transition
 - Animated loader indicates the view is changing
-- Preserves scroll position and selection
+- Preserves search query and type filter
 
 ### Mode Persistence
-- Last used mode is remembered per window
+- Last used mode is saved in settings and restored on launch
 - Each view mode retains its own settings
 - Switching preserves search query and filter
 
@@ -125,7 +123,7 @@ Both modes support quick filtering by content type:
 | **Links** | URL clips only |
 | **Files** | File path clips only |
 
-Click a chip to filter. The chip shows a live count of matching clips.
+Click a chip to filter. The chip shows a live count of matching clips. Since v1.19 the chip row is centered in Full mode with a clear-filter control, and also hosts quick zoom controls, the detail-panel toggle, and an undo button.
 
 ---
 
@@ -134,14 +132,18 @@ Click a chip to filter. The chip shows a live count of matching clips.
 ### Keyboard Navigation
 | Key | Action |
 |---|---|
-| **↑ ↓ ← →** | Navigate clips in 2D grid or list |
+| **↑ ↓** | Navigate clips (list direction) |
+| **← →** | Move between cards (Full) or switch folders (Compact) |
+| **Ctrl+← / Ctrl+→** | Switch folders (Full mode) |
 | **Enter** | Paste selected clip |
-| **Space** | Open full preview / detail panel |
+| **Space** | Open the selected clip's action menu |
+| **I** | Toggle the detail panel |
 | **PageUp / PageDown** | Scroll by page |
 | **Home / End** | Jump to first / last clip |
 
 ### Mouse Navigation
-- **Click** — Select clip
-- **Double-click** — Paste clip
+- **Click** — Paste clip
+- **Ctrl+Click** — Multi-select toggle (bulk mode)
+- **Shift+Click** — Range select (bulk mode)
 - **Right-click** — Open context menu
-- **Scroll wheel** — Navigate list
+- **Scroll wheel** — Navigate list; **Ctrl+Wheel** zooms the grid (Full mode)
