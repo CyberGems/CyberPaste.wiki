@@ -1,48 +1,35 @@
 # Settings
 
-CyberPaste provides extensive configuration options accessible through the multi-tab Settings window.
+CyberPaste is configured through a multi-tab Settings window with seven tabs: **General**, **Folders**, **Full Mode**, **Compact Mode**, **AI Processing**, **Notifications**, and **Maintenance**.
 
 ---
 
-## Settings Categories
+## General
 
-### General
+### Language & Appearance
 | Setting | Description |
 |---|---|
-| **Language** | UI language (auto, English, Spanish, German, French, Japanese, Chinese) |
-| **Start with Windows** | Auto-launch at sign-in |
-| **Check for updates** | Automatic update checking |
-| **Image editor path** | External image editor executable |
-| **Show action messages** | Display confirmation toasts for actions |
-| **Type to search** | Auto-focus search on typing |
-| **Auto-check updates** | Check for new versions on startup |
-
----
-
-### Appearance
-| Setting | Description |
-|---|---|
+| **Language** | Auto (system), Deutsch, English, Español, Français, 日本語, 中文 |
 | **Theme** | Dark, Light, CyberPaste (neon), System |
-| **Mica effect** | Mica, Mica-Alt, or None |
-| **Acrylic blur** | Frosted glass background blur |
-| **Round corners** | Window corner rounding radius |
+| **Round corners** | Window corner rounding |
 | **Title bar animation** | Animated title bar effects |
 
----
-
-### Clipboard
+### Startup & Integration
 | Setting | Description |
 |---|---|
-| **Max items** | Maximum clips to retain (default: 300) |
-| **Auto-delete days** | Retention period in days (default: 30) |
-| **Ignore ghost clips** | Discard empty/minimal clips |
-| **Clipboard sound** | Play sound on capture |
-| **Clipboard sound path** | Custom sound file |
-| **Startup sound** | Play sound on app launch |
-| **Startup sound path** | Custom startup sound |
-| **Wheel folder navigation** | Scroll wheel navigates folders |
+| **Start with Windows** | Auto-launch at sign-in |
+| **Image editor path** | External image editor for "Open external viewer" |
 
----
+### Clipboard & Capture
+| Setting | Description |
+|---|---|
+| **History limit** | Maximum clips to retain — slider 50 – 1000, step 50 (default 300) |
+| **Auto-paste** | Paste the clip after selecting it |
+| **Auto-inject paste** | Simulates Ctrl+V after pasting (requires auto-paste) |
+| **Reset view on paste** | Return to the default view after pasting |
+| **Type to search** | Start searching by typing |
+| **Show action messages** | Confirmation toasts for actions |
+| **Auto-check updates** | Check for new versions on startup |
 
 ### Hotkeys
 | Setting | Description |
@@ -50,115 +37,101 @@ CyberPaste provides extensive configuration options accessible through the multi
 | **Toggle window** | Main hotkey (default: Ctrl+Shift+V) |
 | **View mode toggle** | Switch Full/Compact (default: Ctrl+M) |
 
----
-
-### View Mode
-| Setting | Description |
-|---|---|
-| **Default mode** | Full or Compact |
-| **Scroll direction** | Vertical or horizontal |
-
----
-
-### Full Mode
-| Setting | Description |
-|---|---|
-| **Grid scale** | Zoom level (0.6× – 1.75×) |
-| **Grid columns** | Number of columns |
-| **Show scrollbar** | Display scrollbar |
-| **Show source icon** | App icon on cards |
-| **Show time** | Timestamp on cards |
-| **Show type icon** | Content type icon |
-| **Show number** | Sequential number |
-| **Type filter** | Default filter chip |
-| **Show HUD** | Heads-up display |
-
----
-
-### Compact Mode
-| Setting | Description |
-|---|---|
-| **Row height** | Height of clip rows |
-| **Auto-height** | Auto-adjust to content |
-| **Peek enabled** | Hover preview |
-| **Show source icon** | App icon on rows |
-| **Show time** | Timestamp on rows |
-| **Show type icon** | Type icon on rows |
-| **Show number** | Sequential number |
-| **Show scrollbar** | Display scrollbar |
-| **Sidebar collapsed** | Collapse folder sidebar |
-| **Folder layout** | Sidebar or horizontal bar |
-
----
-
-### AI
-| Setting | Description |
-|---|---|
-| **Provider** | OpenAI, DeepSeek, Kimi, Gemini, Grok, Custom |
-| **API key** | Provider API key |
-| **Model** | Model name |
-| **Base URL** | Custom API endpoint |
-| **Prompt: Summarize** | Custom summarize prompt |
-| **Prompt: Translate** | Custom translate prompt |
-| **Prompt: Explain Code** | Custom code explanation prompt |
-| **Prompt: Fix Grammar** | Custom grammar fix prompt |
-| **Title: Summarize** | Custom action name |
-| **Title: Translate** | Custom action name |
-| **Title: Explain Code** | Custom action name |
-| **Title: Fix Grammar** | Custom action name |
-
----
-
-### Toasts
-| Setting | Description |
-|---|---|
-| **Enabled** | Master toast toggle |
-| **Position** | Screen corner |
-| **Duration** | Display duration |
-| **Duplicate toast** | Show duplicate detection |
-| **Monitor** | Target monitor |
-| **Click action** | Action on toast click |
-
----
-
 ### Privacy
 | Setting | Description |
 |---|---|
-| **Ignored applications** | List of apps to ignore |
-| **Ignore ghost clips** | Filter empty clips |
+| **Ignored applications** | Apps whose clipboard content is never captured |
 
----
-
-### Window
+### Sounds
 | Setting | Description |
 |---|---|
-| **Window width** | Default window width |
-| **Window height** | Default window height |
-| **Compact view position** | Position mode for compact view |
-| **Viewer window size** | Image viewer dimensions |
-| **Settings window size** | Settings window dimensions |
+| **Clipboard sound** | Play a sound when a clip is captured (toggle + custom WAV/MP3 path) |
+| **Startup sound** | Play a sound at launch (toggle + custom path) |
+
+> ℹ️ Clips older than 30 days are also auto-deleted (fixed backend default; not exposed in the UI).
 
 ---
 
-## Importing and Exporting Settings
+## Folders
 
-Settings can be exported for backup or transfer:
-1. Go to Settings → General
-2. Click **Export Settings**
-3. Choose save location
-
-To import:
-1. Go to Settings → General
-2. Click **Import Settings**
-3. Select settings file
+Manage folders in one place: create, rename, delete, reorder (drag), and choose icon/color.
 
 ---
 
-## Resetting Settings
+## Full Mode
 
-To restore defaults:
-1. Go to Settings → General
-2. Click **Reset to Defaults**
-3. Confirm the reset
+| Setting | Description |
+|---|---|
+| **Grid scale** | Zoom level (percentage, 60% – 175%) |
+| **Grid columns** | Column count (auto or fixed) |
+| **Scroll direction** | Vertical or horizontal |
+| **Show scrollbar / source icon / time / type icon / number** | Card detail toggles |
+| **Show HUD** | Shortcut hints + hotkey badge in the title bar |
+| **Show hover peek** | Expanded preview on card hover |
+| **Type filter** | Default filter chip |
 
-> ⚠️ This cannot be undone. Export settings first if needed.
+---
+
+## Compact Mode
+
+| Setting | Description |
+|---|---|
+| **Row height** | Height of clip rows |
+| **Auto-height** | Adjust row to content |
+| **Peek enabled** | Hover preview |
+| **Show scrollbar / source icon / time / type icon / number** | Row detail toggles |
+| **Sidebar collapsed** | Collapse the folder sidebar by default |
+| **Folder layout** | Sidebar (vertical) or horizontal bar |
+| **View position** | Where the compact window appears (auto / cursor / caret) |
+| **Clip numbering** | Positional or countdown |
+
+---
+
+## AI Processing
+
+| Setting | Description |
+|---|---|
+| **Provider** | OpenAI, DeepSeek, Kimi, Gemini, Grok, Meta (Muse Spark), Custom |
+| **API key** | Provider API key |
+| **Model** | Model name (dropdown with the provider's models, or custom) |
+| **Base URL** | Auto-filled per provider; editable for custom endpoints |
+| **Prompt / Title: Summarize, Translate, Explain Code, Fix Grammar** | Custom prompt and display name per action, with reset and descriptions |
+
+See [AI Actions](AI-Actions) for details.
+
+---
+
+## Notifications
+
+| Setting | Description |
+|---|---|
+| **Toasts enabled** | Master toggle |
+| **Show action messages** | Confirmation toasts for actions |
+| **Duplicate toasts** | Duplicate detection notices |
+| **Position** | 5 placements (default bottom-center) |
+| **Monitor** | Primary monitor or a specific display |
+| **Duration** | Short (1.5s), Normal (3s), Long (5s), Very long (8s) |
+| **Click action** | None, Close, Open, System viewer, Toggle pin |
+| **Test notification** | Send a sample toast |
+
+---
+
+## Maintenance
+
+### System & Storage
+- **Database size** readout
+- **Open data directory** button
+
+### Data Management
+| Action | Description |
+|---|---|
+| **Clear History** | Deletes all clips (with confirmation) |
+| **Load sample clips** | Temporarily shows demo clips (real clips are not deleted) |
+
+### Backup & Restore
+| Action | Description |
+|---|---|
+| **Export backup** | Saves a JSON file with clips, folders, images, and settings |
+| **Import backup** | Restores from a backup file (asks for confirmation, then reloads) |
+
+> ℹ️ There is no separate "export settings" or "reset to defaults" button — the backup includes your settings, and importing a backup replaces the current state.
