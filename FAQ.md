@@ -28,30 +28,27 @@ Yes. CyberPaste works fully offline. Only AI features and update checks require 
 - **HTML** — Rich text formatting preserved
 - **RTF** — Rich Text Format from word processors
 - **Images** — With OCR text extraction
-- **URLs** — Web links with favicon display
+- **URLs** — Web links
 - **Files** — File paths from Explorer
 
 ### How many clips can CyberPaste store?
-Default is 300 clips. You can configure this in Settings → Clipboard → Max items.
+Default is 300 clips. Configure it with the **History limit** slider in Settings → General (50 – 1000, step 50). Clips older than 30 days are also auto-deleted automatically.
 
 ### Does CyberPaste detect cut operations?
 Yes. CyberPaste detects Ctrl+X and Shift+Delete via global keyboard hooks.
 
 ### What are ghost clips?
-Ghost clips are empty or minimal clipboard events (single whitespace, empty clipboard clears). You can filter them in Settings.
+Ghost clips are empty or minimal clipboard events (single whitespace, empty clipboard clears, trivial RTF). They are always discarded automatically — no configuration needed.
 
 ### Can I edit clips after capturing them?
-Yes. Right-click a clip → Edit, or press Space to open the detail panel and click Edit.
+Yes. Right-click a clip → Edit, or press `I` to open the detail panel and edit from there.
 
 ---
 
 ## Search
 
 ### How does search work?
-CyberPaste uses SQLite full-text search (FTS5) for instant results. Search covers:
-- Clip content
-- OCR-extracted text
-- Source application name
+CyberPaste runs a case-insensitive match over each clip's content and preview, directly in the local SQLite database. Results are paginated and instant.
 
 ### Can I filter by content type?
 Yes. Use the filter chips: All, Text, Code, Images, Links, Files.
@@ -89,13 +86,13 @@ Yes. Each action's prompt template can be edited in Settings → AI.
 No. All data stays in a local SQLite database on your machine.
 
 ### How do I ignore sensitive applications?
-Go to Settings → Privacy → Ignored Applications. Add the executable name or path.
+Go to Settings → General → Ignored applications. Add the executable name or path.
 
 ### Can I export my data?
-Yes. Settings → General → Export. Data is exported as JSON.
+Yes. Settings → Maintenance → Backup & Restore → **Export backup**. The backup is a JSON file with clips, folders, images, and settings.
 
 ### How do I delete all history?
-Settings → Data → Clear All History (with confirmation).
+Settings → Maintenance → **Clear History** (with confirmation). It is also available in the title-bar menu.
 
 ---
 
@@ -116,8 +113,8 @@ Expected for new releases until Windows builds enough reputation for the file �
 
 ### Clips are not showing in search
 - Check if the clip type filter is set to "All"
-- Verify the search query doesn't contain special characters
-- Try rebuilding the search index in Settings
+- Try shorter or simpler search terms
+- Note that images are not searchable by content — only OCR results saved as text clips are
 
 ### High memory usage
 - Reduce the max items limit in Settings
