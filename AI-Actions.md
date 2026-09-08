@@ -47,7 +47,7 @@ Each of the four actions can be customized:
 ## Supported Providers
 
 ### Built-in Providers
-Selecting a provider auto-fills its base URL and default model — you only add your API key. Any other model from the same provider can be typed into the model field.
+Selecting a provider auto-fills its base URL and default model — you only add your API key. Any model from the provider's list (or any other name) can be typed into the model field.
 
 | Provider | Default Base URL | Default Model |
 |---|---|---|
@@ -57,6 +57,18 @@ Selecting a provider auto-fills its base URL and default model — you only add 
 | **Gemini** | `https://generativelanguage.googleapis.com/v1beta/openai` | `gemini-3.5-flash` |
 | **Grok** (xAI) | `https://api.x.ai/v1` | `grok-4.6` |
 | **Meta** (Muse Spark) | `https://api.meta.ai/v1` | `muse-spark-1.3` |
+
+### Available Models per Provider
+| Provider | Models in the app |
+|---|---|
+| **OpenAI** | GPT-5.6 Luna *(fast & cheap, default)* · GPT-5.6 Terra *(balanced)* · GPT-5.6 Sol *(flagship)* · GPT-6 Astra *(most capable)* |
+| **DeepSeek** | V4 Flash *(default)* · V4 Pro |
+| **Kimi** | K2.6 *(default)* · K2.5 · K3 *(flagship)* |
+| **Gemini** | 3.1 Flash-Lite · 3.5 Flash *(default)* · 3.8 Flash · 3.1 Pro |
+| **Grok** | 4.6 *(default)* · 4.5 · 4.3 |
+| **Meta** | Muse Spark 1.3 *(latest, default)* · 1.2 · 1.1 |
+
+Any other model name can be entered manually (the field switches to custom mode when the value is not in the list).
 
 ### Custom Provider
 CyberPaste talks to every provider through the OpenAI Chat Completions format (`POST {base_url}/chat/completions`), so anything speaking that protocol works:
