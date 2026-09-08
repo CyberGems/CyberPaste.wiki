@@ -92,7 +92,9 @@ Right-click any clip for actions:
 | **Delete** | Remove the clip from history |
 
 ### Detail Panel
-Press `I` to toggle the clip detail sidebar, with full content preview, metadata, edit and copy actions.
+Press `I` to toggle the clip detail sidebar, with the full content preview, metadata, and actions to **copy**, **preview** (images) and **pin/unpin**.
+
+> ℹ️ The detail panel has no edit action — clips are edited via the context menu (**Edit**), which opens the editor.
 
 ### Edit Clip
 Open the editor to modify clip content:
