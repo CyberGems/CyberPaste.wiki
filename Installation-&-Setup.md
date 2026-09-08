@@ -48,6 +48,15 @@ Until the package is published, use the NSIS installer or portable ZIP below. Th
 
 > Release notes include **SHA256 checksums** so you can verify the downloaded installer or portable ZIP.
 
+### Windows SmartScreen
+
+Windows may show a SmartScreen warning the first time you run the CyberPaste installer — this is expected until Windows builds enough reputation for the file. The same can appear when launching the portable build. (Checksums verify file integrity; SmartScreen is a separate reputation-based warning.)
+
+To continue:
+
+1. Click **More info**.
+2. Click **Run anyway**.
+
 ---
 
 ## Building from Source
