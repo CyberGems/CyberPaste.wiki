@@ -18,14 +18,14 @@ All clipboard data is stored locally:
 |---|---|
 | Clipboard history | Local SQLite database |
 | Settings | Local config file |
-| AI API keys | Local encrypted storage |
+| AI API keys | Plain text inside the local settings file |
 | Ignored apps list | Local settings |
-| Search index | Local database |
+| Images | `%APPDATA%\CyberPaste\images` |
 
 ### What Leaves Your Machine
 The only data that leaves your machine is:
 - **AI requests** — Clip content sent to your configured AI provider
-- **Update checks** — Anonymous version check against GitHub Releases
+- **Update checks** — Version check against the GitHub Releases update feed
 
 ---
 
@@ -39,12 +39,8 @@ Some applications handle sensitive data that shouldn't be stored in clipboard hi
 - Any app with confidential information
 
 ### How to Ignore Applications
-1. Go to Settings → Privacy → Ignored Applications
-2. Click **Add Application**
-3. Either:
-   - Browse for the executable (.exe)
-   - Type the process name manually
-4. The app is added to the ignore list
+1. Go to **Settings → General → Ignored applications**
+2. Add the executable to the list
 
 ### Ignore Matching
 CyberPaste checks both:
@@ -53,13 +49,6 @@ CyberPaste checks both:
 
 Matching is case-insensitive.
 
-### Managing Ignored Apps
-| Action | Description |
-|---|---|
-| **Add** | Browse or type executable |
-| **Remove** | Select app → Remove |
-| **Edit** | Modify process name or path |
-
 When an ignored app is the source of a clipboard event:
 - The clip is not stored
 - No notification is shown
@@ -67,96 +56,63 @@ When an ignored app is the source of a clipboard event:
 
 ---
 
-## Ghost Clip Filtering
+## Ghost Content Filtering
 
-### What Are Ghost Clips?
-Ghost clips are clipboard events with no meaningful content:
-- Empty clipboard clears
-- Single whitespace characters
-- Single control characters
-- Zero-length content
-
-### Configuration
-Enable ghost clip filtering in Settings:
-- **Ignore ghost clips** — Discard clips with no meaningful content
-- Reduces database clutter
-- Improves search quality
+Empty or meaningless clipboard content (empty text, whitespace-only, trivial RTF) is always discarded automatically during capture — no configuration needed. See [Clipboard Engine](Clipboard-Engine).
 
 ---
 
 ## Data Retention
 
 ### Automatic Deletion
-Configure how long clips are retained:
-| Option | Description |
-|---|---|
-| **Days** | Auto-delete clips older than N days |
-| **Max items** | Keep only the N most recent clips |
-| **Unlimited** | Never auto-delete |
+- **History limit** — Only the N most recent clips are kept (slider 50 – 1000, default 300)
+- Clips older than 30 days are auto-deleted (fixed backend default)
 
 ### What Is Protected from Auto-Delete
 - **Pinned clips** — Never deleted automatically
-- **Favorite clips** — Can be configured for protection
 
 ### Manual Deletion
 - Delete individual clips (Delete key or context menu)
 - Bulk delete multiple clips
-- Clear all history (with confirmation)
+- Clear all history (Settings → Maintenance, with confirmation; also in the title-bar menu)
 
 ---
 
 ## Database Security
 
-### SQLite WAL Mode
-The database uses Write-Ahead Logging:
-- Better performance for concurrent reads/writes
-- Automatic crash recovery
-- Data integrity guarantees
-
 ### No Encryption at Rest
-The SQLite database is not encrypted by default:
-- Standard SQLite file format
+The SQLite database is a standard, unencrypted file:
 - Can be opened with any SQLite browser
-- For sensitive environments, consider OS-level encryption (BitLocker)
-
-### Database Location
-```
-%APPDATA%\CyberPaste\cyber_paste.db
-```
+- The AI API key is stored in plain text in `%APPDATA%\me.cybergems.cyberpaste\settings.json`
+- For sensitive environments, consider OS-level protection (BitLocker, standard user account permissions)
 
 ---
 
 ## Export and Backup
 
 ### Export Data
-Export your clipboard history for backup:
-1. Go to Settings → Data
-2. Click **Export**
-3. Choose location and format
+Export a full backup (clips, folders, images, and settings):
+1. Go to Settings → Maintenance → Backup & Restore
+2. Click **Export backup**
 
 ### Import Data
-Import previously exported data:
-1. Go to Settings → Data
-2. Click **Import**
-3. Select the export file
+1. Go to Settings → Maintenance → Backup & Restore
+2. Click **Import backup** and confirm
 
-### Data Portability
-- Export format is standard JSON
-- Can be processed by other tools
-- Full content and metadata included
+The backup format is standard JSON and can be processed by other tools.
 
 ---
 
 ## AI Privacy
 
 When using AI features:
-- Only the selected clip content is sent
+- Only the selected clip content is sent (as the user message, with your prompt as the system message)
 - No history or metadata is included
 - Communication is direct between your machine and the AI provider
 - For maximum privacy, use local Ollama models
 
 ### API Key Storage
 AI provider API keys are:
-- Stored locally only
+- Stored locally only, in plain text inside the settings file
 - Never transmitted except to the provider's API
-- Can be cleared at any time
+- Removable at any time (clear the field in Settings → AI)
