@@ -7,60 +7,47 @@ CyberPaste uses smart HUD toast notifications to keep you informed about clipboa
 ## Notification Types
 
 ### Clipboard Notifications
-| Event | Content | Actions |
-|---|---|---|
-| **Clip captured** | Preview of copied content | Open, Edit, Pin |
-| **Duplicate detected** | "Already in history" message | Open existing |
-| **Cut detected** | "Text cut" indicator | — |
-| **Paste confirmed** | "Pasted" confirmation | — |
+| Event | Content |
+|---|---|
+| **Clip captured** | Per-type title (Text/Code/Image/HTML/URL/File copied) plus the clip preview |
+| **Duplicate detected** | "Already in history" style notice, with its own sound |
+| **Cut detected** | Cut indicator for Ctrl+X / Shift+Delete captures |
+| **Action confirmations** | Pin/unpin, moved to folder, moved to top/bottom, etc. (gated by **Show action messages**) |
+| **Success / Error / Info** | Generic results for app actions |
 
 ### System Notifications
-| Event | Content | Actions |
-|---|---|---|
-| **Update available** | Version and changelog link | Download, Later |
-| **Database error** | Error description | Retry, Settings |
-| **Storage limit** | Usage warning | Clean up |
-
-### Sound Effects
-| Event | Description |
+| Event | Content |
 |---|---|
-| **Clip captured** | Synthesized capture sound |
-| **Duplicate** | Short notification chime |
-| **Startup** | Welcome sound |
-
-Sounds can be:
-- Enabled/disabled per event
-- Replaced with custom sound files
-- Synthesized (no external files needed)
+| **Update available** | New version notice that opens the update modal |
+| **Welcome** | Shown at startup |
+| **Errors** | Non-intrusive notices when an action fails |
 
 ---
 
 ## Toast Appearance
 
 ### HUD Style
-Toasts appear as compact notifications:
-- Corner-positioned on screen
-- Auto-dismiss after configurable duration
-- Countdown timer bar showing remaining time
-- Smooth fade animations
+Toasts appear as compact cards:
+- Corner or edge positioning (configurable)
+- Auto-dismiss after the configured duration
+- **Progress bar** counting down the remaining time
+- Smooth animations
 
 ### Toast Position
-| Position | Description |
-|---|---|
-| **Top-right** | Default, below taskbar |
-| **Top-left** | Top-left corner |
-| **Bottom-right** | Above taskbar |
-| **Bottom-left** | Bottom-left corner |
+| Position |
+|---|
+| **Top-left** · **Top-right** · **Bottom-left** · **Bottom-center** *(default)* · **Bottom-right** |
 
 ### Toast Settings
 | Setting | Description |
 |---|---|
-| **Position** | Screen corner for toasts |
-| **Duration** | How long toasts stay visible |
 | **Enabled** | Master toast toggle |
-| **Duplicate toast** | Show duplicate detection |
+| **Position** | Screen placement (5 options, default bottom-center) |
+| **Duration** | How long toasts stay visible (default 3000 ms) |
+| **Duplicate toast** | Show duplicate detection notices |
 | **Monitor** | Target monitor for toasts |
-| **Click action** | What happens on toast click |
+| **Click action** | What happens when you click a toast |
+| **Show action messages** | Confirmation toasts for actions |
 
 ---
 
@@ -69,41 +56,35 @@ Toasts appear as compact notifications:
 Configure what happens when you click a toast:
 | Action | Description |
 |---|---|
+| **None** | Click does nothing |
+| **Close** | Dismiss the toast (default) |
 | **Open** | Open the main clipboard window |
-| **Dismiss** | Close the toast only |
-| **Paste** | Paste the clip into active app |
+| **System viewer** | Open the clip in the system viewer (e.g. image) |
+| **Toggle pin** | Pin/unpin the captured clip |
 
 ---
 
 ## Sound Configuration
 
 ### Built-in Sounds
-CyberPaste includes synthesized sounds:
-- No external files required
-- Low latency playback
-- Volume follows system volume
+Three bundled WAV sounds, played through the Windows MCI engine:
+- **Capture** — played when a clip is stored
+- **Duplicate** — played when a duplicate is detected
+- **Activation / startup** — played at launch
+
+No external files are needed; if a sound file is missing, playback is silently skipped.
 
 ### Custom Sounds
-Replace built-in sounds with your own files:
-1. Go to Settings → Audio
-2. Choose sound event
-3. Select custom audio file
-4. Preview before applying
+You can point the capture and startup sounds at your own files:
+1. Go to Settings → Clipboard
+2. Set a custom sound path for the capture or startup sound
+3. Toggle each sound event independently (capture sound, startup sound)
 
-### Supported Sound Formats
-| Format | Support |
-|---|---|
-| **WAV** | Full support |
-| **MP3** | Full support |
-| **OGG** | Supported |
+### Supported Formats
+**WAV** and **MP3** (via Windows MCI). Volume follows the system volume.
 
 ---
 
 ## Notification Privacy
 
-Toasts can be configured to:
-- Show full clip content
-- Show partial preview (first few characters)
-- Show only type indicator (no content)
-
-This prevents sensitive data from being visible on screen in shared environments.
+Toasts show the same **clip preview** as the clipboard cards — there is no "hide content" mode. If a source application is sensitive, add it to the **Ignored Applications** list (Settings → Privacy) so nothing from it is captured or notified at all.
