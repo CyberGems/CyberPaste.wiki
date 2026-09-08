@@ -41,7 +41,7 @@ Yes. CyberPaste detects Ctrl+X and Shift+Delete via global keyboard hooks.
 Ghost clips are empty or minimal clipboard events (single whitespace, empty clipboard clears, trivial RTF). They are always discarded automatically — no configuration needed.
 
 ### Can I edit clips after capturing them?
-Yes. Right-click a clip → Edit. The detail panel (press `I`) shows the content with copy, preview and pin actions, but editing is done through the context menu.
+Yes. Right-click a clip → Edit. This opens the edit modal, where you can modify the content and save with `Ctrl+S` or `Ctrl+Enter` (`Escape` cancels).
 
 ---
 
