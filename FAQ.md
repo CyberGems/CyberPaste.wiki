@@ -101,6 +101,9 @@ Settings → Data → Clear All History (with confirmation).
 
 ## Troubleshooting
 
+### Windows shows a SmartScreen warning on install
+Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-&-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
+
 ### The main hotkey doesn't work
 - Check if the hotkey conflicts with another application
 - Verify the hotkey is set in Settings → Hotkeys
