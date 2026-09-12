@@ -74,9 +74,7 @@ See the full [Changelog](https://github.com/CyberGems/CyberPaste/releases) for e
 
 ## Share
 
-If 
-CyberPaste
- is useful to you, help other people discover it:
+If CyberPaste is useful to you, help other people discover it:
 
 <p align="center">
   <a href="https://twitter.com/intent/tweet?text=CyberPaste%20%E2%80%94%20free%20%26%20open-source%20desktop%20tool%20for%20Windows&url=https%3A%2F%2Fcybergems.org%2Fapps%2Fcyberpaste%2F"><img src="https://img.shields.io/badge/Share_on_X-1DA1F2?style=for-the-badge&logo=x&logoColor=white" alt="Share on X" /></a>
