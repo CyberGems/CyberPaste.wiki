@@ -39,14 +39,14 @@ Here you can learn about the functions and detailed usage of CyberPaste.
 - [View Modes](View-Modes) — Full Mode and Compact Mode
 - [Organization](Organization) — Folders, favorites, bulk management
 - [AI Actions](AI-Actions) — Smart actions, providers, prompts
-- [OCR & Image Viewer](OCR-&-Image-Viewer) — Text extraction, image viewing
+- [OCR & Image Viewer](OCR-and-Image-Viewer) — Text extraction, image viewing
 - [Notifications](Notifications) — HUD toasts, sounds, feedback
 
 ### Configuration
-- [Privacy & Security](Privacy-&-Security) — Local-first, ignored apps, data
+- [Privacy & Security](Privacy-and-Security) — Local-first, ignored apps, data
 - [Settings](Settings) — All configurable options
 - [Keyboard Shortcuts](Keyboard-Shortcuts) — Complete shortcut reference
-- [Installation & Setup](Installation-&-Setup) — Install, build, auto-start
+- [Installation & Setup](Installation-and-Setup) — Install, build, auto-start
 
 ### Reference
 - [FAQ](FAQ) — Frequently asked questions

@@ -6,12 +6,12 @@
 - [View Modes](View-Modes)
 - [Organization](Organization)
 - [AI Actions](AI-Actions)
-- [OCR & Image Viewer](OCR-&-Image-Viewer)
+- [OCR & Image Viewer](OCR-and-Image-Viewer)
 - [Notifications](Notifications)
-- [Privacy & Security](Privacy-&-Security)
+- [Privacy & Security](Privacy-and-Security)
 - [Settings](Settings)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
-- [Installation & Setup](Installation-&-Setup)
+- [Installation & Setup](Installation-and-Setup)
 - [FAQ](FAQ)
 
 ---
