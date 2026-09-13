@@ -7,7 +7,7 @@ General questions about CyberPaste features, configuration, and troubleshooting.
 ## General
 
 ### What is CyberPaste?
-CyberPaste is a free, open-source clipboard history manager for Windows. It stores everything you copy — text, code, images, files, URLs — in a local SQLite database, allowing you to recall any clip at any time.
+CyberPaste is a free, open-source clipboard history manager for Windows. It stores everything you copy (text, code, images, files, URLs) in a local SQLite database, allowing you to recall any clip at any time.
 
 ### Is CyberPaste free?
 Yes. CyberPaste is completely free and open source under the GPLv3 license. There are no paid features, ads, or tracking. You can help keep it free [here](https://github.com/CyberGems/CyberPaste#%EF%B8%8F-donate).
@@ -38,7 +38,7 @@ Default is 300 clips. Configure it with the **History limit** slider in Settings
 Yes. CyberPaste detects Ctrl+X and Shift+Delete via global keyboard hooks.
 
 ### What are ghost clips?
-Ghost clips are empty or minimal clipboard events (single whitespace, empty clipboard clears, trivial RTF). They are always discarded automatically — no configuration needed.
+Ghost clips are empty or minimal clipboard events (single whitespace, empty clipboard clears, trivial RTF). They are always discarded automatically; no configuration needed.
 
 ### Can I edit clips after capturing them?
 Yes. Right-click a clip → Edit. This opens the edit modal, where you can modify the content and save with `Ctrl+S` or `Ctrl+Enter` (`Escape` cancels).
@@ -67,13 +67,13 @@ Yes. Search is case-insensitive by default.
 - Gemini
 - Grok (xAI)
 - Meta (Muse Spark)
-- Custom — any OpenAI-compatible endpoint (local Ollama, …)
+- Custom, any OpenAI-compatible endpoint (local Ollama, …)
 
 ### Is my data sent to the AI provider?
 Only the selected clip content is sent. No history or metadata is included.
 
 ### Can I use AI offline?
-Yes — select the Custom provider and point it at a local endpoint such as Ollama (`http://localhost:11434/v1`).
+Yes, select the Custom provider and point it at a local endpoint such as Ollama (`http://localhost:11434/v1`).
 
 ### Can I customize AI prompts?
 Yes. Each action's prompt template can be edited in Settings → AI.
@@ -99,7 +99,7 @@ Settings → Maintenance → **Clear History** (with confirmation). It is also a
 ## Troubleshooting
 
 ### Windows shows a SmartScreen warning on install
-Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
+Expected for new releases until Windows builds enough reputation for the file; see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
 
 ### The main hotkey doesn't work
 - Check if the hotkey conflicts with another application
@@ -114,7 +114,7 @@ Expected for new releases until Windows builds enough reputation for the file �
 ### Clips are not showing in search
 - Check if the clip type filter is set to "All"
 - Try shorter or simpler search terms
-- Note that images are not searchable by content — only OCR results saved as text clips are
+- Note that images are not searchable by content, only OCR results saved as text clips are
 
 ### High memory usage
 - Reduce the max items limit in Settings

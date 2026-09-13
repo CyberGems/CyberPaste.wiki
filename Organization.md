@@ -44,7 +44,7 @@ Pinned clips stay at the top of the list for quick access:
 - Sort order: pinned clips first, then the rest by recency
 - **Move to top** in Main Clipboard with an unpinned clip also copies it back to the live clipboard
 
-> ℹ️ CyberPaste does not have a separate "favorites" feature — pinning is the way to keep clips at hand.
+> ℹ️ CyberPaste does not have a separate "favorites" feature; pinning is the way to keep clips at hand.
 
 ---
 
@@ -94,7 +94,7 @@ Right-click any clip for actions:
 ### Detail Panel
 Press `I` to toggle the clip detail sidebar, with the full content preview, metadata, and actions to **copy**, **preview** (images) and **pin/unpin**.
 
-> ℹ️ The detail panel has no edit action — clips are edited via the context menu (**Edit**), which opens the editor.
+> ℹ️ The detail panel has no edit action; clips are edited via the context menu (**Edit**), which opens the editor.
 
 ### Edit Clip
 Open the editor to modify clip content:

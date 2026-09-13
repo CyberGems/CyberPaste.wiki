@@ -134,4 +134,4 @@ See [AI Actions](AI-Actions) for details.
 | **Export backup** | Saves a JSON file with clips, folders, images, and settings |
 | **Import backup** | Restores from a backup file (asks for confirmation, then reloads) |
 
-> ℹ️ There is no separate "export settings" or "reset to defaults" button — the backup includes your settings, and importing a backup replaces the current state.
+> ℹ️ There is no separate "export settings" or "reset to defaults" button, the backup includes your settings, and importing a backup replaces the current state.

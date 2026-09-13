@@ -1,6 +1,6 @@
 # AI Actions
 
-CyberPaste includes AI-powered actions that process your clipboard content — summarizing, translating, explaining code, and fixing grammar. They work with any OpenAI-compatible API provider.
+CyberPaste includes AI-powered actions that process your clipboard content, summarizing, translating, explaining code, and fixing grammar. They work with any OpenAI-compatible API provider.
 
 ---
 
@@ -12,14 +12,14 @@ The AI actions process clip content through customizable prompts:
 - Results appear in a dialog with a copy option
 
 ### Workflow
-1. Select a clip (text, code, URL — or HTML/RTF, which are stripped to plain text)
+1. Select a clip (text, code, URL, or HTML/RTF, which are stripped to plain text)
 2. Open AI actions (right-click or detail panel)
 3. Choose an action (Summarize, Translate, etc.)
 4. AI processes the content
 5. View result in dialog
 6. Copy the result
 
-> ℹ️ An API key is required. Images are not supported — AI works on text content only.
+> ℹ️ An API key is required. Images are not supported; AI works on text content only.
 
 > ℹ️ The last result of each action is cached in the clip's metadata (`ai_summary`, `ai_translation`, `ai_explanation`, `ai_grammar_fix`).
 
@@ -40,14 +40,14 @@ Each of the four actions can be customized:
 - **Custom display name** (shown in menus; defaults to the localized label)
 - **Custom prompt** (used as the system prompt)
 
-> ℹ️ You cannot create new actions beyond these four, and there are no per-action provider settings — the provider is global (Settings → AI).
+> ℹ️ You cannot create new actions beyond these four, and there are no per-action provider settings; the provider is global (Settings → AI).
 
 ---
 
 ## Supported Providers
 
 ### Built-in Providers
-Selecting a provider auto-fills its base URL and default model — you only add your API key. Any model from the provider's list (or any other name) can be typed into the model field.
+Selecting a provider auto-fills its base URL and default model; you only add your API key. Any model from the provider's list (or any other name) can be typed into the model field.
 
 | Provider | Default Base URL | Default Model |
 |---|---|---|
@@ -118,7 +118,7 @@ After processing, the result dialog shows:
 - AI-generated result
 - **Copy** button to copy the result
 
-> ℹ️ There are no Replace or Regenerate buttons — run the action again from the context menu to regenerate, and paste or edit manually to replace content.
+> ℹ️ There are no Replace or Regenerate buttons; run the action again from the context menu to regenerate, and paste or edit manually to replace content.
 
 ---
 

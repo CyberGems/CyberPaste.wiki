@@ -58,7 +58,7 @@ When an ignored app is the source of a clipboard event:
 
 ## Ghost Content Filtering
 
-Empty or meaningless clipboard content (empty text, whitespace-only, trivial RTF) is always discarded automatically during capture — no configuration needed. See [Clipboard Engine](Clipboard-Engine).
+Empty or meaningless clipboard content (empty text, whitespace-only, trivial RTF) is always discarded automatically during capture, no configuration needed. See [Clipboard Engine](Clipboard-Engine).
 
 ---
 

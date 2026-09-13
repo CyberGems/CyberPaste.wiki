@@ -87,4 +87,4 @@ You can point the capture and startup sounds at your own files:
 
 ## Notification Privacy
 
-Toasts show the same **clip preview** as the clipboard cards — there is no "hide content" mode. If a source application is sensitive, add it to the **Ignored Applications** list (Settings → Privacy) so nothing from it is captured or notified at all.
+Toasts show the same **clip preview** as the clipboard cards: there is no "hide content" mode. If a source application is sensitive, add it to the **Ignored Applications** list (Settings → Privacy) so nothing from it is captured or notified at all.

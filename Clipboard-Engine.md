@@ -19,7 +19,7 @@ Code clips are automatically detected and rendered with syntax highlighting:
 - Language badge displayed on clip card
 
 ### HTML
-HTML-formatted clipboard content is preserved — but only when it adds real value:
+HTML-formatted clipboard content is preserved, but only when it adds real value:
 - Browsers place both `text/plain` and `text/html` on the clipboard; CyberPaste prefers the plain text
 - HTML is only classified as an HTML clip when it contains structural rich elements (tables, images, iframes) or when no plain text was provided
 - This keeps web copies clean instead of storing DOM wrappers
@@ -68,7 +68,7 @@ When the same content is copied again:
 Empty or meaningless clipboard content is always discarded automatically:
 - Empty or whitespace-only text is never stored
 - Trivial/noise RTF bodies (font tables only) are skipped
-- No configuration needed — this is built into the capture pipeline
+- No configuration needed; this is built into the capture pipeline
 
 > ℹ️ The legacy `ignore_ghost_clips` flag (no longer exposed in Settings) additionally skips clips whose source application cannot be identified. It defaults to off.
 
@@ -101,7 +101,7 @@ Each clip stores:
 | `created_at` | Capture timestamp |
 | `last_accessed` | Last access timestamp |
 
-> OCR results and code language are not stored as columns — OCR "Save to clip" creates a new text clip, and code language lives in metadata.
+> OCR results and code language are not stored as columns; OCR "Save to clip" creates a new text clip, and code language lives in metadata.
 
 ---
 

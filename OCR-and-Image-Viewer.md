@@ -22,7 +22,7 @@ CyberPaste includes a full-screen image viewer with local OCR text extraction, a
 | **Window memory** | Size, position and maximized state are remembered |
 | **Title-bar menu** | Full window menu (since v1.20) |
 
-> ℹ️ The viewer does not rotate or export images to files — for that, use an external editor.
+> ℹ️ The viewer does not rotate or export images to files, for that, use an external editor.
 
 ### External Editor
 Configure an external image editor:
@@ -36,7 +36,7 @@ Configure an external image editor:
 
 ### How OCR Works
 1. Right-click an image clip → **Extract text (OCR)** (or open the OCR drawer from the viewer)
-2. CyberPaste uses the Windows.Media.Ocr API — fully local, nothing leaves your machine
+2. CyberPaste uses the Windows.Media.Ocr API; fully local, nothing leaves your machine
 3. The image is preprocessed and upscaled before recognition for better accuracy
 4. Text is reconstructed with layout awareness (line grouping and indentation estimation)
 5. Results appear in the viewer's OCR drawer and can be opened as an editable result dialog

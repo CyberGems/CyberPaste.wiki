@@ -31,7 +31,7 @@ Until the package is published, use the NSIS installer or portable ZIP below. Th
 
 ### Installer (NSIS)
 1. Download the latest `*-setup.exe` installer from [Releases](https://github.com/CyberGems/CyberPaste/releases/latest)
-2. Run the installer — the setup lets you choose a **per-user** or **per-machine (Program Files)** install
+2. Run the installer; the setup lets you choose a **per-user** or **per-machine (Program Files)** install
 3. Follow the setup wizard
 4. Launch CyberPaste
 
@@ -41,16 +41,16 @@ Until the package is published, use the NSIS installer or portable ZIP below. Th
 3. Run `CyberPaste.exe`
 
 **Portable vs installed:**
-- Shares the same user data and settings as the installed build — deleting the portable folder does **not** delete your clipboard history
+- Shares the same user data and settings as the installed build; deleting the portable folder does **not** delete your clipboard history
 - Does not register Windows autostart and does not auto-update (to update: close CyberPaste, download the next ZIP, replace the executable)
-- Do not run the portable and installed builds at the same time — they share the same clipboard monitor, global shortcut, tray integration, and profile
+- Do not run the portable and installed builds at the same time; they share the same clipboard monitor, global shortcut, tray integration, and profile
 - WebView2 must already be available on the system (it is not bundled)
 
 > Release notes include **SHA256 checksums** so you can verify the downloaded installer or portable ZIP.
 
 ### Windows SmartScreen
 
-Windows may show a SmartScreen warning the first time you run the CyberPaste installer — this is expected until Windows builds enough reputation for the file. The same can appear when launching the portable build. (Checksums verify file integrity; SmartScreen is a separate reputation-based warning.)
+Windows may show a SmartScreen warning the first time you run the CyberPaste installer; this is expected until Windows builds enough reputation for the file. The same can appear when launching the portable build. (Checksums verify file integrity; SmartScreen is a separate reputation-based warning.)
 
 To continue:
 
@@ -133,7 +133,7 @@ CyberPaste ships signed updates through the Tauri updater plugin.
 1. Open **About** (title-bar menu or window branding) → **Check Now**
 2. Or: download the latest NSIS setup from [Releases](https://github.com/CyberGems/CyberPaste/releases/latest) and run it
 
-> ℹ️ **Portable builds** do not check for or install updates automatically — download the next portable ZIP, close CyberPaste, and replace the executable.
+> ℹ️ **Portable builds** do not check for or install updates automatically; download the next portable ZIP, close CyberPaste, and replace the executable.
 
 ---
 
@@ -167,6 +167,6 @@ CyberPaste ships signed updates through the Tauri updater plugin.
 
 ### Auto-Start Entry
 - If you disable **Start with Windows** in Settings before uninstalling, the Run entry is removed cleanly
-- If the toggle was ON, the entry under `HKCU\Software\Microsoft\Windows\CurrentVersion\Run` may remain — remove it manually (or re-run the old app, toggle OFF, uninstall)
+- If the toggle was ON, the entry under `HKCU\Software\Microsoft\Windows\CurrentVersion\Run` may remain; remove it manually (or re-run the old app, toggle OFF, uninstall)
 
 > ⚠️ To remove all data, manually delete `%APPDATA%\CyberPaste` and `%APPDATA%\me.cybergems.cyberpaste` after uninstalling.

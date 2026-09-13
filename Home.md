@@ -1,6 +1,6 @@
 # Welcome to the CyberPaste Wiki!
 
-**CyberPaste** is a beautiful, privacy-focused clipboard history manager for Windows. It stores everything you copy — text, code, images, files, URLs — in a local SQLite database, so you can recall any clip at any time. Search, organize, pin, edit, and paste instantly.
+**CyberPaste** is a beautiful, privacy-focused clipboard history manager for Windows. It stores everything you copy (text, code, images, files, URLs) in a local SQLite database, so you can recall any clip at any time. Search, organize, pin, edit, and paste instantly.
 
 Here you can learn about the functions and detailed usage of CyberPaste.
 
@@ -24,7 +24,7 @@ Here you can learn about the functions and detailed usage of CyberPaste.
 ## Getting Started
 
 1. Download the latest installer from [Releases](https://github.com/CyberGems/CyberPaste/releases/latest)
-2. Copy anything — CyberPaste captures it automatically
+2. Copy anything: CyberPaste captures it automatically
 3. Press `Ctrl+Shift+V` to open the clipboard window
 4. Search, click, or navigate to paste any previous clip
 
