@@ -2,6 +2,9 @@
 
 ### [Home](Home)
 
+**Start Here**
+- [How Do You Use CyberPaste?](How-Do-You-Use)
+
 - [Clipboard Engine](Clipboard-Engine)
 - [View Modes](View-Modes)
 - [Organization](Organization)

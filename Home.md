@@ -8,6 +8,8 @@
 
 Here you can learn about the functions and detailed usage of CyberPaste.
 
+> New here? Start with [How do you use CyberPaste?](How-Do-You-Use) for simple everyday examples.
+
 ---
 
 ## Key Features at a Glance
@@ -37,6 +39,9 @@ Here you can learn about the functions and detailed usage of CyberPaste.
 ---
 
 ## Document Index
+
+### Start Here
+- [How Do You Use CyberPaste?](How-Do-You-Use) — Simple everyday examples for new users
 
 ### Core Features
 - [Clipboard Engine](Clipboard-Engine) — Content types, monitoring, capture
