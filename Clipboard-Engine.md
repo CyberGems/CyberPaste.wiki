@@ -64,13 +64,14 @@ When the same content is copied again:
 - A duplicate toast notification appears (configurable)
 - No duplicate entry is created
 
-### Ghost Clip Filtering
-Empty or meaningless clipboard content is always discarded automatically:
-- Empty or whitespace-only text is never stored
-- Trivial/noise RTF bodies (font tables only) are skipped
-- No configuration needed; this is built into the capture pipeline
+### Automatic Clipboard Noise Filtering
+CyberPaste validates clipboard content before creating a history entry. This filtering is always active and has no Settings toggle:
+- Empty clipboard-clear events do not create clips
+- Empty or whitespace-only text is not stored
+- RTF payloads that contain only formatting tables or other non-content are skipped
+- Valid content is kept even when Windows cannot identify its source application
 
-> ℹ️ The legacy `ignore_ghost_clips` flag (no longer exposed in Settings) additionally skips clips whose source application cannot be identified. It defaults to off.
+This filtering is based on the captured content, not on whether the source application is known. Its purpose is to prevent empty or meaningless entries without losing legitimate clips.
 
 ### Smart Monitoring
 - **Process-aware**: Identifies which application the clip came from (name + icon)

@@ -56,9 +56,9 @@ When an ignored app is the source of a clipboard event:
 
 ---
 
-## Ghost Content Filtering
+## Automatic Clipboard Noise Filtering
 
-Empty or meaningless clipboard content (empty text, whitespace-only, trivial RTF) is always discarded automatically during capture, no configuration needed. See [Clipboard Engine](Clipboard-Engine).
+CyberPaste automatically discards empty clipboard-clear events, whitespace-only text and RTF payloads that contain no meaningful content. The check runs before a history entry is created, is always active and has no Settings toggle. It examines the content itself, so a valid clip is not rejected merely because Windows cannot identify its source application. See [Clipboard Engine](Clipboard-Engine).
 
 ---
 

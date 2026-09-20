@@ -22,7 +22,7 @@ Here you can learn about the functions and detailed usage of CyberPaste.
 | **AI Actions** | Summarize, translate, explain code, fix grammar |
 | **OCR** | Extract text from images via Windows Media OCR |
 | **Notifications** | Smart HUD toasts with countdown timers |
-| **Privacy** | 100% local-first, ignore sensitive apps, ghost clip filtering |
+| **Privacy** | 100% local-first, ignore sensitive apps, automatic clipboard noise filtering |
 | **Customization** | 4 themes, Mica effects, global hotkey, auto-paste |
 
 ---

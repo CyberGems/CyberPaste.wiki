@@ -37,8 +37,8 @@ Default is 300 clips. Configure it with the **History limit** slider in Settings
 ### Does CyberPaste detect cut operations?
 Yes. CyberPaste detects Ctrl+X and Shift+Delete via global keyboard hooks.
 
-### What are ghost clips?
-Ghost clips are empty or minimal clipboard events (single whitespace, empty clipboard clears, trivial RTF). They are always discarded automatically; no configuration needed.
+### What does automatic clipboard noise filtering remove?
+CyberPaste discards empty clipboard-clear events, whitespace-only text and RTF payloads that contain formatting data but no meaningful content. This check happens before a history entry is created, is always active and has no Settings toggle. Valid clips are still saved when Windows cannot identify their source application.
 
 ### Can I edit clips after capturing them?
 Yes. Right-click a clip → Edit. This opens the edit modal, where you can modify the content and save with `Ctrl+S` or `Ctrl+Enter` (`Escape` cancels).
