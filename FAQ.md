@@ -56,6 +56,19 @@ Yes. Use the filter chips: All, Text, Code, Images, Links, Files.
 ### Is search case-insensitive?
 Yes. Search is case-insensitive by default.
 
+### Does CyberPaste remember recent searches?
+Yes. Recent searches are stored locally with most-recently-used ordering. Open the search history menu to reuse a query or clear the history. `%` and `_` are treated as literal characters, not wildcards.
+
+---
+
+## Export and Progress
+
+### Can I save an individual clip?
+Yes. Use **Save As** from a clip's context menu or from its content window. CyberPaste supports images, text, HTML, RTF, URLs, original files, and multi-file clips. The export does not modify the original clip.
+
+### Are achievements sent anywhere?
+No. Achievements and usage progress stay in the local profile. You can disable progress or reset it from Settings → Achievements & Progress. Manual and automatic backups include the progress snapshot.
+
 ---
 
 ## AI Actions
@@ -89,7 +102,7 @@ No. All data stays in a local SQLite database on your machine.
 Go to Settings → General → Ignored applications. Add the executable name or path.
 
 ### Can I export my data?
-Yes. Settings → Maintenance → Backup & Restore → **Export backup**. The backup is a JSON file with clips, folders, images, and settings.
+Yes. Settings → Maintenance → Backup & Restore → **Export backup**. The backup is a JSON file with clips, folders, images, settings, and local progress. For an individual clip, use **Save As** from its context menu.
 
 ### How do I delete all history?
 Settings → Maintenance → **Clear History** (with confirmation). It is also available in the title-bar menu.

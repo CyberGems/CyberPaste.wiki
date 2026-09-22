@@ -12,6 +12,7 @@
 - [OCR & Image Viewer](OCR-and-Image-Viewer)
 - [Notifications](Notifications)
 - [Privacy & Security](Privacy-and-Security)
+- [Achievements & Progress](Achievements-and-Progress)
 - [Settings](Settings)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [Installation & Setup](Installation-and-Setup)

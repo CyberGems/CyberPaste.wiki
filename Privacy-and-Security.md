@@ -91,15 +91,17 @@ The SQLite database is a standard, unencrypted file:
 ## Export and Backup
 
 ### Export Data
-Export a full backup (clips, folders, images, and settings):
+Export a full backup (clips, folders, images, settings, and local progress):
 1. Go to Settings → Maintenance → Backup & Restore
 2. Click **Export backup**
+
+You can also use **Save As** on an individual clip or content viewer. These exports stay local and do not modify the original clip.
 
 ### Import Data
 1. Go to Settings → Maintenance → Backup & Restore
 2. Click **Import backup** and confirm
 
-The backup format is standard JSON and can be processed by other tools.
+The backup format is standard JSON and can be processed by other tools. Older backups without a progress snapshot remain importable and do not erase existing local progress.
 
 ---
 

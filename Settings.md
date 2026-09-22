@@ -1,6 +1,6 @@
 # Settings
 
-CyberPaste is configured through a multi-tab Settings window with seven tabs: **General**, **Folders**, **Full Mode**, **Compact Mode**, **AI Processing**, **Notifications**, and **Maintenance**.
+CyberPaste is configured through a multi-tab Settings window with eight tabs: **General**, **Folders**, **Full Mode**, **Compact Mode**, **AI Processing**, **Notifications**, **Maintenance**, and **Achievements & Progress**.
 
 ---
 
@@ -131,7 +131,21 @@ See [AI Actions](AI-Actions) for details.
 ### Backup & Restore
 | Action | Description |
 |---|---|
-| **Export backup** | Saves a JSON file with clips, folders, images, and settings |
+| **Export backup** | Saves a JSON file with clips, folders, images, settings, and local progress |
 | **Import backup** | Restores from a backup file (asks for confirmation, then reloads) |
 
 > ℹ️ There is no separate "export settings" or "reset to defaults" button, the backup includes your settings, and importing a backup replaces the current state.
+
+---
+
+## Achievements & Progress
+
+Progress is optional, local-only, and enabled by default. The tab displays lifetime totals, active days, the original profile date, and long-term achievements.
+
+| Setting | Description |
+|---|---|
+| **Usage progress** | Enable or disable new local counters without deleting existing progress |
+| **Achievement notifications** | Show or hide unlock notifications independently |
+| **Reset progress** | Delete counters and unlocked achievements without deleting clips |
+
+The original profile date is preserved when progress is reset. See [Achievements & Progress](Achievements-and-Progress) for the complete list of milestones and backup behavior.

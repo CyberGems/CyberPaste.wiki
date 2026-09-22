@@ -22,6 +22,7 @@ Here you can learn about the functions and detailed usage of CyberPaste.
 | **AI Actions** | Summarize, translate, explain code, fix grammar |
 | **OCR** | Extract text from images via Windows Media OCR |
 | **Notifications** | Smart HUD toasts with countdown timers |
+| **Achievements** | Optional local-only progress and long-term milestones |
 | **Privacy** | 100% local-first, ignore sensitive apps, automatic clipboard noise filtering |
 | **Customization** | 4 themes, Mica effects, global hotkey, auto-paste |
 
@@ -53,6 +54,7 @@ Here you can learn about the functions and detailed usage of CyberPaste.
 
 ### Configuration
 - [Privacy & Security](Privacy-and-Security) — Local-first, ignored apps, data
+- [Achievements & Progress](Achievements-and-Progress) — Local statistics, milestones, and backup behavior
 - [Settings](Settings) — All configurable options
 - [Keyboard Shortcuts](Keyboard-Shortcuts) — Complete shortcut reference
 - [Installation & Setup](Installation-and-Setup) — Install, build, auto-start
@@ -64,6 +66,13 @@ Here you can learn about the functions and detailed usage of CyberPaste.
 ---
 
 ## What's New
+
+### v1.21.0 (2026-09-22)
+- **Achievements & progress** — Optional local-only statistics, long-term milestones up to 25,000 clips, active-day tracking, and backup-safe progress snapshots
+- **Quiet hours** — Configurable notification quiet hours that also suppress associated sounds while preserving critical alerts
+- **Save As** — Export clips directly from context menus or content windows as images, text, HTML, RTF, URLs, original files, and multi-file packages
+- **Search history** — Persistent recent searches with MRU ordering, clear controls, literal wildcard handling, and a dedicated no-results state
+- **Lock and tray polish** — Wrong PIN attempts clear and refocus the input, native dialogs stay attached to the main window, and tray guidance is branded and bilingual
 
 ### v1.20.0 (2026-09-07)
 - **AI Settings** — New **Meta (Muse Spark)** provider, prompt editor with rename/reset and descriptions, themed tooltips, and improved bidirectional translation defaults

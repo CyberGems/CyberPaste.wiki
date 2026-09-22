@@ -18,11 +18,12 @@ CyberPaste includes a full-screen image viewer with local OCR text extraction, a
 | **Fit to window** | Auto-fits the image when opened |
 | **Actual size** | Double-click toggles between fit and 1:1 |
 | **Copy** | Copy the image back to the clipboard |
+| **Save As** | Export the image as a PNG through the native Windows dialog |
 | **OCR drawer** | In-viewer panel with the extracted text (copy / close) |
 | **Window memory** | Size, position and maximized state are remembered |
 | **Title-bar menu** | Full window menu (since v1.20) |
 
-> ℹ️ The viewer does not rotate or export images to files, for that, use an external editor.
+The viewer can save the displayed image as a PNG. Other image editing operations still use the configured external editor.
 
 ### External Editor
 Configure an external image editor:
@@ -48,6 +49,7 @@ Configure an external image editor:
 ### OCR Result Dialog
 - Extracted text in an editable text box
 - **Copy** button
+- **Save As** button (exports the OCR result as a text file)
 - **Save to clip** button (creates a new text clip)
 - **Auto-copy** toggle (persisted per installation; on by default)
 

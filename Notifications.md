@@ -49,6 +49,12 @@ Toasts appear as compact cards:
 | **Click action** | What happens when you click a toast |
 | **Show action messages** | Confirmation toasts for actions |
 
+### Quiet Hours
+
+Enable **Quiet hours** in Settings → Notifications and choose a start and end time. During the configured window, non-critical notifications and their associated sounds are suppressed. Critical alerts continue to appear.
+
+Quiet hours cover capture, duplicate, copy, welcome, and other routine feedback sounds. They do not disable clipboard capture or delete notifications from history.
+
 ---
 
 ## Toast Click Actions
