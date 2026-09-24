@@ -67,6 +67,12 @@ Here you can learn about the functions and detailed usage of CyberPaste.
 
 ## What's New
 
+### v1.22.0 (2026-09-24)
+- **Keyboard-first search history** — `Ctrl+H` opens the menu with the first query selected; arrow keys and Enter work consistently in Full and Compact modes
+- **Unified title-bar shortcuts** — Peek (`Ctrl+E`), reset size (`Ctrl+R`), More (`Ctrl+.`), maximize (`Ctrl+F11`), and Compact layout (`Ctrl+L`) now share the Ctrl modifier
+- **Adaptive menus and peek controls** — More repositions and scrolls when needed, while peek controls sit beside the relevant filters/search controls without a persistent highlight
+- **About and window polish** — Dismissible update feedback, diagnostic copying, randomized CyberGems recommendations, and more reliable secondary-window focus
+
 ### v1.21.0 (2026-09-22)
 - **Achievements & progress** — Optional local-only statistics, long-term milestones up to 25,000 clips, active-day tracking, and backup-safe progress snapshots
 - **Quiet hours** — Configurable notification quiet hours that also suppress associated sounds while preserving critical alerts

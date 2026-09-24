@@ -43,7 +43,7 @@ Hover over a card to see an expanded preview without opening the clip (toggle: `
 | **Show number** | Sequential number on cards |
 | **Type filter** | Default filter chip |
 | **Show HUD** | Heads-up display in the title bar |
-| **Show peek** | Hover peek toggle |
+| **Show peek** | Hover peek toggle (`Ctrl+E`) |
 
 ### HUD (Heads-Up Display)
 When enabled, the title bar shows a cycling **keyboard shortcut hints** badge (`Ctrl+F`, `Enter`, `Del`, `Ctrl+P`, `I`, `Esc`) plus the configured **global hotkey**.
@@ -81,7 +81,7 @@ Each row displays:
 |---|---|
 | **Row height** | Height of each clip row |
 | **Auto-height** | Auto-adjust row to content |
-| **Peek enabled** | Hover to preview full content |
+| **Peek enabled** | Hover to preview full content (`Ctrl+E`) |
 | **Show source icon** | Application icon on rows |
 | **Show time** | Timestamp on rows |
 | **Show type icon** | Type icon on rows |
@@ -140,6 +140,9 @@ Click a chip to filter. The chip shows a live count of matching clips. Since v1.
 | **I** | Toggle the detail panel |
 | **PageUp / PageDown** | Scroll by page |
 | **Home / End** | Jump to first / last clip |
+
+### Search History
+Press `Ctrl+H` to open the recent-search menu. The first item is selected immediately in both modes; use `↑` / `↓` to move, `Enter` to reuse a query, and `Escape` to close the menu. Hover previews and tooltips stay suppressed while the menu is open.
 
 ### Mouse Navigation
 - **Click** — Paste clip

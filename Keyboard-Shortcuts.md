@@ -41,6 +41,11 @@ Perform actions on selected clips:
 | **Space** | Open the selected clip's action menu (arrows + Enter to choose) |
 | **I** | Toggle the clip detail panel |
 | **Ctrl+P** | Pin / unpin selected clip |
+| **Ctrl+E** | Toggle hover peek |
+| **Ctrl+R** | Reset window size |
+| **Ctrl+.** | Open the title-bar More menu |
+| **Ctrl+F11** | Maximize / restore the window |
+| **Ctrl+L** | Toggle the Compact layout |
 | **Delete** | Delete selected clip |
 | **Ctrl+Z** | Undo delete |
 | **Ctrl+A** | Select all clips (bulk mode) |
@@ -58,6 +63,7 @@ Perform actions on selected clips:
 | Shortcut | Action |
 |---|---|
 | **Ctrl+F** | Focus search box |
+| **Ctrl+H** | Open search history and select the first recent query |
 | **Any typing** | Type-to-search (a printable key activates and fills the search) |
 | **Ctrl+Backspace** | Clear search (while search is focused) |
 | **Escape** | Clear search query, then close |
@@ -120,5 +126,5 @@ Not keyboard shortcuts, but related quick access:
 
 | Menu | Items |
 |---|---|
-| **Title-bar menu (⋯)** | Clear History (with confirmation), documentation, wiki, changelog, GitHub, About |
+| **Title-bar menu (⋯)** | Reset window size, Clear History (with confirmation), documentation, wiki, changelog, GitHub, About |
 | **Clip context menu** | Paste, copy, edit, pin, **move to top/bottom**, move to folder, AI actions, delete |

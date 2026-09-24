@@ -57,7 +57,7 @@ Yes. Use the filter chips: All, Text, Code, Images, Links, Files.
 Yes. Search is case-insensitive by default.
 
 ### Does CyberPaste remember recent searches?
-Yes. Recent searches are stored locally with most-recently-used ordering. Open the search history menu to reuse a query or clear the history. `%` and `_` are treated as literal characters, not wildcards.
+Yes. Recent searches are stored locally with most-recently-used ordering. Press `Ctrl+H` to open the history menu, reuse a query with the arrow keys and `Enter`, or clear the history. `%` and `_` are treated as literal characters, not wildcards.
 
 ---
 

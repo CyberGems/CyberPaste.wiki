@@ -37,6 +37,17 @@ CyberPaste is configured through a multi-tab Settings window with eight tabs: **
 | **Toggle window** | Main hotkey (default: Ctrl+Shift+V) |
 | **View mode toggle** | Switch Full/Compact (default: Ctrl+M) |
 
+Title-bar actions use consistent `Ctrl` shortcuts:
+
+| Shortcut | Action |
+|---|---|
+| **Ctrl+E** | Toggle hover peek |
+| **Ctrl+R** | Reset window size |
+| **Ctrl+.** | Open the More menu |
+| **Ctrl+F11** | Maximize / restore |
+| **Ctrl+L** | Toggle Compact layout |
+| **Ctrl+H** | Open search history |
+
 ### Privacy
 | Setting | Description |
 |---|---|
