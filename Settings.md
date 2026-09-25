@@ -10,7 +10,7 @@ CyberPaste is configured through a multi-tab Settings window with eight tabs: **
 | Setting | Description |
 |---|---|
 | **Language** | Auto (system), Deutsch, English, Español, Français, 日本語, 中文 |
-| **Theme** | Dark, Light, CyberPaste (neon), System |
+| **Theme** | 3 themes: Light, Dark, and CyberPaste. System is a fourth option that follows Windows. The frosted window is part of the CyberPaste theme, not a separate material setting |
 | **Round corners** | Window corner rounding |
 | **Title bar animation** | Animated title bar effects |
 
