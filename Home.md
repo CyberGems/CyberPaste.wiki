@@ -67,6 +67,12 @@ Here you can learn about the functions and detailed usage of CyberPaste.
 
 ## What's New
 
+### v1.23.0 (2026-09-25)
+- **Hide on outside click** — Clicking the desktop or another app hides the window again in Full and Compact, including when it stays above other windows
+- **Plain sentences** — Styled clipboard HTML that is only a colored sentence is stored as plain text; tables and other real HTML stay HTML
+- **Search and folders** — Search history sits inside the field, `Ctrl+F` focuses search, and folder shortcuts are `Ctrl+←/→` in Full and `←/→` in Compact
+- **Compact hints** — The footer slowly rotates search, folder, and peek hints in the same muted style, and folder changes use a short quiet highlight
+
 ### v1.22.0 (2026-09-24)
 - **Keyboard-first search history** — `Ctrl+H` opens the menu with the first query selected; arrow keys and Enter work consistently in Full and Compact modes
 - **Unified title-bar shortcuts** — Peek (`Ctrl+E`), reset size (`Ctrl+R`), More (`Ctrl+.`), maximize (`Ctrl+F11`), and Compact layout (`Ctrl+L`) now share the Ctrl modifier

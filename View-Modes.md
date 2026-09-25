@@ -68,6 +68,8 @@ Two folder navigation styles:
 | **Sidebar** | Vertical folder list on the left |
 | **Horizontal bar** | Folder tabs across the top |
 
+The Compact footer keeps Enter-to-paste and Esc-to-hide fixed. The center line slowly rotates type-to-search, folder arrows, and the peek shortcut, in the same muted text. While a search, filter, or folder is active, that center shows the clip count instead.
+
 ### Clip Rows
 Each row displays:
 - **Content preview** — Single-line text or thumbnail
@@ -134,7 +136,7 @@ Click a chip to filter. The chip shows a live count of matching clips. Since v1.
 |---|---|
 | **↑ ↓** | Navigate clips (list direction) |
 | **← →** | Move between cards (Full) or switch folders (Compact) |
-| **Ctrl+← / Ctrl+→** | Switch folders (Full mode) |
+| **Ctrl+← / Ctrl+→** | Switch folders in both modes. In Compact, `←` / `→` alone do the same |
 | **Enter** | Paste selected clip |
 | **Space** | Open the selected clip's action menu |
 | **I** | Toggle the detail panel |

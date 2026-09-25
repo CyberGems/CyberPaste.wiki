@@ -18,6 +18,7 @@ CyberPaste is configured through a multi-tab Settings window with eight tabs: **
 | Setting | Description |
 |---|---|
 | **Start with Windows** | Auto-launch at sign-in |
+| **Hide when focus is lost** | Hide the window after a click outside it. Pinning the window keeps it open |
 | **Image editor path** | External image editor for "Open external viewer" |
 
 ### Clipboard & Capture

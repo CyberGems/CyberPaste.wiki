@@ -22,6 +22,7 @@ Code clips are automatically detected and rendered with syntax highlighting:
 HTML-formatted clipboard content is preserved, but only when it adds real value:
 - Browsers place both `text/plain` and `text/html` on the clipboard; CyberPaste prefers the plain text
 - HTML is only classified as an HTML clip when it contains structural rich elements (tables, images, iframes) or when no plain text was provided
+- A styled fragment that is only a sentence, such as a colored span wrapped in `StartFragment`, is stored as that visible text
 - This keeps web copies clean instead of storing DOM wrappers
 
 ### RTF
