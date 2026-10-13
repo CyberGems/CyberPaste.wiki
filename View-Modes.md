@@ -56,7 +56,7 @@ Compact Mode provides a high-density list for maximum clip visibility.
 
 ### Layout
 - **Single-column list** — Maximum clips visible at once
-- **Row height** — Configurable compact row height
+- **Row height & density zoom** — Configurable row height; `Ctrl+Wheel` dynamically cycles row density (Small 34px, Medium 40px, Large 48px)
 - **Hover peek** — Hover over a clip to see full preview
 - **Auto-height** — Row height adjusts to content
 - **Image peek** — Image clips show a thumbnail preview on hover
@@ -68,7 +68,7 @@ Two folder navigation styles:
 | **Sidebar** | Vertical folder list on the left |
 | **Horizontal bar** | Folder tabs across the top |
 
-The Compact footer keeps Enter-to-paste and Esc-to-hide fixed. The center line slowly rotates type-to-search, folder arrows, and the peek shortcut, in the same muted text. While a search, filter, or folder is active, that center shows the clip count instead.
+The Compact footer keeps Enter-to-paste and Esc-to-hide fixed. The center line slowly rotates type-to-search, folder arrows, hover peek, and density zoom shortcuts in the same muted text. While a search, filter, or folder is active, that center shows the clip count instead.
 
 ### Clip Rows
 Each row displays:

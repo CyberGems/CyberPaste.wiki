@@ -54,7 +54,7 @@ Perform actions on selected clips:
 | **Shift+F10 / Context Menu key** | Open the selected clip's context menu |
 | **Escape** | Clear search / close modal / close window |
 
-> ℹ️ The title bar cycles these hints in the HUD: `Ctrl+F`, `Enter`, `Del`, `Ctrl+P`, `I`, `Esc`.
+> ℹ️ The title bar cycles these hints in the HUD: `Ctrl+F`, `Enter`, `Del`, `Ctrl+P`, `Ctrl+Wheel`, `I`, `Esc`.
 
 ---
 
@@ -77,7 +77,7 @@ Adjust the view and zoom:
 | Shortcut | Action |
 |---|---|
 | **Ctrl+M** | Toggle Full / Compact mode |
-| **Ctrl+Wheel** | Adjust grid zoom in Full mode (0.6× – 1.75×) |
+| **Ctrl+Wheel** | Adjust grid zoom in Full mode (0.6× – 1.75×) or row density in Compact mode (Small / Medium / Large) |
 
 ---
 
