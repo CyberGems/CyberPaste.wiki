@@ -1,29 +1,30 @@
-# OCR & Image Viewer
+# Visor & OCR Inspection
 
-CyberPaste includes a full-screen image viewer with local OCR text extraction, allowing you to view clipboard images and pull text out of them without leaving the app.
+CyberPaste includes an adaptive media visor with local OCR text extraction, allowing you to inspect all clip types (images, text, code, rich text, HTML, URLs, and files) with full zoom, pan, and metadata tools without leaving the app.
 
 ---
 
-## Image Viewer
+## Universal Media Visor
 
-### Opening the Viewer
-- Right-click an image clip → **View** (preview modal) or **Open full viewer** (full-screen window)
-- **Extract text (OCR)** from the same context menu opens the viewer with the OCR drawer
+### Opening the Visor
+- Right-click any clip → **View** (preview modal) or **Open full viewer** (full-screen window)
+- Double-click or press `Enter` on content cards where configured
+- **Extract text (OCR)** on image clips opens the viewer directly with the OCR drawer
 
-### Viewer Features
+### Visor Features
 | Feature | Description |
 |---|---|
-| **Zoom** | Mouse wheel or buttons, 5% – 800% |
-| **Pan** | Click and drag when zoomed in |
-| **Fit to window** | Auto-fits the image when opened |
-| **Actual size** | Double-click toggles between fit and 1:1 |
-| **Copy** | Copy the image back to the clipboard |
-| **Save As** | Export the image as a PNG through the native Windows dialog |
-| **OCR drawer** | In-viewer panel with the extracted text (copy / close) |
-| **Window memory** | Size, position and maximized state are remembered |
-| **Title-bar menu** | Full window menu (since v1.20) |
+| **Adaptive content inspection** | Universal viewer displaying high-resolution images, styled text, syntax-highlighted code, rendered HTML/RTF, link targets, and file icons |
+| **VISOR badge & metadata footer** | Header VISOR indicator and compact footer showing clip type, originating source app, and capture timestamps |
+| **Flash-free reveal** | Window opens hidden and displays only after theme styles load, eliminating white flashes |
+| **Zoom & Pan** | Mouse wheel or toolbar buttons (5% – 800%) for media, with drag-to-pan when enlarged |
+| **Fit to window** | Auto-fits content when opened; double-click toggles between fit and 1:1 scale |
+| **Copy & Export** | One-click copy or Save As export via native Windows file dialogs |
+| **OCR drawer** | Embedded panel with extracted text from images (copy / save / close) |
+| **Window memory** | Size, position, and maximized state are remembered across sessions with screen edge validation |
+| **Title-bar menu** | Full window control menu with theme awareness |
 
-The viewer can save the displayed image as a PNG. Other image editing operations still use the configured external editor.
+The visor can save the displayed content directly. External image editing operations still use the configured external editor.
 
 ### External Editor
 Configure an external image editor:

@@ -25,6 +25,7 @@ CyberPaste is configured through a multi-tab Settings window with eight tabs: **
 | Setting | Description |
 |---|---|
 | **History limit** | Maximum clips to retain — slider 50 – 1000, step 50 (default 300) |
+| **Auto-delete history** | Automatically cleans unpinned history older than the configured period (1 day up to 1 year; disabled by default) |
 | **Auto-paste** | Paste the clip after selecting it |
 | **Auto-inject paste** | Simulates Ctrl+V after pasting (requires auto-paste) |
 | **Reset view on paste** | Return to the default view after pasting |

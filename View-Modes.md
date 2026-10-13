@@ -10,7 +10,9 @@ Full Mode presents clips in a responsive multi-column grid with rich visual card
 
 ### Layout
 - **Responsive grid** — Columns adjust to window width
+- **Panoramic card format** — Toggle between standard cards and widescreen panoramic format
 - **Zoom scaling** — `Ctrl+Wheel` adjusts grid scale (0.6× – 1.75×)
+- **Marquee drag selection** — Click and drag from empty areas to multi-select cards for batch actions or bulk deletion
 - **2D navigation** — Arrow keys navigate rows and columns
 - **Scroll direction** — Vertical or horizontal layout options
 
@@ -18,7 +20,7 @@ Full Mode presents clips in a responsive multi-column grid with rich visual card
 Each card displays:
 - **Content preview** — Text snippet or image thumbnail
 - **Type icon** — Visual indicator of content type
-- **Source icon** — Application the clip came from
+- **Source icon & app label** — Application badge the clip originated from
 - **Timestamp** — When the clip was captured
 - **Clip number** — Sequential capture number
 - **Pin indicator** — Visual badge for pinned clips
@@ -66,9 +68,9 @@ Two folder navigation styles:
 | Style | Description |
 |---|---|
 | **Sidebar** | Vertical folder list on the left |
-| **Horizontal bar** | Folder tabs across the top |
+| **Horizontal bar** | Folder tabs across the top with left/right scroll chevrons and fast wheel scroll |
 
-The Compact footer keeps Enter-to-paste and Esc-to-hide fixed. The center line slowly rotates type-to-search, folder arrows, hover peek, and density zoom shortcuts in the same muted text. While a search, filter, or folder is active, that center shows the clip count instead.
+The Compact footer keeps Enter-to-paste and Esc-to-hide fixed. The center line slowly rotates type-to-search, folder arrows, hover peek, and density zoom shortcuts in the same muted text. When filters (such as type or source application) are active, the footer displays combined active filter badges alongside the filtered clip count. Safe folder deletion confirmation dialog prevents accidental loss.
 
 ### Clip Rows
 Each row displays:
