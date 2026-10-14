@@ -42,6 +42,8 @@ Perform actions on selected clips:
 | **I** | Toggle the clip detail panel |
 | **Ctrl+P** | Pin / unpin selected clip |
 | **Ctrl+E** | Toggle hover peek |
+| **Alt+E** | Toggle Emoji Mode |
+| **Ctrl+H** | Toggle search history menu |
 | **Ctrl+R** | Reset window size |
 | **Ctrl+.** | Open the title-bar More menu |
 | **Ctrl+F11** | Maximize / restore the window |
