@@ -25,6 +25,7 @@ Navigate clips within the clipboard window:
 | **← →** | Move between cards (Full mode) or switch folders (Compact mode) |
 | **Ctrl+← / Ctrl+→** | Switch folders in both modes. In Compact, `←` / `→` alone do the same |
 | **Enter** | Paste selected clip |
+| **Ctrl+C** | Copy selected clip to clipboard (no paste) |
 | **Ctrl+Enter** | Copy selected clip as plain text (no paste) |
 | **Shift+Enter** | Open full-screen preview of selected clip |
 | **PageUp / PageDown** | Scroll up/down one page |
