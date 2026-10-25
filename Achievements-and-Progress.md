@@ -35,7 +35,7 @@ Additional achievements cover pastes, searches, organization, AI actions, suppor
 
 ## Controls
 
-Open **Settings → Achievements & Progress** to:
+Open **Settings → Achievements & Progress** (or select **Logros** directly from the TitleBar **···** menu) to:
 
 - Disable progress collection without deleting existing progress
 - Disable achievement notifications separately

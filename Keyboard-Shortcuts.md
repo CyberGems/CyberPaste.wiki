@@ -23,6 +23,8 @@ Navigate clips within the clipboard window:
 |---|---|
 | **↑ ↓** | Navigate clips (list direction) |
 | **← →** | Move between cards (Full mode) or switch folders (Compact mode) |
+| **Shift+↑ / Shift+↓** | Extend range selection up/down (Compact mode) |
+| **Shift+← / Shift+→** | Extend range selection left/right (Full mode) |
 | **Ctrl+← / Ctrl+→** | Switch folders in both modes. In Compact, `←` / `→` alone do the same |
 | **Enter** | Paste selected clip |
 | **Ctrl+C** | Copy selected clip to clipboard (no paste) |
