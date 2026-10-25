@@ -1,6 +1,6 @@
 # Settings
 
-CyberPaste is configured through a multi-tab Settings window with eight tabs: **General**, **Folders**, **Full Mode**, **Compact Mode**, **AI Processing**, **Notifications**, **Maintenance**, and **Achievements & Progress**.
+CyberPaste is configured through an organized multi-tab Settings window: **General**, **Clipboard**, **Notifications**, **Full Mode**, **Compact Mode**, **Folders**, **AI Processing**, **Security**, **Maintenance**, and **Achievements & Progress**.
 
 ---
 
@@ -10,28 +10,44 @@ CyberPaste is configured through a multi-tab Settings window with eight tabs: **
 | Setting | Description |
 |---|---|
 | **Language** | Auto (system), Deutsch, English, Español, Français, 日本語, 中文 |
-| **Theme** | 3 themes: Light, Dark, and CyberPaste. System is a fourth option that follows Windows. The frosted window is part of the CyberPaste theme, not a separate material setting |
+| **Theme** | 3 themes: Light, Dark, and CyberPaste. System is a fourth option that follows Windows. Pixel-aligned theme preview cards offer direct selection |
 | **Round corners** | Window corner rounding |
-| **Title bar animation** | Animated title bar effects |
 
-### Startup & Integration
+### Startup & Window Behavior
 | Setting | Description |
 |---|---|
 | **Start with Windows** | Auto-launch at sign-in |
-| **Hide when focus is lost** | Hide the window after a click outside it. Pinning the window keeps it open |
-| **Image editor path** | External image editor for "Open external viewer" |
+| **Auto-check updates** | Check for new versions on startup |
 
-### Clipboard & Capture
+### Other
 | Setting | Description |
 |---|---|
-| **History limit** | Maximum clips to retain — slider 50 – 1000, step 50 (default 300) |
+| **Title bar animation** | Animated title bar effects |
+| **Hide when focus is lost** | Hide the window after a click outside it. Pinning the window keeps it open |
+
+---
+
+## Clipboard
+
+### Limits & Storage
+| Setting | Description |
+|---|---|
+| **History limit** | Maximum clips to retain (slider 50 to 1000, step 50, default 300) |
 | **Auto-delete history** | Automatically cleans unpinned history older than the configured period (1 day up to 1 year; disabled by default) |
+| **Text clip limit** | Maximum text size captured (e.g. 50 KB to 2 MB) |
+| **Image clip limit** | Maximum image size captured (e.g. 1 MB to 20 MB) |
+| **Storage quota** | Maximum SQLite disk storage allocated for clipboard history |
+
+### Behavior & Pasting
+| Setting | Description |
+|---|---|
+| **Pause monitoring** | Temporarily halts capturing new clipboard events |
+| **Single click paste** | Paste clip immediately with a single click |
 | **Auto-paste** | Paste the clip after selecting it |
-| **Auto-inject paste** | Simulates Ctrl+V after pasting (requires auto-paste) |
-| **Reset view on paste** | Return to the default view after pasting |
-| **Type to search** | Start searching by typing |
-| **Show action messages** | Confirmation toasts for actions |
-| **Auto-check updates** | Check for new versions on startup |
+| **Auto-inject paste** | Simulates Ctrl+V after pasting (for apps where simulated paste is needed) |
+| **Type to search** | Start searching immediately upon typing |
+| **Reset view on paste** | Return to default view and folder after pasting |
+| **Image editor path** | Custom executable for external image inspection |
 
 ### Hotkeys
 | Setting | Description |
@@ -67,7 +83,7 @@ Title-bar actions use consistent `Ctrl` shortcuts:
 
 ## Folders
 
-Manage folders in one place: create, rename, delete, reorder (drag), and choose icon/color.
+Manage folders in one place: create, rename (with dedicated pencil action), delete, reorder (drag), and choose custom icons and colors. The expanded folder view accommodates up to 7 items comfortably without vertical scrolling.
 
 ---
 
