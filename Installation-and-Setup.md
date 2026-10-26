@@ -160,6 +160,7 @@ CyberPaste ships signed updates through the Tauri updater plugin.
 ### What Gets Removed
 - Program files
 - Start Menu shortcuts
+- The remembered install folder (kept in the registry to restore on reinstall)
 
 ### What Is Kept
 - Database and images (`%APPDATA%\CyberPaste`)
