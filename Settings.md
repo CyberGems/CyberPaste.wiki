@@ -1,6 +1,6 @@
 # Settings
 
-CyberPaste is configured through an organized multi-tab Settings window: **General**, **Clipboard**, **Notifications**, **Full Mode**, **Compact Mode**, **Folders**, **AI Processing**, **Security**, **Maintenance**, and **Achievements & Progress**.
+CyberPaste is configured through an organized multi-tab Settings window: **General**, **Clipboard**, **Notifications**, **Full Screen Mode**, **Compact Mode**, **Folders**, **AI Processing**, **Security**, **Maintenance**, and **Achievements & Progress**.
 
 ---
 
@@ -87,7 +87,7 @@ Manage folders in one place: create, rename (with dedicated pencil action), dele
 
 ---
 
-## Full Mode
+## Full Screen Mode
 
 | Setting | Description |
 |---|---|
@@ -111,7 +111,7 @@ Manage folders in one place: create, rename (with dedicated pencil action), dele
 | **Show scrollbar / source icon / time / type icon / number** | Row detail toggles |
 | **Sidebar collapsed** | Collapse the folder sidebar by default |
 | **Folder layout** | Sidebar (vertical) or horizontal bar |
-| **View position** | Where the compact window appears (auto / cursor / caret) |
+| **View position** | Where the compact window appears (cursor / caret; cursor by default) |
 | **Clip numbering** | Positional or countdown |
 
 ---

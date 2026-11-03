@@ -22,9 +22,9 @@ Navigate clips within the clipboard window:
 | Shortcut | Action |
 |---|---|
 | **↑ ↓** | Navigate clips (list direction) |
-| **← →** | Move between cards (Full mode) or switch folders (Compact mode) |
+| **← →** | Move between cards (Full Screen mode) or switch folders (Compact mode) |
 | **Shift+↑ / Shift+↓** | Extend range selection up/down (Compact mode) |
-| **Shift+← / Shift+→** | Extend range selection left/right (Full mode) |
+| **Shift+← / Shift+→** | Extend range selection left/right (Full Screen mode) |
 | **Ctrl+← / Ctrl+→** | Switch folders in both modes. In Compact, `←` / `→` alone do the same |
 | **Enter** | Paste selected clip |
 | **Ctrl+C** | Copy selected clip to clipboard (no paste) |
@@ -82,7 +82,7 @@ Adjust the view and zoom:
 | Shortcut | Action |
 |---|---|
 | **Ctrl+M** | Toggle Full / Compact mode |
-| **Ctrl+Wheel** | Adjust grid zoom in Full mode (0.6× – 1.75×) or row density in Compact mode (Small / Medium / Large) |
+| **Ctrl+Wheel** | Adjust grid zoom in Full Screen mode (0.6× – 1.75×) or row density in Compact mode (Small / Medium / Large) |
 
 ---
 
@@ -120,7 +120,7 @@ Both global hotkeys can be changed:
 |---|---|
 | **Ctrl+Click** | Multi-select toggle |
 | **Shift+Click** | Range select |
-| **Ctrl+Wheel** | Zoom (Full mode) |
+| **Ctrl+Wheel** | Zoom (Full Screen mode) |
 | **Ctrl+A** | Select all |
 
 ---

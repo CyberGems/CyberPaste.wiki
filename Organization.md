@@ -62,7 +62,7 @@ Select multiple clips for bulk operations:
 ### Bulk Actions
 The bulk action bar appears with the selection count ("N clips selected"):
 
-| Action | Full Mode | Compact Mode |
+| Action | Full Screen Mode | Compact Mode |
 |---|---|---|
 | **Move to folder** | ✅ | ✅ |
 | **Delete** | ✅ | ✅ |

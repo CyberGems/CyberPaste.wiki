@@ -111,7 +111,7 @@ Each clip stores:
 
 Search is a paginated SQL query against the local database:
 - Case-insensitive `LIKE` matching over `text_preview` and `content`
-- Server-side type filtering in Full mode (client-side in Compact mode)
+- Server-side type filtering in Full Screen mode (client-side in Compact mode)
 - Paginated results (limit/offset) with lazy, preview-only loading for large content
 - Virtual scrolling in the UI for smooth lists
 

@@ -4,14 +4,14 @@ CyberPaste offers two distinct view modes to suit different workflows. Switch be
 
 ---
 
-## Full Mode
+## Full Screen Mode
 
-Full Mode presents clips in a responsive multi-column grid with rich visual cards.
+Full Screen Mode presents clips in a responsive multi-column grid with rich visual cards.
 
 ### Window Behavior
 - **Work-area fullscreen** — The window fills the monitor's entire work area, so taskbars docked on any edge stay visible and clickable
 - **Flush presentation** — No side margins and square corners while filled; Mica/acrylic vibrancy still applies
-- **Fixed size** — The grid always fills the work area; the window is not user-resizable in Full mode and has no maximize button
+- **Fixed size** — The grid always fills the work area; the window is not user-resizable in Full Screen mode and has no maximize button
 - **Cursor monitor** — Opens on the monitor under the mouse pointer
 - **Hide on outside click** — With *Hide when focus is lost* enabled, only clicks outside the work area (taskbar, another monitor or another app) hide the window; clicking inside the grid keeps it open
 
@@ -64,7 +64,7 @@ When enabled, the title bar shows a cycling **keyboard shortcut hints** badge (`
 Compact Mode provides a high-density list for maximum clip visibility.
 
 ### Window Behavior
-- **Floating panel** — Unlike Full mode, Compact stays a resizable, freely positioned window (maximize with `Ctrl+F11`), with rounded corners and configurable caret/cursor placement
+- **Floating panel** — Unlike Full Screen mode, Compact stays a resizable, freely positioned window (maximize with `Ctrl+F11`), with rounded corners and configurable caret/cursor placement
 
 ### Layout
 - **Single-column list** — Maximum clips visible at once
@@ -137,7 +137,7 @@ Both modes support quick filtering by content type:
 | **Links** | URL clips only |
 | **Files** | File path clips only |
 
-Click a chip to filter. The chip shows a live count of matching clips. Since v1.19 the chip row is centered in Full mode with a clear-filter control, and also hosts quick zoom controls, the detail-panel toggle, and an undo button.
+Click a chip to filter. The chip shows a live count of matching clips. Since v1.19 the chip row is centered in Full Screen mode with a clear-filter control, and also hosts quick zoom controls, the detail-panel toggle, and an undo button.
 
 ---
 
@@ -163,4 +163,4 @@ Press `Ctrl+H` to open the recent-search menu. The first item is selected immedi
 - **Ctrl+Click** — Multi-select toggle (bulk mode)
 - **Shift+Click** — Range select (bulk mode)
 - **Right-click** — Open context menu
-- **Scroll wheel** — Navigate list; **Ctrl+Wheel** zooms the grid (Full mode)
+- **Scroll wheel** — Navigate list; **Ctrl+Wheel** zooms the grid (Full Screen mode)
