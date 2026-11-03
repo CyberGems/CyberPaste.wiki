@@ -8,6 +8,13 @@ CyberPaste offers two distinct view modes to suit different workflows. Switch be
 
 Full Mode presents clips in a responsive multi-column grid with rich visual cards.
 
+### Window Behavior
+- **Work-area fullscreen** — The window fills the monitor's entire work area, so taskbars docked on any edge stay visible and clickable
+- **Flush presentation** — No side margins and square corners while filled; Mica/acrylic vibrancy still applies
+- **Fixed size** — The grid always fills the work area; the window is not user-resizable in Full mode and has no maximize button
+- **Cursor monitor** — Opens on the monitor under the mouse pointer
+- **Hide on outside click** — With *Hide when focus is lost* enabled, only clicks outside the work area (taskbar, another monitor or another app) hide the window; clicking inside the grid keeps it open
+
 ### Layout
 - **Responsive grid** — Columns adjust to window width
 - **Panoramic card format** — Toggle between standard cards and widescreen panoramic format
@@ -56,6 +63,9 @@ When enabled, the title bar shows a cycling **keyboard shortcut hints** badge (`
 
 Compact Mode provides a high-density list for maximum clip visibility.
 
+### Window Behavior
+- **Floating panel** — Unlike Full mode, Compact stays a resizable, freely positioned window (maximize with `Ctrl+F11`), with rounded corners and configurable caret/cursor placement
+
 ### Layout
 - **Single-column list** — Maximum clips visible at once
 - **Row height & density zoom** — Configurable row height; `Ctrl+Wheel` dynamically cycles row density (Small 34px, Medium 40px, Large 48px)
@@ -102,9 +112,9 @@ Each row displays:
 Press `Ctrl+M` to toggle between Full and Compact modes.
 
 ### Morph Transition
-Switching between views animates the window resize (~200 ms ease) behind an animated overlay loader:
+Switching between views animates the window resize (~200 ms ease) behind a dimmed backdrop:
 - No background flash during transition
-- Animated loader indicates the view is changing
+- The spinner loader appears once the window has settled, covering the view swap
 - Preserves search query and type filter
 
 ### Mode Persistence
