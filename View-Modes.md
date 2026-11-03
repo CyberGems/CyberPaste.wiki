@@ -112,9 +112,9 @@ Each row displays:
 Press `Ctrl+M` to toggle between Full and Compact modes.
 
 ### Morph Transition
-Switching between views animates the window resize (~200 ms ease) behind a dimmed backdrop:
+Switching between views animates the window resize (~200 ms ease) behind a dimmed backdrop that fades in and out:
 - No background flash during transition
-- The spinner loader appears once the window has settled, covering the view swap
+- The view swap happens behind the dimmed backdrop, with no spinner or other moving elements
 - Preserves search query and type filter
 
 ### Mode Persistence
