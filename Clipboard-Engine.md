@@ -29,6 +29,7 @@ HTML-formatted clipboard content is preserved, but only when it adds real value:
 Rich Text Format content is detected and cleaned:
 - RTF tags are stripped to extract the plain text
 - Trivial/noise RTF bodies (e.g. only font tables) are skipped
+- Pinned clips **reserve their numbered slot** (`pinned_slot`): the badge stays with the clip even when other clips are deleted, and unpinned clips fill the remaining numbers. Slots are assigned at pin time, released on unpin, and refreshed when a pinned clip is dragged
 - Since v1.28.1 the RTF/HTML flavors of text-family captures are also **kept as an invisible side channel** (table `clip_rich`): when you re-paste the clip later, CyberPaste writes the plain text together with the stored RTF/HTML, so rich targets like Word or Google Docs restore the original bold, font size and colors while plain targets like Notepad keep receiving plain text. Trivial RTF envelopes without real formatting are not stored, flavors respect the text size limit, editing a clip clears its stored flavors, and a toggle in Settings > Clipboard ("Preserve rich formatting") turns the whole feature off
 
 ### Images
