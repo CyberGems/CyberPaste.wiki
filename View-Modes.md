@@ -55,7 +55,7 @@ Hover over a card to see an expanded preview without opening the clip (toggle: `
 | **Show peek** | Hover peek toggle (`Ctrl+E`) |
 
 ### HUD (Heads-Up Display)
-When enabled, the title bar shows a cycling **keyboard shortcut hints** badge (`Ctrl+F`, `Enter`, `Del`, `Ctrl+P`, `I`, `Esc`) plus the configured **global hotkey**.
+When enabled, the title bar shows a cycling **keyboard shortcut hints** badge (`Ctrl+F`, `Enter`, `Del`, `Alt+P`, `I`, `Esc`) plus the configured **global hotkey**.
 
 ---
 

@@ -60,7 +60,7 @@ Perform actions on selected clips:
 | **Shift+F10 / Context Menu key** | Open the selected clip's context menu |
 | **Escape** | Clear search / close modal / close window |
 
-> ℹ️ The title bar cycles these hints in the HUD: `Ctrl+F`, `Enter`, `Del`, `Ctrl+P`, `Ctrl+Wheel`, `I`, `Esc`.
+> ℹ️ The title bar cycles these hints in the HUD: `Ctrl+F`, `Enter`, `Del`, `Alt+P`, `Ctrl+Wheel`, `I`, `Esc`.
 
 ---
 
