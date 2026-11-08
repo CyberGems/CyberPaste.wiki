@@ -43,7 +43,8 @@ Perform actions on selected clips:
 |---|---|
 | **Space** | Open the selected clip's action menu (arrows + Enter to choose) |
 | **I** | Toggle the clip detail panel |
-| **Ctrl+P** | Pin / unpin selected clip |
+| **Alt+P** | Pin / unpin selected clip |
+| **Ctrl+P** | Pin / unpin the window (keep it open) |
 | **Ctrl+E** | Toggle hover peek |
 | **Alt+E** | Toggle Emoji Mode |
 | **Ctrl+H** | Toggle search history menu |

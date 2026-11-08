@@ -33,7 +33,7 @@ CyberPaste provides organization tools to manage your clipboard history: folders
 ## Pinning Clips
 
 Pinned clips stay at the top of the list for quick access:
-- Press `Ctrl+P` to pin/unpin the selected clip
+- Press `Alt+P` to pin/unpin the selected clip
 - Right-click clip → Pin/Unpin
 - Pinned clips show a pin badge
 - The newest clip cannot be pinned (it is already at the top)
