@@ -50,6 +50,8 @@ Perform actions on selected clips:
 | **Ctrl+H** | Toggle search history menu |
 | **Ctrl+R** | Reset window size |
 | **Ctrl+.** | Open the title-bar More menu |
+| **Alt+L** | Lock the app now (when App Lock is enabled) |
+| **Ctrl+K** | Pause / resume clipboard monitoring |
 | **Ctrl+F11** | Maximize / restore the window (Compact mode) |
 | **Ctrl+L** | Toggle the Compact layout |
 | **Delete** | Delete selected clip |
