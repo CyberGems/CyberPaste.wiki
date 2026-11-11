@@ -24,9 +24,8 @@ Yes. CyberPaste works fully offline. Only AI features and update checks require 
 
 ### What content types does CyberPaste support?
 - **Text** — Plain text with formatting preservation
-- **Code** — With syntax highlighting and language detection
-- **HTML** — Rich text formatting preserved
-- **RTF** — Rich Text Format from word processors
+- **Code** — With syntax highlighting and language detection; rich HTML content is preserved and stored here
+- **Rich text (RTF)** — Rich Text Format from word processors, cleaned to plain text
 - **Images** — With OCR text extraction
 - **URLs** — Web links
 - **Files** — File paths from Explorer

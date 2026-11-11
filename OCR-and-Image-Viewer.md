@@ -1,6 +1,6 @@
 # Visor & OCR Inspection
 
-CyberPaste includes an adaptive media visor with local OCR text extraction, allowing you to inspect all clip types (images, text, code, rich text, HTML, URLs, and files) with full zoom, pan, and metadata tools without leaving the app.
+CyberPaste includes an adaptive media visor with local OCR text extraction, allowing you to inspect all clip types (images, text, code — including HTML — rich text, URLs, and files) with full zoom, pan, and metadata tools without leaving the app.
 
 ---
 

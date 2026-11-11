@@ -16,7 +16,7 @@ Here you can learn about the functions and detailed usage of CyberPaste.
 
 | Feature | Description |
 |---|---|
-| **Clipboard Engine** | Rich content: text, code, HTML, RTF, images, URLs, files |
+| **Clipboard Engine** | Rich content: text, code (HTML included), rich text (RTF), images, URLs, files |
 | **View Modes** | Full Screen Mode (grid) and Compact Mode (high-density list) |
 | **Emoji Mode** | Dedicated emoji collection with bilingual search and instant paste |
 | **Organization** | Folders, favorites, pinning, bulk management |

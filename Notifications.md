@@ -9,7 +9,7 @@ CyberPaste uses smart HUD toast notifications to keep you informed about clipboa
 ### Clipboard Notifications
 | Event | Content |
 |---|---|
-| **Clip captured** | Per-type title (Text/Code/Image/HTML/URL/File copied) plus the clip preview |
+| **Clip captured** | Per-type title (Text/Code/Image/URL/File copied) plus the clip preview |
 | **Duplicate detected** | "Already in history" style notice, with its own sound |
 | **Cut detected** | Cut indicator for Ctrl+X / Shift+Delete captures |
 | **Action confirmations** | Pin/unpin, moved to folder, moved to top/bottom, etc. (gated by **Show action messages**) |
