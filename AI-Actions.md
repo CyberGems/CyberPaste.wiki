@@ -1,3 +1,5 @@
+**English** · [Español](AI-Actions-es)
+
 # AI Actions
 
 CyberPaste includes AI-powered actions that process your clipboard content, summarizing, translating, explaining code, and fixing grammar. They work with any OpenAI-compatible API provider.

@@ -1,3 +1,5 @@
+**English** · [Español](Home-es)
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/CyberGems/CyberPaste/main/frontend/public/logo.png" width="120" alt="CyberPaste logo" />
 </p>

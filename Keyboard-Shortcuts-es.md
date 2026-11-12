@@ -1,0 +1,140 @@
+[English](Keyboard-Shortcuts) · **Español**
+
+# Atajos de teclado
+
+Referencia completa de todos los atajos de teclado de CyberPaste.
+
+---
+
+## Atajos globales
+
+Funcionan desde cualquier aplicación:
+
+| Atajo | Acción | Configurable |
+|---|---|---|
+| **Ctrl+Shift+V** | Alternar la ventana del portapapeles | Sí (Configuración → General → Atajos) |
+| **Ctrl+M** | Alternar la vista Completa/Compacta | Sí (Configuración → General → Atajos) |
+
+---
+
+## Navegación
+
+Navega por los clips dentro de la ventana del portapapeles:
+
+| Atajo | Acción |
+|---|---|
+| **↑ ↓** | Navegar por los clips (dirección de la lista) |
+| **← →** | Moverse entre tarjetas (Modo Pantalla Completa) o cambiar de carpeta (Modo Compacto) |
+| **Mayús+↑ / Mayús+↓** | Ampliar la selección de rango arriba/abajo (Modo Compacto) |
+| **Mayús+← / Mayús+→** | Ampliar la selección de rango a izquierda/derecha (Modo Pantalla Completa) |
+| **Ctrl+← / Ctrl+→** | Cambiar de carpeta en ambos modos. En Compacto, `←` / `→` solos hacen lo mismo |
+| **Intro** | Pegar el clip seleccionado |
+| **Ctrl+C** | Copiar el clip seleccionado al portapapeles (sin pegar) |
+| **Ctrl+Intro** | Copiar el clip seleccionado como texto plano (sin pegar) |
+| **Mayús+Intro** | Abrir la vista previa a pantalla completa del clip seleccionado |
+| **RePág / AvPág** | Desplazarse una página arriba/abajo |
+| **Inicio / Fin** | Saltar al primer / último clip |
+
+---
+
+## Acciones
+
+Realiza acciones sobre los clips seleccionados:
+
+| Atajo | Acción |
+|---|---|
+| **Espacio** | Abrir el menú de acciones del clip seleccionado (flechas + Intro para elegir) |
+| **I** | Alternar el panel de detalles del clip |
+| **Alt+P** | Anclar / desanclar el clip seleccionado |
+| **Ctrl+P** | Anclar / desanclar la ventana (mantenerla abierta) |
+| **Ctrl+E** | Alternar la vista rápida al pasar el cursor |
+| **Alt+E** | Alternar el Modo Emojis |
+| **Ctrl+H** | Alternar el menú del historial de búsqueda |
+| **Ctrl+R** | Restablecer tamaño de ventana |
+| **Ctrl+.** | Abrir el menú Más de la barra de título |
+| **Alt+L** | Bloquear la app ahora (cuando el bloqueo está activado) |
+| **Ctrl+K** | Pausar / reanudar la monitorización del portapapeles |
+| **Ctrl+F11** | Maximizar / restaurar la ventana (Modo Compacto) |
+| **Ctrl+L** | Alternar el diseño Compacto |
+| **Supr** | Eliminar el clip seleccionado |
+| **Ctrl+Z** | Deshacer la eliminación |
+| **Ctrl+A** | Seleccionar todos los clips (modo por lotes) |
+| **Ctrl+F** | Enfocar el campo de búsqueda |
+| **Ctrl+1 … Ctrl+9** | Pegar directamente el clip n.º N (Modo Compacto) |
+| **Mayús+F10 / tecla Menú contextual** | Abrir el menú contextual del clip seleccionado |
+| **Escape** | Limpiar la búsqueda / cerrar el modal / cerrar la ventana |
+
+> ℹ️ La barra de título rota estas pistas en el HUD: `Ctrl+F`, `Intro`, `Supr`, `Alt+P`, `Ctrl+Rueda`, `I`, `Esc`.
+
+---
+
+## Búsqueda
+
+| Atajo | Acción |
+|---|---|
+| **Ctrl+F** | Enfocar el cuadro de búsqueda |
+| **Ctrl+H** | Abrir el historial de búsqueda y seleccionar la primera consulta reciente |
+| **Cualquier tecla al escribir** | Escribir para buscar (una tecla imprimible activa y rellena la búsqueda) |
+| **Ctrl+Retroceso** | Limpiar la búsqueda (mientras el campo está enfocado) |
+| **Escape** | Limpiar la consulta de búsqueda y después cerrar |
+
+---
+
+## Vista
+
+Ajusta la vista y el zoom:
+
+| Atajo | Acción |
+|---|---|
+| **Ctrl+M** | Alternar entre Modo Pantalla Completa / Compacto |
+| **Ctrl+Rueda** | Ajustar el zoom de la cuadrícula en el Modo Pantalla Completa (0,6× – 1,75×) o la densidad de filas en el Modo Compacto (Pequeño / Mediano / Grande) |
+
+---
+
+## Editor
+
+Al editar un clip:
+
+| Atajo | Acción |
+|---|---|
+| **Tabulador** | Insertar 2 espacios |
+| **Ctrl+S** | Guardar cambios |
+| **Ctrl+Intro** | Guardar cambios |
+| **Escape** | Cancelar la edición |
+
+---
+
+## Personalizar los atajos
+
+Ambos atajos globales se pueden cambiar:
+1. Ve a Configuración → General → Atajos
+2. Haz clic en el campo del atajo
+3. Pulsa la combinación de teclas que quieras
+4. Guarda
+
+### Requisitos
+- Debe incluir al menos un modificador (Ctrl, Alt, Mayús)
+- No puede entrar en conflicto con atajos del sistema
+- Algunas combinaciones pueden estar reservadas por otras aplicaciones
+
+---
+
+## Comportamiento de los modificadores
+
+| Modificador | Efecto |
+|---|---|
+| **Ctrl+Clic** | Alternar selección múltiple |
+| **Mayús+Clic** | Selección de rango |
+| **Ctrl+Rueda** | Zoom (Modo Pantalla Completa) |
+| **Ctrl+A** | Seleccionar todo |
+
+---
+
+## Menús de ventana
+
+No son atajos de teclado, pero son accesos rápidos relacionados:
+
+| Menú | Elementos |
+|---|---|
+| **Menú de la barra de título (⋯)** | Restablecer tamaño de ventana, Limpiar historial (con confirmación), documentación, wiki, novedades, GitHub, Acerca de |
+| **Menú contextual del clip** | Pegar, copiar, editar, anclar, **mover al principio/final**, mover a carpeta, acciones de IA, eliminar |

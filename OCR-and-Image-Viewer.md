@@ -1,3 +1,5 @@
+**English** · [Español](OCR-and-Image-Viewer-es)
+
 # Visor & OCR Inspection
 
 CyberPaste includes an adaptive media visor with local OCR text extraction, allowing you to inspect all clip types (images, text, code — including HTML — rich text, URLs, and files) with full zoom, pan, and metadata tools without leaving the app.
@@ -28,7 +30,7 @@ The visor can save the displayed content directly. External image editing operat
 
 ### External Editor
 Configure an external image editor:
-1. Go to Settings → General
+1. Go to Settings → Clipboard
 2. Set **Image editor path** to your preferred editor
 3. Right-click an image clip → **Open external viewer**
 

@@ -1,3 +1,5 @@
+**English** · [Español](Keyboard-Shortcuts-es)
+
 # Keyboard Shortcuts
 
 Complete reference for all CyberPaste keyboard shortcuts.
@@ -10,8 +12,8 @@ These work from any application:
 
 | Shortcut | Action | Configurable |
 |---|---|---|
-| **Ctrl+Shift+V** | Toggle clipboard window | Yes (Settings → Hotkeys) |
-| **Ctrl+M** | Toggle Full/Compact view | Yes (Settings → Hotkeys) |
+| **Ctrl+Shift+V** | Toggle clipboard window | Yes (Settings → General → Shortcuts) |
+| **Ctrl+M** | Toggle Full/Compact view | Yes (Settings → General → Shortcuts) |
 
 ---
 
@@ -105,7 +107,7 @@ When editing a clip:
 ## Customizing Hotkeys
 
 Both global hotkeys can be changed:
-1. Go to Settings → Hotkeys
+1. Go to Settings → General → Shortcuts
 2. Click the hotkey field
 3. Press your desired key combination
 4. Save

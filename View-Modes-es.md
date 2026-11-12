@@ -1,0 +1,168 @@
+[English](View-Modes) · **Español**
+
+# Modos de vista
+
+CyberPaste ofrece dos modos de vista distintos para adaptarse a distintas formas de trabajar. Cambia entre ellos al instante con `Ctrl+M`.
+
+---
+
+## Modo Pantalla Completa
+
+El Modo Pantalla Completa presenta los clips en una cuadrícula adaptable de varias columnas con tarjetas visuales enriquecidas.
+
+### Comportamiento de la ventana
+- **Pantalla completa del área de trabajo** — La ventana ocupa todo el área de trabajo del monitor, de modo que las barras de tareas acopladas a cualquier borde siguen visibles y se puede hacer clic en ellas
+- **Presentación al ras** — Sin márgenes laterales y con esquinas rectas mientras está llena; se mantiene la transparencia Mica/acrylic
+- **Tamaño fijo** — La cuadrícula llena siempre el área de trabajo; la ventana no la puede redimensionar el usuario en el Modo Pantalla Completa y no tiene botón de maximizar
+- **Monitor del cursor** — Se abre en el monitor bajo el puntero del ratón
+- **Ocultar al hacer clic fuera** — Con *Ocultar al perder el foco* activado, solo los clics fuera del área de trabajo (barra de tareas, otro monitor u otra app) ocultan la ventana; hacer clic dentro de la cuadrícula la mantiene abierta
+
+### Diseño
+- **Cuadrícula adaptable** — Las columnas se ajustan al ancho de la ventana
+- **Formato de tarjeta panorámico** — Alterna entre tarjetas estándar y formato panorámico apaisado
+- **Escala de zoom** — `Ctrl+Rueda` ajusta la escala de la cuadrícula (0,6× – 1,75×)
+- **Selección por arrastre con marco** — Haz clic y arrastra desde zonas vacías para seleccionar varias tarjetas y aplicar acciones por lote o borrarlas
+- **Navegación 2D** — Las flechas navegan por filas y columnas
+- **Dirección de desplazamiento** — Opciones de diseño vertical u horizontal
+
+### Tarjetas de clip
+Cada tarjeta muestra:
+- **Vista previa del contenido** — Fragmento de texto o miniatura de imagen
+- **Icono de tipo** — Indicador visual del tipo de contenido
+- **Icono de origen y etiqueta de app** — Insignia de la aplicación de la que procede el clip
+- **Marca de tiempo** — Cuándo se capturó el clip
+- **Número de clip** — Número secuencial de captura
+- **Indicador de anclaje** — Insignia visual de los clips anclados
+
+### Vista rápida al pasar el cursor
+Pasa el cursor por una tarjeta para ver una vista previa ampliada sin abrir el clip (opción: `full_peek_enabled`):
+- **Imágenes** — Vista previa de alta resolución con metadatos (dimensiones, tamaño de archivo), ampliada hasta 1280×800 px respetando la proporción natural
+- **Texto** — Hasta 4000 caracteres de contenido
+- **Posicionamiento** — Se centra en la tarjeta, limitada por los cuatro lados al viewport
+- **Cerrar** — Aleja el ratón o pulsa Escape para cerrarla
+- No se abre cuando la ventana aparece bajo un cursor que no se ha movido (desde v1.19)
+
+### Ajustes de la cuadrícula
+| Opción | Descripción |
+|---|---|
+| **Escala de cuadrícula** | Nivel de zoom (0,6× – 1,75×, pasos de 0,1, persistente) |
+| **Columnas de cuadrícula** | Número de columnas (0 = automático) |
+| **Mostrar barra de desplazamiento** | Muestra la barra superpuesta |
+| **Mostrar icono de origen** | Icono de la aplicación en las tarjetas |
+| **Mostrar hora** | Marca de tiempo de captura en las tarjetas |
+| **Mostrar icono de tipo** | Icono del tipo de contenido en las tarjetas |
+| **Mostrar número** | Número secuencial en las tarjetas |
+| **Filtro de tipo** | Chip de filtro predeterminado |
+| **Mostrar HUD** | Visualización de datos en la barra de título |
+| **Mostrar vista rápida** | Interruptor de vista rápida (`Ctrl+E`) |
+
+### HUD
+Cuando está activado, la barra de título muestra una insignia que rota **pistas de atajos de teclado** (`Ctrl+F`, `Intro`, `Supr`, `Alt+P`, `I`, `Esc`) junto con el **atajo global** configurado.
+
+---
+
+## Modo Compacto
+
+El Modo Compacto ofrece una lista de alta densidad para ver el máximo número de clips.
+
+### Comportamiento de la ventana
+- **Panel flotante** — A diferencia del Modo Pantalla Completa, Compacto sigue siendo una ventana redimensionable y libremente colocable (maximizar con `Ctrl+F11`), con esquinas redondeadas y posición configurable junto al cursor o al caret
+
+### Diseño
+- **Lista de una sola columna** — Máximo de clips visibles a la vez
+- **Altura de fila y zoom de densidad** — Altura de fila configurable; `Ctrl+Rueda` alterna dinámicamente la densidad de filas (Pequeño 34 px, Mediano 40 px, Grande 48 px)
+- **Vista rápida al pasar el cursor** — Pasa el cursor por un clip para ver la vista previa completa
+- **Altura automática** — La altura de fila se ajusta al contenido
+- **Vista rápida de imagen** — Los clips de imagen muestran una miniatura al pasar el cursor
+
+### Navegación por carpetas
+Dos estilos de navegación por carpetas:
+| Estilo | Descripción |
+|---|---|
+| **Barra lateral** | Lista vertical de carpetas a la izquierda |
+| **Barra horizontal** | Pestañas de carpetas arriba con chevrones de desplazamiento izquierda/derecha y desplazamiento rápido con la rueda |
+
+El pie del Modo Compacto mantiene fijas las indicaciones de Intro para pegar y Esc para ocultar. La línea central rota lentamente las pistas de escribir para buscar, flechas de carpeta, vista rápida y zoom de densidad con el mismo texto discreto. Cuando hay filtros activos (por tipo o aplicación de origen), el pie muestra insignias combinadas de los filtros activos junto al recuento de clips filtrados. El diálogo de confirmación de eliminación segura de carpetas evita pérdidas accidentales.
+
+### Filas de clip
+Cada fila muestra:
+- **Vista previa del contenido** — Texto de una sola línea o miniatura
+- **Icono de tipo** — Indicador compacto del tipo de contenido
+- **Icono de origen** — Icono pequeño de la aplicación
+- **Marca de tiempo** — Tiempo relativo (p. ej. «hace 2 min») en una columna reservada para que los iconos de tipo y origen sigan alineados
+- **Número de clip** — Número secuencial pequeño
+
+### Ajustes del Modo Compacto
+| Opción | Descripción |
+|---|---|
+| **Altura de fila** | Altura de cada fila de clip |
+| **Altura automática** | Ajusta la fila al contenido |
+| **Vista rápida activada** | Pasar el cursor para ver el contenido completo (`Ctrl+E`) |
+| **Mostrar icono de origen** | Icono de la aplicación en las filas |
+| **Mostrar hora** | Marca de tiempo en las filas |
+| **Mostrar icono de tipo** | Icono de tipo en las filas |
+| **Mostrar número** | Número secuencial en las filas |
+| **Mostrar barra de desplazamiento** | Muestra la barra de desplazamiento |
+| **Barra lateral plegada** | Plega la barra lateral de carpetas |
+| **Diseño de carpetas** | Barra lateral o barra horizontal |
+
+---
+
+## Cambiar entre modos
+
+### Atajo de teclado
+Pulsa `Ctrl+M` para alternar entre los modos Pantalla Completa y Compacto.
+
+### Transición morph
+El cambio entre vistas anima el redimensionado de la ventana (~200 ms con easing) tras un fondo atenuado que aparece y se desvanece:
+- Sin destello de fondo durante la transición
+- El cambio de vista ocurre tras el fondo atenuado, sin spinner ni otros elementos en movimiento
+- Conserva la consulta de búsqueda y el filtro de tipo
+
+### Persistencia del modo
+- El último modo usado se guarda en los ajustes y se restaura al iniciar
+- Cada modo de vista conserva sus propios ajustes
+- Al cambiar se conservan la consulta de búsqueda y el filtro
+
+---
+
+## Chips de filtro por tipo
+
+Ambos modos admiten filtrado rápido por tipo de contenido:
+
+| Filtro | Descripción |
+|---|---|
+| **Todos** | Muestra todos los clips |
+| **Texto** | Solo clips de texto plano |
+| **Código** | Clips de código con resaltado de sintaxis |
+| **Imágenes** | Solo clips de imagen |
+| **Enlaces** | Solo clips de URL |
+| **Archivos** | Solo clips de ruta de archivo |
+
+Haz clic en un chip para filtrar. El chip muestra un recuento en vivo de las coincidencias. Desde v1.19 la fila de chips está centrada en el Modo Pantalla Completa con un control para limpiar el filtro, y también aloja los controles rápidos de zoom, el alternador del panel de detalles y un botón de deshacer.
+
+---
+
+## Navegación
+
+### Navegación por teclado
+| Tecla | Acción |
+|---|---|
+| **↑ ↓** | Navegar por los clips (dirección de la lista) |
+| **← →** | Moverse entre tarjetas (Completo) o cambiar de carpeta (Compacto) |
+| **Ctrl+← / Ctrl+→** | Cambiar de carpeta en ambos modos. En Compacto, `←` / `→` solos hacen lo mismo |
+| **Intro** | Pegar el clip seleccionado |
+| **Espacio** | Abrir el menú de acciones del clip seleccionado |
+| **I** | Alternar el panel de detalles |
+| **RePág / AvPág** | Desplazarse por páginas |
+| **Inicio / Fin** | Saltar al primer / último clip |
+
+### Historial de búsqueda
+Pulsa `Ctrl+H` para abrir el menú de búsquedas recientes. El primer elemento queda seleccionado de inmediato en ambos modos; usa `↑` / `↓` para moverte, `Intro` para reutilizar una consulta y `Escape` para cerrar el menú. Las vistas previas al pasar el cursor y los tooltips permanecen suprimidos mientras el menú está abierto.
+
+### Navegación con ratón
+- **Clic** — Pegar clip
+- **Ctrl+Clic** — Alternar selección múltiple (modo por lotes)
+- **Mayús+Clic** — Selección de rango (modo por lotes)
+- **Clic derecho** — Abrir el menú contextual
+- **Rueda de desplazamiento** — Navegar por la lista; **Ctrl+Rueda** amplía la cuadrícula (Modo Pantalla Completa)

@@ -1,3 +1,5 @@
+**English** · [Español](Installation-and-Setup-es)
+
 # Installation & Setup
 
 This guide covers installing CyberPaste, building from source, and keeping it up to date.

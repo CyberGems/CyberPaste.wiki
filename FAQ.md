@@ -1,3 +1,5 @@
+**English** · [Español](FAQ-es)
+
 # Frequently Asked Questions
 
 General questions about CyberPaste features, configuration, and troubleshooting.
@@ -31,7 +33,7 @@ Yes. CyberPaste works fully offline. Only AI features and update checks require 
 - **Files** — File paths from Explorer
 
 ### How many clips can CyberPaste store?
-Default is 300 clips. Configure it with the **History limit** slider in Settings → General (50 – 1000, step 50). Clips older than 30 days are also auto-deleted automatically.
+Default is 300 clips. Configure it with the **History limit** slider in Settings → Clipboard (50 – 1000, step 50). The same tab has **Auto-delete history**, which prunes older unpinned clips when enabled (disabled by default).
 
 ### Does CyberPaste detect cut operations?
 Yes. CyberPaste detects Ctrl+X and Shift+Delete via global keyboard hooks.
@@ -98,13 +100,13 @@ Yes. Each action's prompt template can be edited in Settings → AI.
 No. All data stays in a local SQLite database on your machine.
 
 ### How do I ignore sensitive applications?
-Go to Settings → General → Ignored applications. Add the executable name or path.
+Go to Settings → Security → **Excluded apps**. Add the executable name or path.
 
 ### Can I export my data?
-Yes. Settings → Maintenance → Backup & Restore → **Export backup**. The backup is a JSON file with clips, folders, images, settings, and local progress. For an individual clip, use **Save As** from its context menu.
+Yes. Settings → Backup & Data → Backup & Restore → **Export backup**. The backup is a JSON file with clips, folders, images, settings, and local progress. For an individual clip, use **Save As** from its context menu.
 
 ### How do I delete all history?
-Settings → Maintenance → **Clear History** (with confirmation). It is also available in the title-bar menu.
+Settings → Backup & Data → **Clear History** (with confirmation). It is also available in the title-bar menu.
 
 ---
 
@@ -115,7 +117,7 @@ Expected for new releases until Windows builds enough reputation for the file; s
 
 ### The main hotkey doesn't work
 - Check if the hotkey conflicts with another application
-- Verify the hotkey is set in Settings → Hotkeys
+- Verify the hotkey is set in Settings → General → Shortcuts
 - Restart CyberPaste after changing hotkeys
 
 ### CyberPaste doesn't capture clips
@@ -129,7 +131,7 @@ Expected for new releases until Windows builds enough reputation for the file; s
 - Note that images are not searchable by content, only OCR results saved as text clips are
 
 ### High memory usage
-- Reduce the max items limit in Settings
+- Reduce the max items limit in Settings → Clipboard
 - Clear old clips
 - Restart CyberPaste
 

@@ -1,3 +1,5 @@
+**English** · [Español](How-Do-You-Use-es)
+
 # How Do You Use CyberPaste?
 
 New to CyberPaste? Start here with simple everyday examples to get value from the app in your first five minutes.
@@ -70,7 +72,7 @@ You copy passwords, tokens, or private data and worry they stay in history.
 2. Anything copied there is never stored.
 3. Empty or meaningless copies are filtered automatically.
 
-Tip: pinned clips are never auto-deleted, but everything else cleans itself after 30 days by default.
+Tip: pinned clips are never auto-deleted, and **Auto-delete history** (Settings → Clipboard) can prune older unpinned clips; it is disabled by default.
 
 Learn more: [Privacy & Security](Privacy-and-Security)
 

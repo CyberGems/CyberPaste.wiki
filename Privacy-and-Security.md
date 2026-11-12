@@ -1,3 +1,5 @@
+**English** · [Español](Privacy-and-Security-es)
+
 # Privacy & Security
 
 CyberPaste is designed with privacy as a core principle. All data stays local on your machine, with multiple features to protect sensitive information.
@@ -39,7 +41,7 @@ Some applications handle sensitive data that shouldn't be stored in clipboard hi
 - Any app with confidential information
 
 ### How to Ignore Applications
-1. Go to **Settings → General → Ignored applications**
+1. Go to **Settings → Security → Excluded apps**
 2. Add the executable to the list
 
 ### Ignore Matching
@@ -66,7 +68,7 @@ CyberPaste automatically discards empty clipboard-clear events, whitespace-only 
 
 ### Automatic Deletion
 - **History limit** — Only the N most recent clips are kept (slider 50 – 1000, default 300)
-- Clips older than 30 days are auto-deleted (fixed backend default)
+- **Auto-delete history** (Settings → Clipboard) prunes older unpinned clips when enabled (disabled by default)
 
 ### What Is Protected from Auto-Delete
 - **Pinned clips** — Never deleted automatically
@@ -74,7 +76,7 @@ CyberPaste automatically discards empty clipboard-clear events, whitespace-only 
 ### Manual Deletion
 - Delete individual clips (Delete key or context menu)
 - Bulk delete multiple clips
-- Clear all history (Settings → Maintenance, with confirmation; also in the title-bar menu)
+- Clear all history (Settings → Backup & Data, with confirmation; also in the title-bar menu)
 
 ---
 
@@ -92,13 +94,13 @@ The SQLite database is a standard, unencrypted file:
 
 ### Export Data
 Export a full backup (clips, folders, images, settings, and local progress):
-1. Go to Settings → Maintenance → Backup & Restore
+1. Go to Settings → Backup & Data → Backup & Restore
 2. Click **Export backup**
 
 You can also use **Save As** on an individual clip or content viewer. These exports stay local and do not modify the original clip.
 
 ### Import Data
-1. Go to Settings → Maintenance → Backup & Restore
+1. Go to Settings → Backup & Data → Backup & Restore
 2. Click **Import backup** and confirm
 
 The backup format is standard JSON and can be processed by other tools. Older backups without a progress snapshot remain importable and do not erase existing local progress.

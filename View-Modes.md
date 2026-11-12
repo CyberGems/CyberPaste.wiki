@@ -1,3 +1,5 @@
+**English** · [Español](View-Modes-es)
+
 # View Modes
 
 CyberPaste offers two distinct view modes to suit different workflows. Switch between them instantly with `Ctrl+M`.

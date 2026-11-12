@@ -1,3 +1,5 @@
+**English** · [Español](Notifications-es)
+
 # Notifications
 
 CyberPaste uses smart HUD toast notifications to keep you informed about clipboard events without interrupting your workflow.
@@ -95,7 +97,7 @@ No external files are needed; if a sound file is missing, playback is silently s
 
 ### Custom Sounds
 You can point the capture and startup sounds at your own files:
-1. Go to Settings → Clipboard
+1. Go to Settings → General → Sounds
 2. Set a custom sound path for the capture or startup sound
 3. Toggle each sound event independently (capture sound, startup sound)
 
@@ -106,4 +108,4 @@ You can point the capture and startup sounds at your own files:
 
 ## Notification Privacy
 
-Toasts show the same **clip preview** as the clipboard cards: there is no "hide content" mode. If a source application is sensitive, add it to the **Ignored Applications** list (Settings → Privacy) so nothing from it is captured or notified at all.
+Toasts show the same **clip preview** as the clipboard cards: there is no "hide content" mode. If a source application is sensitive, add it to the **Ignored Applications** list (Settings → Security) so nothing from it is captured or notified at all.

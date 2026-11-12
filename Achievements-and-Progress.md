@@ -1,3 +1,5 @@
+**English** · [Español](Achievements-and-Progress-es)
+
 # Achievements & Progress
 
 CyberPaste can track personal usage progress and celebrate long-term clipboard milestones without collecting telemetry. The feature is local-only and enabled by default.
