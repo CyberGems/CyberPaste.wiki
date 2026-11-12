@@ -24,12 +24,13 @@ HTML-formatted clipboard content is preserved, but only when it adds real value:
 - HTML is stored as a code clip (with HTML syntax highlighting) when it contains structural rich elements (tables, images, iframes) or when no plain text was provided
 - A styled fragment that is only a sentence, such as a colored span wrapped in `StartFragment`, is stored as that visible text
 - This keeps web copies clean instead of storing DOM wrappers
+- Since v1.31.0 there is no separate HTML clip type; legacy HTML rows migrate to code on startup
 
 ### RTF
 Rich Text Format content is detected and cleaned:
 - RTF tags are stripped to extract the plain text
 - Trivial/noise RTF bodies (e.g. only font tables) are skipped
-- Pinned clips **reserve their numbered slot** (`pinned_slot`): the badge stays with the clip even when other clips are deleted, and unpinned clips fill the remaining numbers. Slots are assigned at pin time, released on unpin, and refreshed when a pinned clip is dragged
+- Since v1.31.0 legacy RTF rows are migrated to text on startup; RTF is a preserved format, not a clip category
 - Since v1.28.1 the RTF/HTML flavors of text-family captures are also **kept as an invisible side channel** (table `clip_rich`): when you re-paste the clip later, CyberPaste writes the plain text together with the stored RTF/HTML, so rich targets like Word or Google Docs restore the original bold, font size and colors while plain targets like Notepad keep receiving plain text. Trivial RTF envelopes without real formatting are not stored, flavors respect the text size limit, editing a clip clears its stored flavors, and a toggle in Settings > Clipboard ("Preserve rich formatting") turns the whole feature off
 
 ### Images
@@ -90,7 +91,7 @@ Each clip stores:
 |---|---|
 | `id` | Numeric primary key |
 | `uuid` | Unique identifier |
-| `clip_type` | Type classification (text/code/html/rtf/image/url/file) |
+| `clip_type` | One of five categories: text, code, image, url or file. Legacy `html` rows migrate to `code` and legacy `rtf` rows to `text` on startup, since HTML and RTF are preserved formats rather than clip categories |
 | `content` | Full content (text bytes, image bytes, or JSON file list) |
 | `text_preview` | Short preview text used for display and search |
 | `content_hash` | SHA-256 hash for duplicate detection |
@@ -106,6 +107,8 @@ Each clip stores:
 | `last_accessed` | Last access timestamp |
 
 > OCR results and code language are not stored as columns; OCR "Save to clip" creates a new text clip, and code language lives in metadata.
+
+> Pinned clips also reserve a numbered slot (`pinned_slot`): the badge stays with the clip even when other clips are deleted, and unpinned clips fill the remaining numbers. Slots are assigned at pin time, released on unpin, and refreshed when a pinned clip is dragged.
 
 ---
 

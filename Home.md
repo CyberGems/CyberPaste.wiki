@@ -22,7 +22,7 @@ Here you can learn about the functions and detailed usage of CyberPaste.
 | **Organization** | Folders, favorites, pinning, bulk management |
 | **AI Actions** | Summarize, translate, explain code, fix grammar |
 | **OCR** | Extract text from images via Windows Media OCR |
-| **Notifications** | Smart HUD toasts with countdown timers |
+| **Notifications** | Smart HUD toasts with countdown timers, quiet hours and a tray pause with flexible durations |
 | **Achievements** | Optional local-only progress and long-term milestones |
 | **Privacy** | 100% local-first, ignore sensitive apps, automatic clipboard noise filtering |
 | **Customization** | 3 themes (Light, Dark, CyberPaste) plus System, which follows Windows. Frosted glass belongs to the CyberPaste theme. Global hotkey, auto-paste |
@@ -67,6 +67,21 @@ Here you can learn about the functions and detailed usage of CyberPaste.
 ---
 
 ## What's New
+
+### v1.31.0 (2026-11-11)
+- **Notification pause from the tray**: Pause for 1, 6, 12 or 24 hours (24 hours is suggested) or until you resume. The amber tray item shows the resume time, Settings → Notifications mirrors it with a **Resume now** button, and the pause survives restarts. Routine toasts and capture, duplicate and startup sounds are muted, while error alerts still appear.
+- **One Code category (HTML included)**: HTML clips now live in Code with HTML syntax highlighting. The separate HTML type is gone from filters, stats, toasts and achievements, and existing history migrates on first launch. Rich pasting, the visor's rendered/source toggle and Save As `.html` still work, and the all-types achievement is now reachable.
+- **Visor and tray polish**: The viewer opens with a themed first frame and no blank flash; when it was last maximized, it is built at the monitor's work-area size so there is no size jump. The tray Quit item behaves like every other item, with a softer dark shadow and toned-down icon glows.
+- **Fixes**: "Check for Update..." from the tray works even when About has to open fresh, transparent windows recover after sleep/resume, clipboard order survives restarts, pasting a history image saves it as a file, and mixed CyberSnap copies prefer the image.
+- **Hints and localization**: Full Screen HUD, Compact footer and emoji hints share one module, with hotkeys interpolated from shared constants. The tray menu is fully translated in English and Spanish, guarded by a new `i18n:check` audit.
+
+### v1.30.0 (2026-11-08)
+- **New single-key hotkeys**: `Alt+L` locks the app and `Ctrl+K` pauses/resumes clipboard monitoring in both view modes; HUD and footer hints advertise both.
+- **Context-aware folder targets**: "Copy to folder" hides the folder you are browsing and only offers the main clipboard when inside a folder.
+- **Quieter selection and installer polish**: Steel-teal selection accents in the default theme, a branded installer header, and VirusTotal links in the release notes.
+- **Performance**: The vendor bundle is split into stable chunks, so app updates no longer invalidate the third-party cache.
+
+> Releases v1.24.0 through v1.29.0 are not listed here. See the [Changelog](https://github.com/CyberGems/CyberPaste/releases) for every version.
 
 ### v1.23.0 (2026-09-25)
 - **Hide on outside click** — Clicking the desktop or another app hides the window again in Full and Compact, including when it stays above other windows

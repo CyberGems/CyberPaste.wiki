@@ -33,6 +33,8 @@ Clip milestones are intentionally long-term:
 
 Additional achievements cover pastes, searches, organization, AI actions, supported clip types, and 7, 30, 100, and 365 active days.
 
+The all-types achievement counts the five clip categories: text, code, image, URL and file. HTML copies are stored as code clips and RTF sources are converted, so those are preserved formats rather than extra categories. Since v1.31.0 all five can be recorded and the achievement is reachable.
+
 ## Controls
 
 Open **Settings → Achievements & Progress** (or select **Logros** directly from the TitleBar **···** menu) to:

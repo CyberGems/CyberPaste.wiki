@@ -16,7 +16,7 @@ CyberPaste includes an adaptive media visor with local OCR text extraction, allo
 |---|---|
 | **Adaptive content inspection** | Universal viewer displaying high-resolution images, styled text, syntax-highlighted code, rendered HTML/RTF, link targets, and file icons |
 | **VISOR badge & metadata footer** | Header VISOR indicator and compact footer showing clip type, originating source app, and capture timestamps |
-| **Flash-free reveal** | Window opens hidden and displays only after theme styles load, eliminating white flashes |
+| **Flash-free, work-area reveal** | The window opens hidden with a themed first frame (dark in Dark/CyberPaste, light in Light) and no white flash. When it was last maximized, it is built at the target monitor's work-area size, so there is no visible size jump |
 | **Zoom & Pan** | Mouse wheel or toolbar buttons (5% – 800%) for media, with drag-to-pan when enlarged |
 | **Fit to window** | Auto-fits content when opened; double-click toggles between fit and 1:1 scale |
 | **Copy & Export** | One-click copy or Save As export via native Windows file dialogs |

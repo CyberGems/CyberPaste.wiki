@@ -55,6 +55,19 @@ Enable **Quiet hours** in Settings → Notifications and choose a start and end 
 
 Quiet hours cover capture, duplicate, copy, welcome, and other routine feedback sounds. They do not disable clipboard capture or delete notifications from history.
 
+### Pause Notifications from the Tray
+
+Choose **Pause Notifications** in the tray menu to silence notifications temporarily without changing your settings:
+
+| Duration | Behavior |
+|---|---|
+| **For 1, 6, 12 or 24 hours** | Notifications resume automatically at the chosen time. 24 hours is marked as suggested |
+| **Until I turn them back on** | Stays paused until you resume them |
+
+While the pause is active, the tray shows an amber **Resume Notifications** item with the resume time (or "Paused until you turn them back on"), and one click ends the pause. Settings → Notifications mirrors the state in a banner with a **Resume now** button. The pause is saved with your settings and survives restarts, and timed pauses expire on their own with no cleanup step.
+
+All routine toasts are suppressed, including capture, duplicate and startup sounds; error alerts still appear. Clipboard capture continues, so clips keep going into your history. This pause is independent of **Quiet hours**, which follows a daily schedule.
+
 ---
 
 ## Toast Click Actions
