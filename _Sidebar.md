@@ -5,9 +5,7 @@
 
 ### [Inicio](Home-es)
 
-**Empieza aquí**
 - [¿Cómo se usa CyberPaste?](How-Do-You-Use-es)
-
 - [Motor del portapapeles](Clipboard-Engine-es)
 - [Modos de vista](View-Modes-es)
 - [Organización](Organization-es)
@@ -24,9 +22,7 @@
 
 ### [Home](Home)
 
-**Start Here**
 - [How Do You Use CyberPaste?](How-Do-You-Use)
-
 - [Clipboard Engine](Clipboard-Engine)
 - [View Modes](View-Modes)
 - [Organization](Organization)
