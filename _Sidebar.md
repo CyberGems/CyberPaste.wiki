@@ -1,6 +1,28 @@
 ## CyberPaste Wiki
 
-**English** · [Español](Home-es)
+[English](Home) · [Español](Home-es)
+
+<details>
+<summary>Español — índice</summary>
+
+### [Inicio](Home-es)
+
+**Empieza aquí**
+- [¿Cómo se usa CyberPaste?](How-Do-You-Use-es)
+
+- [Motor del portapapeles](Clipboard-Engine-es)
+- [Modos de vista](View-Modes-es)
+- [Organización](Organization-es)
+- [Acciones de IA](AI-Actions-es)
+- [Visor e inspección por OCR](OCR-and-Image-Viewer-es)
+- [Notificaciones](Notifications-es)
+- [Privacidad y seguridad](Privacy-and-Security-es)
+- [Logros y progreso](Achievements-and-Progress-es)
+- [Configuración](Settings-es)
+- [Atajos de teclado](Keyboard-Shortcuts-es)
+- [Instalación y configuración](Installation-and-Setup-es)
+- [Preguntas frecuentes](FAQ-es)
+</details>
 
 ### [Home](Home)
 
