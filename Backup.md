@@ -20,7 +20,16 @@ The app asks for confirmation and then reloads with the restored data. Older bac
 
 ## Automatic backups
 
-Automatic daily backups run in the background. Their folder and retention options are configured in the same **Backup & Data** section.
+Automatic backups are on by default and run once a day while CyberPaste is open, in the background:
+
+| Setting | Options / Default |
+|---|---|
+| **Automatic backup** | On by default |
+| **Backup folder** | The `Backups` folder inside the CyberPaste data folder by default, or any folder you choose |
+| **Backups to keep** | 1, 2, 3 (default), 5, 10 or 20; older copies are removed only after a new one is saved successfully |
+| **Back up now** | Creates a copy without waiting for the daily run |
+
+Copies are named `CyberPaste Backup YYYY-MM-DD_HH-MM-SS.json`.
 
 ## Progress and achievements
 

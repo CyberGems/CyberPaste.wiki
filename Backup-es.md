@@ -20,7 +20,16 @@ La aplicación pide confirmación y luego se recarga con los datos restaurados. 
 
 ## Copias automáticas
 
-Las copias automáticas diarias se ejecutan en segundo plano. Su carpeta y sus opciones de retención se configuran en la misma sección **Respaldo y Datos**.
+Las copias automáticas están activadas por defecto y se ejecutan una vez al día mientras CyberPaste está abierto, en segundo plano:
+
+| Ajuste | Opciones / Predeterminado |
+|---|---|
+| **Copia automática** | Activada por defecto |
+| **Carpeta de copias** | La carpeta `Backups` dentro de la carpeta de datos de CyberPaste por defecto, o cualquier carpeta que elijas |
+| **Copias a conservar** | 1, 2, 3 (predeterminado), 5, 10 o 20; las copias antiguas se eliminan solo después de guardar correctamente una nueva |
+| **Crear copia ahora** | Crea una copia sin esperar a la ejecución diaria |
+
+Las copias se llaman `CyberPaste Backup YYYY-MM-DD_HH-MM-SS.json`.
 
 ## Progreso y logros
 

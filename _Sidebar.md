@@ -5,39 +5,57 @@
 
 ### [Inicio](Home-es)
 
+**Primeros pasos**
 - [¿Cómo se usa CyberPaste?](How-Do-You-Use-es)
+
+**Funciones principales**
 - [Motor del portapapeles](Clipboard-Engine-es)
 - [Modos de vista](View-Modes-es)
 - [Organización](Organization-es)
 - [Acciones de IA](AI-Actions-es)
 - [Visor e inspección por OCR](OCR-and-Image-Viewer-es)
 - [Notificaciones](Notifications-es)
+
+**Privacidad y progreso**
 - [Privacidad y seguridad](Privacy-and-Security-es)
 - [Logros y progreso](Achievements-and-Progress-es)
+
+**Configuración**
 - [Configuración](Settings-es)
 - [Bandeja del sistema](System-Tray-es)
 - [Copias de seguridad](Backup-es)
 - [Atajos de teclado](Keyboard-Shortcuts-es)
 - [Instalación y configuración](Installation-and-Setup-es)
+
+**Referencia**
 - [Preguntas frecuentes](FAQ-es)
 </details>
 
 ### [Home](Home)
 
+**Getting Started**
 - [How Do You Use CyberPaste?](How-Do-You-Use)
+
+**Core Features**
 - [Clipboard Engine](Clipboard-Engine)
 - [View Modes](View-Modes)
 - [Organization](Organization)
 - [AI Actions](AI-Actions)
 - [OCR & Image Viewer](OCR-and-Image-Viewer)
 - [Notifications](Notifications)
+
+**Privacy & Progress**
 - [Privacy & Security](Privacy-and-Security)
 - [Achievements & Progress](Achievements-and-Progress)
+
+**Configuration**
 - [Settings](Settings)
 - [System Tray](System-Tray)
 - [Backup](Backup)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [Installation & Setup](Installation-and-Setup)
+
+**Reference**
 - [FAQ](FAQ)
 
 ---
