@@ -49,11 +49,4 @@ Reiniciar el progreso no elimina clips y conserva la fecha original del perfil.
 
 ## Copias de seguridad
 
-Las copias manuales y automáticas incluyen:
-
-- La fecha original del perfil
-- Los totales acumulados de progreso
-- Los resúmenes de actividad diaria
-- Los logros desbloqueados y sus fechas de desbloqueo
-
-El progreso se guarda por separado de las filas del portapapeles, así que eliminar clips, depurar el historial o cambiar el límite del historial no borra los logros. Las copias anteriores a la existencia de los logros siguen siendo importables; si no contienen una instantánea de progreso, se conserva el progreso local existente.
+El progreso forma parte de cada copia manual y automática. Consulta [Copias de seguridad](Backup-es) para saber qué contiene el archivo y cómo tratan las importaciones las copias antiguas sin instantánea de progreso.

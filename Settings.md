@@ -169,14 +169,8 @@ See [AI Actions](AI-Actions) for details.
 | **Load sample clips** | Temporarily shows demo clips (real clips are not deleted) |
 
 ### Backup & Restore
-| Action | Description |
-|---|---|
-| **Export backup** | Saves a JSON file with clips, folders, images, settings, and local progress |
-| **Import backup** | Restores from a backup file (asks for confirmation, then reloads) |
 
-> ℹ️ There is no separate "export settings" or "reset to defaults" button: the backup includes your settings, and importing a backup replaces the current state. Automatic daily backups and their folder/retention options are configured here too.
-
----
+Manual export and import, and the automatic daily backups, are documented in [Backup](Backup).
 
 ## Achievements & Progress
 

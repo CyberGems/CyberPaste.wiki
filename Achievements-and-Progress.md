@@ -49,11 +49,4 @@ Resetting progress does not delete clips and preserves the original profile date
 
 ## Backups
 
-Manual and automatic backups include:
-
-- The original profile date
-- Lifetime progress totals
-- Daily activity summaries
-- Unlocked achievements and their unlock dates
-
-Progress is stored separately from clipboard rows, so deleting clips, pruning history, or changing the history limit does not erase achievements. Older backups that predate achievements remain importable; if they contain no progress snapshot, existing local progress is preserved.
+Progress is part of every manual and automatic backup. See [Backup](Backup) for what the file contains and how imports treat older copies without a progress snapshot.

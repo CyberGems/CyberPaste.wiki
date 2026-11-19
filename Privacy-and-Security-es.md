@@ -92,20 +92,7 @@ La base de datos SQLite es un archivo estándar sin cifrar:
 
 ## Exportación y copias de seguridad
 
-### Exportar datos
-Exporta una copia completa (clips, carpetas, imágenes, ajustes y progreso local):
-1. Ve a Configuración → Respaldo y Datos → Copia de Seguridad y Restauración
-2. Haz clic en **Exportar copia**
-
-También puedes usar **Guardar como** en un clip individual o en el visor de contenido. Estas exportaciones permanecen en local y no modifican el clip original.
-
-### Importar datos
-1. Ve a Configuración → Respaldo y Datos → Copia de Seguridad y Restauración
-2. Haz clic en **Importar copia** y confirma
-
-El formato de la copia es JSON estándar y puede procesarse con otras herramientas. Las copias anteriores sin instantánea de progreso siguen siendo importables y no borran el progreso local existente.
-
----
+La exportación e importación de la copia completa, incluida la instantánea de progreso local, están documentadas en [Copias de seguridad](Backup-es). Allí también se explica cómo guardar un solo clip con **Guardar como**.
 
 ## Privacidad de la IA
 

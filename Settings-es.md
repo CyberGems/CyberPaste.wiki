@@ -169,14 +169,8 @@ Consulta [Acciones de IA](AI-Actions) para más detalles.
 | **Cargar clips de ejemplo** | Muestra temporalmente clips de demostración (los clips reales no se eliminan) |
 
 ### Copia de Seguridad y Restauración
-| Acción | Descripción |
-|---|---|
-| **Exportar copia** | Guarda un archivo JSON con clips, carpetas, imágenes, ajustes y progreso local |
-| **Importar copia** | Restaura desde un archivo de copia (pide confirmación y después recarga) |
 
-> ℹ️ No hay un botón independiente de «exportar ajustes» ni de «restablecer valores predeterminados»: la copia incluye tus ajustes e importarla sustituye el estado actual. Las copias automáticas diarias y sus opciones de carpeta y retención también se configuran aquí.
-
----
+La exportación e importación manual, y las copias automáticas diarias, están documentadas en [Copias de seguridad](Backup-es).
 
 ## Logros y progreso
 
