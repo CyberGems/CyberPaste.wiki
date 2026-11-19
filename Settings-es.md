@@ -58,16 +58,16 @@ Las acciones de la barra de título usan atajos `Ctrl` coherentes:
 |---|---|
 | **Límite del Historial** | Número máximo de clips conservados (control deslizante de 50 a 1000, pasos de 50, predeterminado 300) |
 | **Eliminación automática del historial** | Depura los clips no anclados que superen el período elegido (de 1 día a 1 año); desactivada de forma predeterminada. Los clips anclados y las carpetas nunca se eliminan |
-| **Límite de clips de texto** | Tamaño máximo de texto capturado (p. ej. de 50 KB a 2 MB) |
-| **Límite de clips de imagen** | Tamaño máximo de imagen capturada (p. ej. de 1 MB a 20 MB) |
-| **Cuota de almacenamiento** | Espacio máximo en disco SQLite asignado al historial del portapapeles |
+| **Límite de clips de texto** | Tamaño máximo de texto capturado: 1, 5 (predeterminado), 10, 25, 50 o 100 MB |
+| **Límite de clips de imagen** | Tamaño máximo de imagen capturada: 10, 25 (predeterminado), 50 o 100 MB |
+| **Cuota de almacenamiento** | Espacio máximo en disco SQLite asignado al historial del portapapeles: 1, 2, 5, 10 (predeterminado), 25, 50 o 100 GB |
 
 ### Comportamiento y Pegado
 | Opción | Descripción |
 |---|---|
 | **Pausar monitorización** | Detiene temporalmente la captura de nuevos eventos del portapapeles |
-| **Pegar con un clic** | Pega el clip inmediatamente con un solo clic |
-| **Pegado automático** | Pega el clip tras seleccionarlo |
+| **Pegar con un clic** | Pega el clip inmediatamente con un solo clic (activado por defecto) |
+| **Pegado automático** | Pega el clip tras seleccionarlo (activado por defecto) |
 | **Inyección de pegado automática** | Simula Ctrl+V después de pegar (para apps que necesitan el pegado simulado) |
 | **Escribir para buscar** | Empieza a buscar en cuanto escribes |
 | **Restablecer vista al pegar** | Vuelve a la vista y carpeta predeterminadas después de pegar |

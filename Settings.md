@@ -58,16 +58,16 @@ Title-bar actions use consistent `Ctrl` shortcuts:
 |---|---|
 | **History Limit** | Maximum clips to retain (slider 50 to 1000, step 50, default 300) |
 | **Auto-delete history** | Prunes unpinned clips older than the chosen period (1 day to 1 year); disabled by default. Pinned clips and folders are never deleted |
-| **Text clip limit** | Maximum text size captured (e.g. 50 KB to 2 MB) |
-| **Image clip limit** | Maximum image size captured (e.g. 1 MB to 20 MB) |
-| **Storage quota** | Maximum SQLite disk storage allocated for clipboard history |
+| **Text clip limit** | Maximum text size captured: 1, 5 (default), 10, 25, 50 or 100 MB |
+| **Image clip limit** | Maximum image size captured: 10, 25 (default), 50 or 100 MB |
+| **Storage quota** | Maximum SQLite disk storage allocated for clipboard history: 1, 2, 5, 10 (default), 25, 50 or 100 GB |
 
 ### Behavior & Pasting
 | Setting | Description |
 |---|---|
 | **Pause monitoring** | Temporarily halts capturing new clipboard events |
-| **Single click paste** | Paste clip immediately with a single click |
-| **Auto-paste** | Paste the clip after selecting it |
+| **Single click paste** | Paste clip immediately with a single click (on by default) |
+| **Auto-paste** | Paste the clip after selecting it (on by default) |
 | **Auto-inject paste** | Simulates Ctrl+V after pasting (for apps where simulated paste is needed) |
 | **Type to search** | Start searching immediately upon typing |
 | **Reset view on paste** | Return to default view and folder after pasting |
