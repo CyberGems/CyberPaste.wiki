@@ -33,7 +33,12 @@ El contenido en Rich Text Format se detecta y se limpia:
 - Se eliminan las etiquetas RTF para extraer el texto plano
 - Se omiten los cuerpos RTF triviales o ruidosos (p. ej. solo tablas de fuentes)
 - Desde v1.31.0 las filas RTF antiguas migran a texto al iniciar; RTF es un formato conservado, no una categoría de clip
-- Desde v1.28.1 las variantes RTF/HTML de las capturas de la familia de texto también se **conservan como canal secundario invisible** (tabla `clip_rich`): al volver a pegar el clip, CyberPaste escribe el texto plano junto con el RTF/HTML guardado, de modo que los destinos enriquecidos como Word o Google Docs recuperan la negrita, el tamaño de fuente y los colores originales, mientras que los destinos planos como el Bloc de notas siguen recibiendo texto plano. No se guardan envoltorios RTF triviales sin formato real, las variantes respetan el límite de tamaño de texto, editar un clip borra sus variantes guardadas y un interruptor en Configuración → Portapapeles («Conservar formato enriquecido al copiar y pegar») desactiva toda la función
+- Desde v1.28.1 las variantes RTF/HTML de las capturas de la familia de texto también se **conservan como canal secundario invisible** (tabla `clip_rich`): al volver a pegar el clip, CyberPaste escribe el texto plano junto con el RTF/HTML guardado, de modo que los destinos enriquecidos como Word o Google Docs recuperan la negrita, el tamaño de fuente y los colores originales, mientras que los destinos planos como el Bloc de notas siguen recibiendo texto plano.
+
+  - No se guardan envoltorios RTF triviales sin formato real.
+  - Las variantes respetan el límite de tamaño de texto.
+  - Editar un clip borra sus variantes guardadas.
+  - Un interruptor en Configuración → Portapapeles («Conservar formato enriquecido al copiar y pegar») desactiva toda la función.
 
 ### Imágenes
 Las imágenes del portapapeles se capturan y se guardan:

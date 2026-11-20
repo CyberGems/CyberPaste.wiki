@@ -94,7 +94,11 @@ Title-bar actions use consistent `Ctrl` shortcuts:
 
 The **Pause Notifications** item in the tray menu pauses notifications for 1, 6, 12 or 24 hours, or until you turn them back on. It is not a Settings toggle: the choice is made in the tray, saved with your settings, and survives restarts.
 
-While the pause is active, this tab shows a banner with the resume time (or "Until you turn them back on") and a **Resume now** button. The tray menu shows the same state as an amber **Resume Notifications** item. Routine toasts and the capture, duplicate and startup sounds are suppressed, while error alerts still appear. Clipboard capture is not affected. **Quiet hours** remains a separate daily schedule, described in [Notifications](Notifications).
+While the pause is active, this tab shows a banner with the resume time (or "Until you turn them back on") and a **Resume now** button. The tray menu shows the same state as an amber **Resume Notifications** item.
+
+- Routine toasts and the capture, duplicate and startup sounds are suppressed, while error alerts still appear.
+- Clipboard capture is not affected.
+- **Quiet hours** remains a separate daily schedule, described in [Notifications](Notifications).
 
 ---
 

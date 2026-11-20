@@ -33,7 +33,12 @@ Rich Text Format content is detected and cleaned:
 - RTF tags are stripped to extract the plain text
 - Trivial/noise RTF bodies (e.g. only font tables) are skipped
 - Since v1.31.0 legacy RTF rows are migrated to text on startup; RTF is a preserved format, not a clip category
-- Since v1.28.1 the RTF/HTML flavors of text-family captures are also **kept as an invisible side channel** (table `clip_rich`): when you re-paste the clip later, CyberPaste writes the plain text together with the stored RTF/HTML, so rich targets like Word or Google Docs restore the original bold, font size and colors while plain targets like Notepad keep receiving plain text. Trivial RTF envelopes without real formatting are not stored, flavors respect the text size limit, editing a clip clears its stored flavors, and a toggle in Settings → Clipboard ("Preserve rich formatting") turns the whole feature off
+- Since v1.28.1 the RTF/HTML flavors of text-family captures are also **kept as an invisible side channel** (table `clip_rich`): when you re-paste the clip later, CyberPaste writes the plain text together with the stored RTF/HTML, so rich targets like Word or Google Docs restore the original bold, font size and colors while plain targets like Notepad keep receiving plain text.
+
+  - Trivial RTF envelopes without real formatting are not stored.
+  - Flavors respect the text size limit.
+  - Editing a clip clears its stored flavors.
+  - A toggle in Settings → Clipboard ("Preserve rich formatting") turns the whole feature off.
 
 ### Images
 Clipboard images are captured and stored:

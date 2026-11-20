@@ -94,7 +94,11 @@ Las acciones de la barra de título usan atajos `Ctrl` coherentes:
 
 El elemento **Pausar notificaciones** del menú de la bandeja las pausa durante 1, 6, 12 o 24 horas, o hasta que las reactives. No es un interruptor de Configuración: la elección se hace en la bandeja, se guarda con tus ajustes y sobrevive a los reinicios.
 
-Mientras la pausa está activa, esta pestaña muestra un banner con la hora de reanudación (o «Hasta que las vuelvas a activar») y un botón **Reanudar ahora**. El menú de la bandeja refleja el mismo estado con un elemento ámbar **Reanudar notificaciones**. Se suprimen los avisos rutinarios y los sonidos de captura, duplicado e inicio, mientras las alertas de error siguen apareciendo. La captura del portapapeles no se ve afectada. El **horario silencioso** sigue siendo una programación diaria independiente, descrita en [Notificaciones](Notifications).
+Mientras la pausa está activa, esta pestaña muestra un banner con la hora de reanudación (o «Hasta que las vuelvas a activar») y un botón **Reanudar ahora**. El menú de la bandeja refleja el mismo estado con un elemento ámbar **Reanudar notificaciones**.
+
+- Se suprimen los avisos rutinarios y los sonidos de captura, duplicado e inicio, mientras las alertas de error siguen apareciendo.
+- La captura del portapapeles no se ve afectada.
+- El **horario silencioso** sigue siendo una programación diaria independiente, descrita en [Notificaciones](Notifications).
 
 ---
 
