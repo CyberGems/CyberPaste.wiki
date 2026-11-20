@@ -60,7 +60,11 @@ Cuando una app excluida es el origen de un evento del portapapeles:
 
 ## Filtrado automático de ruido del portapapeles
 
-CyberPaste descarta automáticamente los eventos vacíos de vaciado del portapapeles, el texto que solo contiene espacios y los datos RTF sin contenido útil. La comprobación se ejecuta antes de crear la entrada en el historial, está siempre activa y no tiene interruptor en Configuración. Examina el contenido en sí, así que un clip válido no se rechaza solo porque Windows no pueda identificar la aplicación de origen. Consulta [Motor del portapapeles](Clipboard-Engine).
+CyberPaste descarta automáticamente los eventos vacíos de vaciado del portapapeles, el texto que solo contiene espacios y los datos RTF sin contenido útil.
+
+- La comprobación se ejecuta antes de crear la entrada en el historial, está siempre activa y no tiene interruptor en Configuración.
+- Examina el contenido en sí, así que un clip válido no se rechaza solo porque Windows no pueda identificar la aplicación de origen.
+- Consulta [Motor del portapapeles](Clipboard-Engine).
 
 ---
 

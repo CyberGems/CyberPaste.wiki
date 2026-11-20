@@ -82,7 +82,11 @@ Dos estilos de navegación por carpetas:
 | **Barra lateral** | Lista vertical de carpetas a la izquierda |
 | **Barra horizontal** | Pestañas de carpetas arriba con chevrones de desplazamiento izquierda/derecha y desplazamiento rápido con la rueda |
 
-El pie del Modo Compacto mantiene fijas las indicaciones de Intro para pegar y Esc para ocultar. La línea central rota lentamente las pistas de escribir para buscar, flechas de carpeta, vista rápida y zoom de densidad con el mismo texto discreto. Cuando hay filtros activos (por tipo o aplicación de origen), el pie muestra insignias combinadas de los filtros activos junto al recuento de clips filtrados. El diálogo de confirmación de eliminación segura de carpetas evita pérdidas accidentales.
+El pie del Modo Compacto mantiene fijas las indicaciones de Intro para pegar y Esc para ocultar.
+
+- La línea central rota lentamente las pistas de escribir para buscar, flechas de carpeta, vista rápida y zoom de densidad con el mismo texto discreto.
+- Cuando hay filtros activos (por tipo o aplicación de origen), el pie muestra insignias combinadas de los filtros activos junto al recuento de clips filtrados.
+- El diálogo de confirmación de eliminación segura de carpetas evita pérdidas accidentales.
 
 ### Filas de clip
 Cada fila muestra:
