@@ -2,7 +2,7 @@
 
 # AI Actions
 
-CyberPaste includes AI-powered actions that process your clipboard content, summarizing, translating, explaining code, and fixing grammar. They work with any OpenAI-compatible API provider.
+CyberPaste includes optional AI-powered actions that process clipboard text on demand: summarizing, translating, explaining code, and fixing grammar. They are inactive until you connect an OpenAI-compatible provider, and CyberPaste works fully without them.
 
 ---
 

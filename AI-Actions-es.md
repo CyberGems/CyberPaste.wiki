@@ -2,7 +2,7 @@
 
 # Acciones de IA
 
-CyberPaste incluye acciones de IA que procesan el contenido de tu portapapeles: resumir, traducir, explicar código y corregir gramática. Funcionan con cualquier proveedor de API compatible con OpenAI.
+CyberPaste incluye acciones de IA opcionales que procesan el texto del portapapeles bajo demanda: resumir, traducir, explicar código y corregir gramática. Están inactivas hasta que conectas un proveedor compatible con OpenAI, y CyberPaste funciona completamente sin ellas.
 
 ---
 
