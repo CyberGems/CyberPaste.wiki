@@ -36,8 +36,8 @@ Las acciones de la barra de título usan atajos `Ctrl` coherentes:
 |---|---|
 | **Ctrl+E** | Alternar vista rápida al pasar el cursor |
 | **Ctrl+R** | Restablecer tamaño de ventana |
-| **Ctrl+.** | Abrir el menú Más |
-| **Ctrl+F11** | Maximizar / restaurar (Modo Compacto) |
+| **Alt+M** | Abrir el menú Más |
+| **Win+Arriba** | Maximizar / restaurar (gesto de Windows) |
 | **Ctrl+L** | Alternar el diseño Compacto |
 | **Ctrl+H** | Abrir el historial de búsqueda |
 

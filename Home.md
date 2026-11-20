@@ -93,7 +93,7 @@ Here you can learn about the functions and detailed usage of CyberPaste.
 
 ### v1.22.0 (2026-09-24)
 - **Keyboard-first search history** — `Ctrl+H` opens the menu with the first query selected; arrow keys and Enter work consistently in Full and Compact modes
-- **Unified title-bar shortcuts** — Peek (`Ctrl+E`), reset size (`Ctrl+R`), More (`Ctrl+.`), maximize (`Ctrl+F11`), and Compact layout (`Ctrl+L`) now share the Ctrl modifier
+- **Unified title-bar shortcuts** — Peek (`Ctrl+E`), reset size (`Ctrl+R`), More (`Alt+M`), maximize (`Win+Up`), and Compact layout (`Ctrl+L`) use a single modifier or the Windows gesture
 - **Adaptive menus and peek controls** — More repositions and scrolls when needed, while peek controls sit beside the relevant filters/search controls without a persistent highlight
 - **About and window polish** — Dismissible update feedback, diagnostic copying, randomized CyberGems recommendations, and more reliable secondary-window focus
 

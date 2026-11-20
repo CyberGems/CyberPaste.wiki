@@ -66,7 +66,7 @@ Cuando está activado, la barra de título muestra una insignia que rota **pista
 El Modo Compacto ofrece una lista de alta densidad para ver el máximo número de clips.
 
 ### Comportamiento de la ventana
-- **Panel flotante** — A diferencia del Modo Pantalla Completa, Compacto sigue siendo una ventana redimensionable y libremente colocable (maximizar con `Ctrl+F11`), con esquinas redondeadas y posición configurable junto al cursor o al caret
+- **Panel flotante** — A diferencia del Modo Pantalla Completa, Compacto sigue siendo una ventana redimensionable y libremente colocable (maximizar con `Win+Arriba`), con esquinas redondeadas y posición configurable junto al cursor o al caret
 
 ### Diseño
 - **Lista de una sola columna** — Máximo de clips visibles a la vez

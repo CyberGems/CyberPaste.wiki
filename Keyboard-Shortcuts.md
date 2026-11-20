@@ -51,10 +51,11 @@ Perform actions on selected clips:
 | **Alt+E** | Toggle Emoji Mode |
 | **Ctrl+H** | Toggle search history menu |
 | **Ctrl+R** | Reset window size |
-| **Ctrl+.** | Open the title-bar More menu |
+| **Alt+M** | Open the title-bar More menu |
 | **Alt+L** | Lock the app now (when App Lock is enabled) |
 | **Ctrl+K** | Pause / resume clipboard monitoring |
-| **Ctrl+F11** | Maximize / restore the window (Compact mode) |
+| **Win+Up** | Maximize / restore the window (Windows gesture) |
+| **Alt+F4** | Quit CyberPaste, even when the X hides it or asks what to do |
 | **Ctrl+L** | Toggle the Compact layout |
 | **Delete** | Delete selected clip |
 | **Ctrl+Z** | Undo delete |

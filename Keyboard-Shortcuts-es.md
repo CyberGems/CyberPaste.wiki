@@ -51,10 +51,11 @@ Realiza acciones sobre los clips seleccionados:
 | **Alt+E** | Alternar el Modo Emojis |
 | **Ctrl+H** | Alternar el menú del historial de búsqueda |
 | **Ctrl+R** | Restablecer tamaño de ventana |
-| **Ctrl+.** | Abrir el menú Más de la barra de título |
+| **Alt+M** | Abrir el menú Más de la barra de título |
 | **Alt+L** | Bloquear la app ahora (cuando el bloqueo está activado) |
 | **Ctrl+K** | Pausar / reanudar la monitorización del portapapeles |
-| **Ctrl+F11** | Maximizar / restaurar la ventana (Modo Compacto) |
+| **Win+Arriba** | Maximizar / restaurar la ventana (gesto de Windows) |
+| **Alt+F4** | Salir de CyberPaste, incluso cuando la X la oculta o pregunta qué hacer |
 | **Ctrl+L** | Alternar el diseño Compacto |
 | **Supr** | Eliminar el clip seleccionado |
 | **Ctrl+Z** | Deshacer la eliminación |

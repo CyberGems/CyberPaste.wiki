@@ -66,7 +66,7 @@ When enabled, the title bar shows a cycling **keyboard shortcut hints** badge (`
 Compact Mode provides a high-density list for maximum clip visibility.
 
 ### Window Behavior
-- **Floating panel** — Unlike Full Screen mode, Compact stays a resizable, freely positioned window (maximize with `Ctrl+F11`), with rounded corners and configurable caret/cursor placement
+- **Floating panel** — Unlike Full Screen mode, Compact stays a resizable, freely positioned window (maximize with `Win+Up`), with rounded corners and configurable caret/cursor placement
 
 ### Layout
 - **Single-column list** — Maximum clips visible at once

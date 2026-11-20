@@ -36,8 +36,8 @@ Title-bar actions use consistent `Ctrl` shortcuts:
 |---|---|
 | **Ctrl+E** | Toggle hover peek |
 | **Ctrl+R** | Reset window size |
-| **Ctrl+.** | Open the More menu |
-| **Ctrl+F11** | Maximize / restore (Compact mode) |
+| **Alt+M** | Open the More menu |
+| **Win+Up** | Maximize / restore (Windows gesture) |
 | **Ctrl+L** | Toggle Compact layout |
 | **Ctrl+H** | Open search history |
 

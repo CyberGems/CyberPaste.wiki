@@ -93,7 +93,7 @@ Aquí puedes consultar las funciones y el uso detallado de CyberPaste.
 
 ### v1.22.0 (2026-09-24)
 - **Historial de búsqueda con teclado** — `Ctrl+H` abre el menú con la primera consulta seleccionada; las flechas e Intro funcionan de forma coherente en los modos Completo y Compacto
-- **Atajos unificados en la barra de título** — Vista rápida (`Ctrl+E`), restablecer tamaño (`Ctrl+R`), Más (`Ctrl+.`), maximizar (`Ctrl+F11`) y diseño Compacto (`Ctrl+L`) comparten ahora el modificador Ctrl
+- **Atajos unificados en la barra de título** — Vista rápida (`Ctrl+E`), restablecer tamaño (`Ctrl+R`), Más (`Alt+M`), maximizar (`Win+Arriba`) y diseño Compacto (`Ctrl+L`) usan un solo modificador o el gesto de Windows
 - **Menús adaptables y controles de vista rápida** — Más se recoloca y desplaza cuando hace falta, mientras los controles de vista rápida se sitúan junto a los filtros y controles de búsqueda pertinentes sin un resaltado persistente
 - **Pulido de Acerca de y de las ventanas** — Respuesta de actualización descartable, copia de diagnósticos, recomendaciones aleatorias de CyberGems y foco más fiable en ventanas secundarias
 
