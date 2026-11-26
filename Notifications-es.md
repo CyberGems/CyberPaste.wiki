@@ -20,9 +20,20 @@ CyberPaste usa avisos emergentes HUD inteligentes para informarte de los eventos
 ### Notificaciones del sistema
 | Evento | Contenido |
 |---|---|
-| **Actualización disponible** | Aviso de nueva versión que abre el modal de actualización |
+| **Actualización disponible** | Abre el aviso flotante de actualización compartido en Completo o Compacto. |
 | **Bienvenida** | Se muestra al iniciar |
 | **Errores** | Avisos discretos cuando una acción falla |
+
+---
+
+## Avisos de actualización
+
+Los avisos de actualización son paneles internos compartidos, no avisos HUD.
+
+Las comprobaciones son opcionales. Activa **Configuración → General → Otros → Avisos de actualización** para comprobar al iniciar, o elige **Acerca de → Buscar ahora**.
+Una actualización disponible abre el mismo aviso flotante en **Completo** y **Compacto**, también accesible desde el indicador de la barra de título.
+Permite descargar, descargar en segundo plano, cancelar, omitir una versión y **Reiniciar para actualizar**.
+Las actualizaciones internas no están disponibles en ediciones portable ni de tienda.
 
 ---
 

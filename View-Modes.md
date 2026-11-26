@@ -80,7 +80,9 @@ Two folder navigation styles:
 | Style | Description |
 |---|---|
 | **Sidebar** | Vertical folder list on the left |
-| **Horizontal bar** | Folder tabs across the top with left/right scroll chevrons and fast wheel scroll |
+| **Horizontal bar** | Folder tabs across the top with left/right scroll chevrons and smooth wheel scrolling |
+
+Folder strips use smooth wheel scrolling with normalized line and page deltas, clamped at the folder boundaries. Hover effects and tooltips are suppressed until scrolling settles.
 
 The Compact footer keeps Enter-to-paste and Esc-to-hide fixed.
 
@@ -162,7 +164,9 @@ Click a chip to filter. The chip shows a live count of matching clips. Since v1.
 | **Home / End** | Jump to first / last clip |
 
 ### Search History
-Press `Ctrl+H` to open the recent-search menu. The first item is selected immediately in both modes; use `↑` / `↓` to move, `Enter` to reuse a query, and `Escape` to close the menu. Hover previews and tooltips stay suppressed while the menu is open.
+Recent searches open automatically below the focused field in Full and Compact.
+The menu stays within the viewport, supports clear-history, keyboard navigation and outside-click dismissal, and restores search focus with Escape.
+In Full, `Ctrl+H` also reveals search; in Compact, it toggles history directly.
 
 ### Mouse Navigation
 - **Click** — Paste clip

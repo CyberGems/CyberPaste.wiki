@@ -47,6 +47,7 @@ Clipboard images are captured and stored:
 - Thumbnail generation for fast grids
 - OCR text extraction available
 - Full-screen image viewer with zoom
+- At startup, legacy PNG records stored as base64 text are repaired into binary PNG files with corrected size metadata
 
 ### URLs
 Web links are automatically detected and categorized:
@@ -87,6 +88,7 @@ This filtering is based on the captured content, not on whether the source appli
 
 ### Smart Monitoring
 - **Process-aware**: Identifies which application the clip came from (name + icon)
+- **UWP attribution**: Uses the foreground, focused app for packaged applications and reads logos from the packaged `AppxManifest.xml`. Historical attribution is backfilled once at startup only when the source is unambiguous
 - **Content hashing**: SHA-256 for duplicate detection
 - **Cut awareness**: Cut events mark the source app so captures can be labeled
 

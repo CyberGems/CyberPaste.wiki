@@ -48,6 +48,8 @@ Los avisos rutinarios permanecen en silencio hasta que termina la pausa, mientra
 | **Acerca de...** | Abre Acerca de CyberPaste. |
 | **Buscar actualizaciones...** | Busca una versión nueva a petición. |
 
+Los tooltips de la bandeja se limitan a 63 caracteres y usan puntos suspensivos cuando se truncan. La casilla del aviso de anclaje sigue el tema de la app.
+
 ---
 
 ## Más de CyberGems

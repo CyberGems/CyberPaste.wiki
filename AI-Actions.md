@@ -4,6 +4,8 @@
 
 CyberPaste includes optional AI-powered actions that process clipboard text on demand: summarizing, translating, explaining code, and fixing grammar. They are inactive until you connect an OpenAI-compatible provider, and CyberPaste works fully without them.
 
+No model request is made until you configure a provider and run an action.
+
 ---
 
 ## Overview
@@ -137,6 +139,6 @@ After processing, the result dialog shows:
 
 When using AI:
 - Clip content is sent to the configured API provider
-- No data is sent anywhere else
+- No other model or provider receives the action payload.
 - For maximum privacy, use a local Ollama instance (Custom provider → `http://localhost:11434/v1`)
 - API keys are stored locally only

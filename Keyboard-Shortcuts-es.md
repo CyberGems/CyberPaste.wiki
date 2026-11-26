@@ -45,16 +45,18 @@ Realiza acciones sobre los clips seleccionados:
 |---|---|
 | **Espacio** | Abrir el menú de acciones del clip seleccionado (flechas + Intro para elegir) |
 | **I** | Alternar el panel de detalles del clip |
+| **F1** | Abrir Acerca de |
 | **Alt+P** | Anclar / desanclar el clip seleccionado |
 | **Ctrl+P** | Anclar / desanclar la ventana (mantenerla abierta) |
 | **Ctrl+E** | Alternar la vista rápida al pasar el cursor |
 | **Alt+E** | Alternar el Modo Emojis |
-| **Ctrl+H** | Alternar el menú del historial de búsqueda |
+| **Ctrl+H** | Revelar la búsqueda y alternar el historial en Completo; alternar el historial en Compacto |
 | **Ctrl+R** | Restablecer tamaño de ventana |
-| **Alt+M** | Abrir el menú Más de la barra de título |
+| **Alt+M** | Abrir el menú Más |
 | **Alt+L** | Bloquear la app ahora (cuando el bloqueo está activado) |
 | **Ctrl+K** | Pausar / reanudar la monitorización del portapapeles |
-| **Win+Arriba** | Maximizar / restaurar la ventana (gesto de Windows) |
+| **Win+Arriba** | Maximizar la ventana (gesto de Windows) |
+| **Win+Abajo** | Restaurar una ventana maximizada o minimizar una ventana restaurada (gesto de Windows) |
 | **Alt+F4** | Salir de CyberPaste, incluso cuando la X la oculta o pregunta qué hacer |
 | **Ctrl+L** | Alternar el diseño Compacto |
 | **Supr** | Eliminar el clip seleccionado |
@@ -74,10 +76,12 @@ Realiza acciones sobre los clips seleccionados:
 | Atajo | Acción |
 |---|---|
 | **Ctrl+F** | Enfocar el cuadro de búsqueda |
-| **Ctrl+H** | Abrir el historial de búsqueda y seleccionar la primera consulta reciente |
+| **Ctrl+H** | Revelar la búsqueda y alternar el historial en Completo; alternar el historial en Compacto |
 | **Cualquier tecla al escribir** | Escribir para buscar (una tecla imprimible activa y rellena la búsqueda) |
 | **Ctrl+Retroceso** | Limpiar la búsqueda (mientras el campo está enfocado) |
 | **Escape** | Limpiar la consulta de búsqueda y después cerrar |
+
+Las búsquedas recientes se abren automáticamente debajo del campo de búsqueda enfocado en Completo y Compacto. Usa `↑` / `↓` para navegar, `Intro` para reutilizar una consulta y `Escape` para cerrar el menú y devolver el foco a la búsqueda.
 
 ---
 
@@ -137,5 +141,5 @@ No son atajos de teclado, pero son accesos rápidos relacionados:
 
 | Menú | Elementos |
 |---|---|
-| **Menú de la barra de título (⋯)** | Restablecer tamaño de ventana, Limpiar historial (con confirmación), documentación, wiki, novedades, GitHub, Acerca de |
+| **Más** | Restablecer tamaño, Limpiar historial, Configuración, Ayuda, Donar. Ayuda contiene Documentación, Sitio web, Registro de cambios, GitHub y Acerca de. |
 | **Menú contextual del clip** | Pegar, copiar, editar, anclar, **mover al principio/final**, mover a carpeta, acciones de IA, eliminar |

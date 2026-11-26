@@ -70,6 +70,11 @@ Here you can learn about the functions and detailed usage of CyberPaste.
 
 ## What's New
 
+### v1.32.0 (2026-11-25)
+- **Updates**: Shared floating update notices work in Full and Compact, with opt-in startup checks and manual checks in About.
+- **Navigation**: F1 opens About, window and Help shortcuts are corrected, recent searches open automatically, and folder strips scroll smoothly.
+- **Clipboard compatibility**: UWP icons and attribution improvements, plus startup repair of legacy base64 PNG records.
+
 ### v1.31.0 (2026-11-11)
 - **Notification pause from the tray**: Pause for 1, 6, 12 or 24 hours (24 hours is suggested) or until you resume. The amber tray item shows the resume time, Settings → Notifications mirrors it with a **Resume now** button, and the pause survives restarts. Routine toasts and capture, duplicate and startup sounds are muted, while error alerts still appear.
 - **One Code category (HTML included)**: HTML clips now live in Code with HTML syntax highlighting. The separate HTML type is gone from filters, stats, toasts and achievements, and existing history migrates on first launch. Rich pasting, the visor's rendered/source toggle and Save As `.html` still work, and the all-types achievement is now reachable.

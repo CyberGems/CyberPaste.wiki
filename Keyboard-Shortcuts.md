@@ -45,17 +45,19 @@ Perform actions on selected clips:
 |---|---|
 | **Space** | Open the selected clip's action menu (arrows + Enter to choose) |
 | **I** | Toggle the clip detail panel |
+| **F1** | Open About |
 | **Alt+P** | Pin / unpin selected clip |
 | **Ctrl+P** | Pin / unpin the window (keep it open) |
 | **Ctrl+E** | Toggle hover peek |
 | **Alt+E** | Toggle Emoji Mode |
-| **Ctrl+H** | Toggle search history menu |
+| **Ctrl+H** | Reveal search and toggle history in Full; toggle history in Compact |
 | **Ctrl+R** | Reset window size |
-| **Alt+M** | Open the title-bar More menu |
+| **Alt+M** | Open the More menu |
 | **Alt+L** | Lock the app now (when App Lock is enabled) |
 | **Ctrl+K** | Pause / resume clipboard monitoring |
-| **Win+Up** | Maximize / restore the window (Windows gesture) |
-| **Alt+F4** | Quit CyberPaste, even when the X hides it or asks what to do |
+| **Win+Up** | Maximize the window (Windows gesture) |
+| **Win+Down** | Restore a maximized window or minimize a restored window (Windows gesture) |
+| **Alt+F4** | Exit CyberPaste, even when the X hides it or asks what to do |
 | **Ctrl+L** | Toggle the Compact layout |
 | **Delete** | Delete selected clip |
 | **Ctrl+Z** | Undo delete |
@@ -74,10 +76,12 @@ Perform actions on selected clips:
 | Shortcut | Action |
 |---|---|
 | **Ctrl+F** | Focus search box |
-| **Ctrl+H** | Open search history and select the first recent query |
+| **Ctrl+H** | Reveal search and toggle history in Full; toggle history in Compact |
 | **Any typing** | Type-to-search (a printable key activates and fills the search) |
 | **Ctrl+Backspace** | Clear search (while search is focused) |
 | **Escape** | Clear search query, then close |
+
+Recent searches open automatically below the focused search field in Full and Compact. Use `↑` / `↓` to navigate, `Enter` to reuse a query, and `Escape` to close the menu and restore search focus.
 
 ---
 
@@ -137,5 +141,5 @@ Not keyboard shortcuts, but related quick access:
 
 | Menu | Items |
 |---|---|
-| **Title-bar menu (⋯)** | Reset window size, Clear History (with confirmation), documentation, wiki, changelog, GitHub, About |
+| **More** | Reset window size, Clear History, Settings, Help, Donate. Help contains Documentation, Website, Changelog, GitHub and About. |
 | **Clip context menu** | Paste, copy, edit, pin, **move to top/bottom**, move to folder, AI actions, delete |

@@ -114,28 +114,22 @@ CyberPaste se registra en el inicio de Windows mediante el plugin de autostart d
 
 ## Actualización automática
 
-CyberPaste distribuye actualizaciones firmadas mediante el plugin de actualización de Tauri.
+CyberPaste utiliza el actualizador de Tauri. Tauri verifica las firmas de los paquetes de actualización, mientras que el instalador distribuido no está firmado con Authenticode.
 
 ### Cómo funciona
-1. Cuando **Actualizaciones automáticas** está activado, CyberPaste consulta el feed de actualizaciones (`latest.json` en GitHub Releases) al iniciar
-2. Cuando hay una actualización disponible se te avisa en tres sitios:
-   - Una notificación emergente
-   - Una **píldora de actualización** plegable en la barra de título de la ventana (desde v1.19.0)
-   - La ventana **Acerca de**, con un control **Comprobar ahora**
-3. Abre el modal de actualización y haz clic en **Descargar**
-4. La actualización se descarga y su **firma se verifica** antes de instalarse
-5. CyberPaste se reinicia con la versión nueva
+Las comprobaciones son opcionales. Activa **Configuración → General → Otros → Avisos de actualización** para comprobar al iniciar, o elige **Acerca de → Buscar ahora**.
+Una actualización disponible abre el mismo aviso flotante en **Completo** y **Compacto**, también accesible desde el indicador de la barra de título.
+Permite descargar, descargar en segundo plano, cancelar, omitir una versión y **Reiniciar para actualizar**.
+Las actualizaciones internas no están disponibles en ediciones portable ni de tienda.
 
 ### Ajustes de actualización
 | Opción | Descripción |
 |---|---|
-| **Actualizaciones automáticas** | Comprueba si hay versiones nuevas al iniciar (interruptor en la ventana Acerca de) |
+| **Avisos de actualización** | Comprobaciones al iniciar en Configuración → General → Otros; desactivadas por defecto |
 
 ### Actualización manual
-1. Abre **Acerca de** (menú de la barra de título o la marca de la ventana) → **Comprobar ahora**
+1. Abre **Acerca de** desde **Ayuda** o la marca de la ventana → **Buscar ahora**
 2. O bien: descarga el instalador NSIS más reciente desde [Releases](https://github.com/CyberGems/CyberPaste/releases/latest) y ejecútalo
-
-> ℹ️ Las **versiones portable** no comprueban ni instalan actualizaciones automáticamente; descarga el siguiente ZIP portable, cierra CyberPaste y sustituye el ejecutable.
 
 ---
 

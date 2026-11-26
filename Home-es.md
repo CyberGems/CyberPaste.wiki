@@ -10,7 +10,7 @@
 
 Aquí puedes consultar las funciones y el uso detallado de CyberPaste.
 
-> ¿Es tu primera vez? Empieza por [¿Cómo se usa CyberPaste?](How-Do-You-Use) con ejemplos sencillos del día a día.
+> ¿Es tu primera vez? Empieza por [¿Cómo se usa CyberPaste?](How-Do-You-Use-es) con ejemplos sencillos del día a día.
 
 ---
 
@@ -45,30 +45,35 @@ Aquí puedes consultar las funciones y el uso detallado de CyberPaste.
 ## Índice de documentación
 
 ### Empieza aquí
-- [¿Cómo se usa CyberPaste?](How-Do-You-Use) — Ejemplos sencillos del día a día para nuevos usuarios
+- [¿Cómo se usa CyberPaste?](How-Do-You-Use-es) — Ejemplos sencillos del día a día para nuevos usuarios
 
 ### Funciones principales
-- [Motor del portapapeles](Clipboard-Engine) — Tipos de contenido, monitorización y captura
-- [Modos de vista](View-Modes) — Modo Pantalla Completa y Modo Compacto
-- [Organización](Organization) — Carpetas, favoritos y gestión por lotes
-- [Acciones de IA](AI-Actions) — Acciones inteligentes, proveedores y prompts
-- [Visor y OCR](OCR-and-Image-Viewer) — Extracción de texto y visualización de imágenes
-- [Notificaciones](Notifications) — Avisos HUD, sonidos y respuesta
+- [Motor del portapapeles](Clipboard-Engine-es) — Tipos de contenido, monitorización y captura
+- [Modos de vista](View-Modes-es) — Modo Pantalla Completa y Modo Compacto
+- [Organización](Organization-es) — Carpetas, favoritos y gestión por lotes
+- [Acciones de IA](AI-Actions-es) — Acciones inteligentes, proveedores y prompts
+- [Visor y OCR](OCR-and-Image-Viewer-es) — Extracción de texto y visualización de imágenes
+- [Notificaciones](Notifications-es) — Avisos HUD, sonidos y respuesta
 
 ### Configuración
-- [Privacidad y seguridad](Privacy-and-Security) — Local-first, apps excluidas y datos
-- [Logros y progreso](Achievements-and-Progress) — Estadísticas locales, hitos y comportamiento de las copias
-- [Configuración](Settings) — Todas las opciones configurables
-- [Atajos de teclado](Keyboard-Shortcuts) — Referencia completa de atajos
-- [Instalación y configuración](Installation-and-Setup) — Instalar, compilar e inicio automático
+- [Privacidad y seguridad](Privacy-and-Security-es) — Local-first, apps excluidas y datos
+- [Logros y progreso](Achievements-and-Progress-es) — Estadísticas locales, hitos y comportamiento de las copias
+- [Configuración](Settings-es) — Todas las opciones configurables
+- [Atajos de teclado](Keyboard-Shortcuts-es) — Referencia completa de atajos
+- [Instalación y configuración](Installation-and-Setup-es) — Instalar, compilar e inicio automático
 
 ### Referencia
-- [Preguntas frecuentes](FAQ) — Preguntas habituales
+- [Preguntas frecuentes](FAQ-es) — Preguntas habituales
 - [Novedades](https://github.com/CyberGems/CyberPaste/releases) — Historial de versiones
 
 ---
 
 ## Novedades
+
+### v1.32.0 (2026-11-25)
+- **Actualizaciones**: avisos flotantes de actualización compartidos en Completo y Compacto, comprobaciones opcionales al iniciar y comprobaciones manuales en Acerca de.
+- **Navegación**: F1 abre Acerca de, se corrigen los atajos de ventana y Ayuda, las búsquedas recientes se abren automáticamente y las tiras de carpetas se desplazan con suavidad.
+- **Compatibilidad del portapapeles**: mejoras en iconos y atribución de apps UWP, y reparación al iniciar de registros PNG antiguos en base64.
 
 ### v1.31.0 (2026-11-11)
 - **Pausa de notificaciones desde la bandeja**: pausa de 1, 6, 12 o 24 horas (se sugieren 24 horas) o hasta que las reactives. El elemento ámbar de la bandeja muestra la hora de reanudación, Configuración → Notificaciones replica el estado con un botón **Reanudar ahora** y la pausa sobrevive a los reinicios. Se silencian los avisos rutinarios y los sonidos de captura, duplicado e inicio, mientras las alertas de error siguen apareciendo.

@@ -114,28 +114,22 @@ CyberPaste registers itself in the Windows startup via the Tauri autostart plugi
 
 ## Auto-Update
 
-CyberPaste ships signed updates through the Tauri updater plugin.
+CyberPaste uses the Tauri updater. Tauri verifies updater-package signatures, while the distributed installer is not Authenticode code-signed.
 
 ### How It Works
-1. When **Auto-check updates** is enabled, CyberPaste checks the update feed (`latest.json` on GitHub Releases) at startup
-2. When an update is available you are notified in three places:
-   - A toast notification
-   - A collapsible **update pill** in the window title bar (since v1.19.0)
-   - The **About** window, with a **Check Now** control
-3. Open the update modal and click **Download**
-4. The update is downloaded and its **signature is verified** before install
-5. CyberPaste relaunches with the new version
+Update checks are opt-in. Enable **Settings → General → Other → Update notifications** for startup checks, or choose **About → Check Now**.
+An available update opens the same floating notice in **Full** and **Compact**, also accessible from the title-bar update indicator.
+The notice supports downloading, background download, cancellation, skipping a version, and **Restart to update**.
+In-app updates are unavailable in portable and app-store editions.
 
 ### Update Settings
 | Setting | Description |
 |---|---|
-| **Auto-check updates** | Check for new versions on startup (About window toggle) |
+| **Update notifications** | Startup checks in Settings → General → Other; off by default |
 
 ### Manual Update
-1. Open **About** (title-bar menu or window branding) → **Check Now**
+1. Open **About** from **Help** or the window branding → **Check Now**
 2. Or: download the latest NSIS setup from [Releases](https://github.com/CyberGems/CyberPaste/releases/latest) and run it
-
-> ℹ️ **Portable builds** do not check for or install updates automatically; download the next portable ZIP, close CyberPaste, and replace the executable.
 
 ---
 

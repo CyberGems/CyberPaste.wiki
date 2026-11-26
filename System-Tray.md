@@ -48,6 +48,8 @@ Routine notification toasts stay silent until the pause ends, while clipboard ca
 | **About...** | Opens About CyberPaste. |
 | **Check for Update...** | Looks for a new release on demand. |
 
+Tray tooltips are capped at 63 characters and use an ellipsis when truncated. The pin-tip checkbox follows the app theme.
+
 ---
 
 ## More from CyberGems

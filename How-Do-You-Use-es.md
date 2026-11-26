@@ -18,7 +18,7 @@ Copiaste un enlace, luego copiaste otra cosa y el primero ya no está. Con Cyber
 
 Consejo: todo permanece 100 % en local en tu PC. Sin nube y sin cuentas.
 
-Más información: [Motor del portapapeles](Clipboard-Engine), [Modos de vista](View-Modes)
+Más información: [Motor del portapapeles](Clipboard-Engine-es), [Modos de vista](View-Modes-es)
 
 ---
 
@@ -32,7 +32,7 @@ Escribes todas las semanas la misma dirección, el mismo fragmento o la misma re
 
 Consejo: usa carpetas como Trabajo, Código y Personal para tener los textos repetitivos siempre a una búsqueda de distancia.
 
-Más información: [Organización](Organization)
+Más información: [Organización](Organization-es)
 
 ---
 
@@ -46,7 +46,7 @@ Tienes la foto de un recibo, una diapositiva o un mensaje de error y necesitas e
 
 Consejo: el visor de imágenes te permite ampliar antes, para comprobar exactamente qué estás extrayendo.
 
-Más información: [Visor y OCR](OCR-and-Image-Viewer)
+Más información: [Visor y OCR](OCR-and-Image-Viewer-es)
 
 ---
 
@@ -60,7 +60,7 @@ Has copiado un artículo largo, un error confuso o un mensaje en otro idioma.
 
 Consejo: para la máxima privacidad, puedes apuntar CyberPaste a un modelo local de Ollama para que nada salga de tu PC.
 
-Más información: [Acciones de IA](AI-Actions)
+Más información: [Acciones de IA](AI-Actions-es)
 
 ---
 
@@ -74,7 +74,7 @@ Copias contraseñas, tokens o datos privados y te preocupa que queden en el hist
 
 Consejo: los clips anclados nunca se borran automáticamente, y la **Eliminación automática del historial** (Configuración → Portapapeles) puede depurar los clips no anclados más antiguos; está desactivada de forma predeterminada.
 
-Más información: [Privacidad y seguridad](Privacy-and-Security)
+Más información: [Privacidad y seguridad](Privacy-and-Security-es)
 
 ---
 
@@ -88,7 +88,7 @@ Quieres que el historial no estorbe hasta el segundo exacto en que lo necesitas.
 
 Consejo: Espacio abre el menú de acciones del clip seleccionado, así que puedes trabajar por completo desde el teclado.
 
-Más información: [Modos de vista](View-Modes), [Atajos de teclado](Keyboard-Shortcuts)
+Más información: [Modos de vista](View-Modes-es), [Atajos de teclado](Keyboard-Shortcuts-es)
 
 ---
 
@@ -96,6 +96,6 @@ Más información: [Modos de vista](View-Modes), [Atajos de teclado](Keyboard-Sh
 
 Cuando uno de estos flujos te resulte natural, explora el resto a tu ritmo:
 
-- [Motor del portapapeles](Clipboard-Engine), [Modos de vista](View-Modes), [Organización](Organization)
-- [Acciones de IA](AI-Actions), [Visor y OCR](OCR-and-Image-Viewer)
-- [Privacidad y seguridad](Privacy-and-Security), [Configuración](Settings), [Preguntas frecuentes](FAQ)
+- [Motor del portapapeles](Clipboard-Engine-es), [Modos de vista](View-Modes-es), [Organización](Organization-es)
+- [Acciones de IA](AI-Actions-es), [Visor y OCR](OCR-and-Image-Viewer-es)
+- [Privacidad y seguridad](Privacy-and-Security-es), [Configuración](Settings-es), [Preguntas frecuentes](FAQ-es)

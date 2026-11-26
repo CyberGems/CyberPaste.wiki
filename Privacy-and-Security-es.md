@@ -2,7 +2,7 @@
 
 # Privacidad y seguridad
 
-CyberPaste está diseñado con la privacidad como principio fundamental. Todos los datos permanecen en local en tu equipo, con varias funciones para proteger la información sensible.
+CyberPaste está diseñado con la privacidad como principio fundamental. El historial del portapapeles, las imágenes y los ajustes permanecen en local. Las comprobaciones de actualización opcionales contactan con GitHub, y las acciones de IA envían el contenido seleccionado solo después de configurar un proveedor y realizar una acción explícita. Los servidores de destino pueden ver tu dirección IP.
 
 ---
 
@@ -11,9 +11,9 @@ CyberPaste está diseñado con la privacidad como principio fundamental. Todos l
 ### Almacenamiento de datos
 Todos los datos del portapapeles se guardan en local:
 - **Base de datos:** SQLite en `%APPDATA%\CyberPaste\cyber_paste.db`
-- **Sin sincronización en la nube:** los datos nunca salen de tu equipo
+- **Sin sincronización en la nube:** el historial del portapapeles, las imágenes y los ajustes no se sincronizan con un servicio en la nube
 - **Sin analíticas:** cero telemetría ni seguimiento de uso
-- **Sin cuenta:** ni registro ni comunicación con servidores
+- **Sin cuenta:** ni registro ni servidor de cuentas
 
 ### Qué permanece en local
 | Dato | Ubicación |
@@ -25,9 +25,13 @@ Todos los datos del portapapeles se guardan en local:
 | Imágenes | `%APPDATA%\CyberPaste\images` |
 
 ### Qué sale de tu equipo
-Los únicos datos que salen de tu equipo son:
-- **Peticiones de IA** — Contenido del clip enviado al proveedor de IA configurado
-- **Comprobaciones de actualización** — Consulta de versión contra el feed de actualizaciones de GitHub Releases
+Las siguientes funciones opcionales usan solicitudes de red:
+- **Peticiones de IA:** el contenido del clip seleccionado y el prompt de la acción se envían al proveedor de IA configurado después de una acción explícita
+- **Comprobaciones al iniciar:** cuando están activadas, CyberPaste contacta con el feed de actualizaciones de GitHub Releases al arrancar
+- **Comprobaciones manuales:** Acerca de → Buscar ahora contacta con GitHub Releases cuando lo solicitas
+- **Solicitudes de notas de versión:** al consultar las notas de la versión se solicitan a GitHub
+
+Los servidores de destino pueden ver tu dirección IP.
 
 ---
 
@@ -64,7 +68,7 @@ CyberPaste descarta automáticamente los eventos vacíos de vaciado del portapap
 
 - La comprobación se ejecuta antes de crear la entrada en el historial, está siempre activa y no tiene interruptor en Configuración.
 - Examina el contenido en sí, así que un clip válido no se rechaza solo porque Windows no pueda identificar la aplicación de origen.
-- Consulta [Motor del portapapeles](Clipboard-Engine).
+- Consulta [Motor del portapapeles](Clipboard-Engine-es).
 
 ---
 
@@ -89,7 +93,7 @@ CyberPaste descarta automáticamente los eventos vacíos de vaciado del portapap
 ### Cifrado en reposo
 La base de datos SQLite es un archivo estándar sin cifrar:
 - Se puede abrir con cualquier navegador de SQLite
-- Las claves de API de IA se protegen con DPAPI de Windows y se guardan con el prefijo `dpapi:` en `%APPDATA%\CyberPaste\settings.json`; las claves antiguas en texto plano se migran al cargar los ajustes
+- Las claves de API de IA se protegen con DPAPI de Windows y se guardan con el prefijo `dpapi:` en `%APPDATA%\me.cybergems.cyberpaste\settings.json`; las claves antiguas en texto plano se migran al cargar los ajustes
 - Para entornos sensibles, considera la protección a nivel de sistema operativo (BitLocker, permisos de cuenta de usuario estándar)
 
 ---

@@ -2,7 +2,7 @@
 
 # Privacy & Security
 
-CyberPaste is designed with privacy as a core principle. All data stays local on your machine, with multiple features to protect sensitive information.
+CyberPaste is designed with privacy as a core principle. Clipboard history, images and settings stay local. Optional update checks contact GitHub, and AI actions send selected content only after configuration and an explicit action. Destination servers can see your IP address.
 
 ---
 
@@ -11,9 +11,9 @@ CyberPaste is designed with privacy as a core principle. All data stays local on
 ### Data Storage
 All clipboard data is stored locally:
 - **Database:** SQLite at `%APPDATA%\CyberPaste\cyber_paste.db`
-- **No cloud sync:** Data never leaves your machine
+- **No cloud sync:** Clipboard history, images and settings are not synchronized to a cloud service
 - **No analytics:** Zero telemetry or usage tracking
-- **No account required:** No sign-up, no server communication
+- **No account required:** No sign-up or account server
 
 ### What Stays Local
 | Data | Location |
@@ -25,9 +25,13 @@ All clipboard data is stored locally:
 | Images | `%APPDATA%\CyberPaste\images` |
 
 ### What Leaves Your Machine
-The only data that leaves your machine is:
-- **AI requests** — Clip content sent to your configured AI provider
-- **Update checks** — Version check against the GitHub Releases update feed
+The following optional features use network requests:
+- **AI requests:** Selected clip content and the action prompt are sent to your configured AI provider after an explicit action
+- **Startup update checks:** When enabled, CyberPaste contacts the GitHub Releases update feed at startup
+- **Manual update checks:** About → Check Now contacts GitHub Releases on demand
+- **Release-note requests:** Viewing release notes requests them from GitHub
+
+Destination servers can see your IP address.
 
 ---
 
@@ -89,7 +93,7 @@ CyberPaste automatically discards empty clipboard-clear events, whitespace-only 
 ### Encryption at Rest
 The SQLite database is a standard, unencrypted file:
 - Can be opened with any SQLite browser
-- AI API keys are protected with Windows DPAPI and stored as `dpapi:` values in `%APPDATA%\CyberPaste\settings.json`; legacy plaintext keys are migrated when the settings load
+- AI API keys are protected with Windows DPAPI and stored as `dpapi:` values in `%APPDATA%\me.cybergems.cyberpaste\settings.json`; legacy plaintext keys are migrated when the settings load
 - For sensitive environments, consider OS-level protection (BitLocker, standard user account permissions)
 
 ---

@@ -80,7 +80,9 @@ Dos estilos de navegación por carpetas:
 | Estilo | Descripción |
 |---|---|
 | **Barra lateral** | Lista vertical de carpetas a la izquierda |
-| **Barra horizontal** | Pestañas de carpetas arriba con chevrones de desplazamiento izquierda/derecha y desplazamiento rápido con la rueda |
+| **Barra horizontal** | Pestañas de carpetas arriba con chevrones de desplazamiento izquierda/derecha y desplazamiento suave con la rueda |
+
+Las tiras de carpetas usan desplazamiento suave con deltas normalizados de línea y página, limitado a los bordes de la lista de carpetas. Los efectos al pasar el cursor y los tooltips se suprimen hasta que termina el desplazamiento.
 
 El pie del Modo Compacto mantiene fijas las indicaciones de Intro para pegar y Esc para ocultar.
 
@@ -162,7 +164,9 @@ Haz clic en un chip para filtrar. El chip muestra un recuento en vivo de las coi
 | **Inicio / Fin** | Saltar al primer / último clip |
 
 ### Historial de búsqueda
-Pulsa `Ctrl+H` para abrir el menú de búsquedas recientes. El primer elemento queda seleccionado de inmediato en ambos modos; usa `↑` / `↓` para moverte, `Intro` para reutilizar una consulta y `Escape` para cerrar el menú. Las vistas previas al pasar el cursor y los tooltips permanecen suprimidos mientras el menú está abierto.
+Las búsquedas recientes se abren automáticamente debajo del campo enfocado en Completo y Compacto.
+El menú permanece dentro del viewport, permite borrar el historial, navegar con el teclado y cerrarlo al hacer clic fuera, y devuelve el foco a la búsqueda con `Escape`.
+En Completo, `Ctrl+H` también revela la búsqueda; en Compacto, alterna el historial directamente.
 
 ### Navegación con ratón
 - **Clic** — Pegar clip

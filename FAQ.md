@@ -11,6 +11,8 @@ General questions about CyberPaste features, configuration, and troubleshooting.
 ### What is CyberPaste?
 CyberPaste is a free, open-source clipboard history manager for Windows. It stores everything you copy (text, code, images, files, URLs) in a local SQLite database, allowing you to recall any clip at any time.
 
+Fresh empty profiles receive five mixed starter clips, including one Code example; existing clips are preserved.
+
 ### Is CyberPaste free?
 Yes. CyberPaste is completely free and open source under the GPLv3 license. There are no paid features, ads, or tracking. You can help keep it free [here](https://github.com/CyberGems/CyberPaste#%EF%B8%8F-donate).
 

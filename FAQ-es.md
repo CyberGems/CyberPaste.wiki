@@ -11,6 +11,8 @@ Preguntas generales sobre las funciones, la configuración y la resolución de p
 ### ¿Qué es CyberPaste?
 CyberPaste es un gestor gratuito y de código abierto del historial del portapapeles para Windows. Guarda todo lo que copias (texto, código, imágenes, archivos y enlaces) en una base de datos SQLite local, para que puedas recuperar cualquier clip en cualquier momento.
 
+Los perfiles nuevos y vacíos reciben cinco clips variados de ejemplo, incluido un ejemplo de Código; los clips existentes se conservan.
+
 ### ¿CyberPaste es gratuito?
 Sí. CyberPaste es completamente gratuito y de código abierto bajo licencia GPLv3. No hay funciones de pago, anuncios ni rastreo. Puedes ayudar a que siga siendo gratuito [aquí](https://github.com/CyberGems/CyberPaste#%EF%B8%8F-donate).
 
@@ -113,7 +115,7 @@ Configuración → Respaldo y Datos → **Limpiar historial** (con confirmación
 ## Resolución de problemas
 
 ### Windows muestra una advertencia de SmartScreen al instalar
-Es normal en versiones nuevas hasta que Windows gana reputación suficiente para el archivo; consulta [Instalación y configuración](Installation-and-Setup#windows-smartscreen): haz clic en **Más información** y después en **Ejecutar de todos modos**.
+Es normal en versiones nuevas hasta que Windows gana reputación suficiente para el archivo; consulta [Instalación y configuración](Installation-and-Setup-es#windows-smartscreen): haz clic en **Más información** y después en **Ejecutar de todos modos**.
 
 ### El atajo principal no funciona
 - Comprueba si el atajo entra en conflicto con otra aplicación

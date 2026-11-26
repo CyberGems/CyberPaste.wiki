@@ -30,16 +30,24 @@ CyberPaste is configured through an organized multi-tab Settings window: **Gener
 | **Toggle window** | Main hotkey (default: Ctrl+Shift+V) |
 | **View mode toggle** | Switch Full/Compact (default: Ctrl+M) |
 
-Title-bar actions use consistent `Ctrl` shortcuts:
+Window and title-bar shortcuts.
 
 | Shortcut | Action |
 |---|---|
+| **F1** | Open About |
 | **Ctrl+E** | Toggle hover peek |
 | **Ctrl+R** | Reset window size |
 | **Alt+M** | Open the More menu |
-| **Win+Up** | Maximize / restore (Windows gesture) |
+| **Alt+F4** | Exit CyberPaste |
+| **Win+Up** | Maximize the window (Windows gesture) |
+| **Win+Down** | Restore or minimize the window (Windows gesture) |
 | **Ctrl+L** | Toggle Compact layout |
-| **Ctrl+H** | Open search history |
+| **Ctrl+← / Ctrl+→** | Switch folders in Full and Compact |
+| **← / →** | Switch folders in Compact |
+| **Ctrl+H** | Reveal search and toggle history in Full; toggle history in Compact |
+
+### Text Fields
+Right-click any editable field to open CyberPaste's themed context menu. It offers Undo, Redo, Cut, Copy, Paste, Select all and Delete, each with an icon and an English or Spanish label. Actions are disabled when they cannot be applied, and every action applies only to the field that opened the menu.
 
 ### Other
 | Setting | Description |
@@ -47,7 +55,7 @@ Title-bar actions use consistent `Ctrl` shortcuts:
 | **Keep CyberPaste visible in the tray** | Guidance for pinning the tray icon in Windows Settings |
 | **Show CyberGems app recommendations** | Show or hide app recommendations |
 
-> ℹ️ **Automatic updates** is configured in the **About** window, not in Settings.
+**Update notifications:** startup checks and shared update notices; off by default. Manual checks are in **About → Check Now**.
 
 ---
 

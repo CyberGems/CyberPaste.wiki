@@ -47,6 +47,7 @@ Las imágenes del portapapeles se capturan y se guardan:
 - Generación de miniaturas para cuadrículas rápidas
 - Extracción de texto por OCR disponible
 - Visor de imágenes a pantalla completa con zoom
+- Al iniciar, los registros PNG antiguos guardados como texto base64 se reparan en archivos PNG binarios con los metadatos de tamaño corregidos
 
 ### Enlaces
 Los enlaces web se detectan y clasifican automáticamente:
@@ -87,6 +88,7 @@ El filtrado se basa en el contenido capturado, no en si se conoce la aplicación
 
 ### Monitorización inteligente
 - **Según el proceso**: identifica la aplicación de la que procede el clip (nombre + icono)
+- **Atribución UWP**: usa la app enfocada que está en primer plano para aplicaciones empaquetadas y lee los logotipos del `AppxManifest.xml` incluido en el paquete. La atribución histórica se completa una sola vez al iniciar y solo cuando el origen es inequívoco
 - **Hash de contenido**: SHA-256 para la detección de duplicados
 - **Conciencia del cortado**: los eventos de cortar marcan la app de origen para poder etiquetar las capturas
 

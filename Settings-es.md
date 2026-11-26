@@ -30,16 +30,24 @@ CyberPaste se configura desde una ventana de Configuración organizada en pesta�
 | **Alternar ventana** | Atajo principal (predeterminado: Ctrl+Shift+V) |
 | **Alternar modo de vista** | Cambia entre Completo y Compacto (predeterminado: Ctrl+M) |
 
-Las acciones de la barra de título usan atajos `Ctrl` coherentes:
+Atajos de ventana y barra de título.
 
 | Atajo | Acción |
 |---|---|
+| **F1** | Abrir Acerca de |
 | **Ctrl+E** | Alternar vista rápida al pasar el cursor |
 | **Ctrl+R** | Restablecer tamaño de ventana |
 | **Alt+M** | Abrir el menú Más |
-| **Win+Arriba** | Maximizar / restaurar (gesto de Windows) |
+| **Alt+F4** | Salir de CyberPaste |
+| **Win+Arriba** | Maximizar la ventana (gesto de Windows) |
+| **Win+Abajo** | Restaurar o minimizar la ventana (gesto de Windows) |
 | **Ctrl+L** | Alternar el diseño Compacto |
-| **Ctrl+H** | Abrir el historial de búsqueda |
+| **Ctrl+← / Ctrl+→** | Cambiar de carpeta en Completo y Compacto |
+| **← / →** | Cambiar de carpeta en Compacto |
+| **Ctrl+H** | Revelar la búsqueda y alternar el historial en Completo; alternar el historial en Compacto |
+
+### Campos de texto
+Haz clic derecho en cualquier campo editable para abrir el menú contextual temático de CyberPaste. Ofrece Deshacer, Rehacer, Cortar, Copiar, Pegar, Seleccionar todo y Eliminar, cada uno con su icono y etiqueta en inglés o español. Las acciones se desactivan cuando no se pueden aplicar y siempre actúan solo sobre el campo que abrió el menú.
 
 ### Otros
 | Opción | Descripción |
@@ -47,7 +55,7 @@ Las acciones de la barra de título usan atajos `Ctrl` coherentes:
 | **Mantén CyberPaste visible en la bandeja** | Guía para anclar el icono de la bandeja en la Configuración de Windows |
 | **Mostrar recomendaciones de apps de CyberGems** | Muestra u oculta las recomendaciones de aplicaciones |
 
-> ℹ️ **Actualizaciones automáticas** se configura en la ventana **Acerca de**, no en Configuración.
+**Avisos de actualización:** comprobaciones al iniciar y avisos compartidos; desactivados por defecto. Las comprobaciones manuales están en **Acerca de → Buscar ahora**.
 
 ---
 
@@ -98,7 +106,7 @@ Mientras la pausa está activa, esta pestaña muestra un banner con la hora de r
 
 - Se suprimen los avisos rutinarios y los sonidos de captura, duplicado e inicio, mientras las alertas de error siguen apareciendo.
 - La captura del portapapeles no se ve afectada.
-- El **horario silencioso** sigue siendo una programación diaria independiente, descrita en [Notificaciones](Notifications).
+- El **horario silencioso** sigue siendo una programación diaria independiente, descrita en [Notificaciones](Notifications-es).
 
 ---
 
@@ -156,7 +164,7 @@ Gestiona las carpetas en un solo lugar: crear, renombrar (con una acción de lá
 | **URL base** | Se rellena automáticamente según el proveedor; editable para endpoints personalizados |
 | **Prompt / Título: Resumir, Traducir, Explicar código, Corregir gramática** | Prompt y nombre visible personalizados por acción, con restablecimiento y descripciones |
 
-Consulta [Acciones de IA](AI-Actions) para más detalles.
+Consulta [Acciones de IA](AI-Actions-es) para más detalles.
 
 ---
 
@@ -186,4 +194,4 @@ El progreso es opcional, exclusivamente local y está activado de forma predeter
 | **Notificaciones de logros** | Muestra u oculta los avisos de desbloqueo de forma independiente |
 | **Reiniciar progreso** | Borra contadores y logros desbloqueados sin eliminar clips |
 
-La fecha original del perfil se conserva al reiniciar el progreso. Consulta [Logros y progreso](Achievements-and-Progress) para ver la lista completa de hitos y el comportamiento de las copias.
+La fecha original del perfil se conserva al reiniciar el progreso. Consulta [Logros y progreso](Achievements-and-Progress-es) para ver la lista completa de hitos y el comportamiento de las copias.

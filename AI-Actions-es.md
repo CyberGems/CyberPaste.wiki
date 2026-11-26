@@ -4,6 +4,8 @@
 
 CyberPaste incluye acciones de IA opcionales que procesan el texto del portapapeles bajo demanda: resumir, traducir, explicar código y corregir gramática. Están inactivas hasta que conectas un proveedor compatible con OpenAI, y CyberPaste funciona completamente sin ellas.
 
+No se realiza ninguna solicitud al modelo hasta que configures un proveedor y ejecutes una acción.
+
 ---
 
 ## Resumen
@@ -137,6 +139,6 @@ Tras el procesamiento, el diálogo de resultado muestra:
 
 Al usar IA:
 - El contenido del clip se envía al proveedor de API configurado
-- No se envían datos a ningún otro lugar
+- Ningún otro modelo o proveedor recibe la carga útil de la acción.
 - Para la máxima privacidad, usa una instancia local de Ollama (Proveedor personalizado → `http://localhost:11434/v1`)
 - Las claves de API se guardan únicamente en local
