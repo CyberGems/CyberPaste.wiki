@@ -37,6 +37,8 @@ Until the package is published, use the NSIS installer or portable ZIP below. Th
 3. Follow the setup wizard
 4. Launch CyberPaste
 
+An MSI package is also published for managed deployment (Group Policy, Intune or `msiexec /i`). It contains the same 64-bit app; in-app updates download the NSIS setup, so MSI users update manually from [Releases](https://github.com/CyberGems/CyberPaste/releases/latest).
+
 ### Portable
 1. Download the latest `CyberPaste_<version>_x64-portable.zip` from [Releases](https://github.com/CyberGems/CyberPaste/releases/latest)
 2. Extract to a writable folder
