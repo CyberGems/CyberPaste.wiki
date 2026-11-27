@@ -37,8 +37,6 @@ Hasta que se publique el paquete, usa el instalador NSIS o el ZIP portable de m�
 3. Sigue el asistente de instalación
 4. Inicia CyberPaste
 
-También se publica un paquete MSI para despliegues gestionados (directivas de grupo, Intune o `msiexec /i`). Contiene la misma app de 64 bits; las actualizaciones dentro de la app descargan el instalador NSIS, así que quienes usen MSI actualizan a mano desde [Releases](https://github.com/CyberGems/CyberPaste/releases/latest).
-
 ### Portable
 1. Descarga el `CyberPaste_<versión>_x64-portable.zip` más reciente desde [Releases](https://github.com/CyberGems/CyberPaste/releases/latest)
 2. Extráelo en una carpeta con permisos de escritura
