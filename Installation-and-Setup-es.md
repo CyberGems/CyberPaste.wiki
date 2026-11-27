@@ -43,9 +43,10 @@ Hasta que se publique el paquete, usa el instalador NSIS o el ZIP portable de m�
 3. Ejecuta `CyberPaste.exe`
 
 **Portable frente a instalada:**
-- Comparte los mismos datos de usuario y ajustes que la versión instalada; eliminar la carpeta portable **no** borra tu historial del portapapeles
+- Guarda su propio perfil en una carpeta `data` junto a `CyberPaste.exe`; si borras la carpeta portable borras ese perfil. La versión instalada sigue usando `%APPDATA%\CyberPaste`
+- Para llevar tu historial actual, cierra CyberPaste y copia el contenido de `%APPDATA%\CyberPaste` en la carpeta `data` portable antes del primer inicio
 - No registra el inicio automático de Windows ni se actualiza sola (para actualizar: cierra CyberPaste, descarga el siguiente ZIP y sustituye el ejecutable)
-- No ejecutes a la vez las versiones portable e instalada: comparten el mismo monitor del portapapeles, el atajo global, la integración con la bandeja y el perfil
+- No ejecutes a la vez las versiones portable e instalada: comparten el mismo monitor del portapapeles, el atajo global y la integración con la bandeja
 - WebView2 debe estar ya disponible en el sistema (no se incluye)
 
 > Las notas de la versión incluyen **sumas de comprobación SHA256** para que verifiques el instalador o el ZIP portable descargado.

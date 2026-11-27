@@ -43,9 +43,10 @@ Until the package is published, use the NSIS installer or portable ZIP below. Th
 3. Run `CyberPaste.exe`
 
 **Portable vs installed:**
-- Shares the same user data and settings as the installed build; deleting the portable folder does **not** delete your clipboard history
+- Keeps its own profile in a `data` folder beside `CyberPaste.exe`; deleting the portable folder removes that profile. The installed build keeps using `%APPDATA%\CyberPaste`
+- To bring your existing history along, close CyberPaste and copy the contents of `%APPDATA%\CyberPaste` into the portable `data` folder before the first launch
 - Does not register Windows autostart and does not auto-update (to update: close CyberPaste, download the next ZIP, replace the executable)
-- Do not run the portable and installed builds at the same time; they share the same clipboard monitor, global shortcut, tray integration, and profile
+- Do not run the portable and installed builds at the same time; they share the same clipboard monitor, global shortcut and tray integration
 - WebView2 must already be available on the system (it is not bundled)
 
 > Release notes include **SHA256 checksums** so you can verify the downloaded installer or portable ZIP.
