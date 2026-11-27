@@ -6,6 +6,8 @@ Complete reference for all CyberPaste keyboard shortcuts.
 
 ---
 
+**Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for hotkeys that work from any app, which here means the global window hotkey you can change in Settings.
+
 ## Global Shortcuts
 
 These work from any application:

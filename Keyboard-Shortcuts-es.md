@@ -6,6 +6,8 @@ Referencia completa de todos los atajos de teclado de CyberPaste.
 
 ---
 
+**Los atajos de ventana usan un modificador más una tecla.** Las combinaciones de dos modificadores quedan para los atajos que funcionan desde cualquier aplicación, que aquí es el atajo global de la ventana que puedes cambiar en Configuración.
+
 ## Atajos globales
 
 Funcionan desde cualquier aplicación:
