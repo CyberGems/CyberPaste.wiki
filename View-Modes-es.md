@@ -21,9 +21,17 @@ El Modo Pantalla Completa presenta los clips en una cuadrícula adaptable de var
 - **Cuadrícula adaptable** — Las columnas se ajustan al ancho de la ventana
 - **Formato de tarjeta panorámico** — Alterna entre tarjetas estándar y formato panorámico apaisado
 - **Escala de zoom** — `Ctrl+Rueda` ajusta la escala de la cuadrícula (0,6× – 1,75×)
-- **Selección por arrastre con marco** — Haz clic y arrastra desde zonas vacías para seleccionar varias tarjetas y aplicar acciones por lote o borrarlas
+- **Selección por arrastre con marco**: Haz clic y arrastra desde zonas vacías para seleccionar varias tarjetas y aplicar acciones por lote o borrarlas. Solo se resaltan las tarjetas del conjunto seleccionado, aunque el clip activo anterior quede fuera
 - **Navegación 2D** — Las flechas navegan por filas y columnas
 - **Dirección de desplazamiento** — Opciones de diseño vertical u horizontal
+
+### Panel de detalles de Pantalla Completa
+- **Columna integrada**: Se abre junto a la cuadrícula y la desplaza sin tapar las tarjetas.
+- **Alternar y selección**: Pulsa `I` para abrirlo o cerrarlo. La selección por arrastre está desactivada dentro del panel.
+- **Contenido reactivo**: La vista previa y los metadatos siguen al clip activo. El título muestra su número de ranura y los controles anterior/siguiente navegan entre clips.
+- **Selección múltiple**: Muestra el recuento de selección y un icono de tarjetas apiladas, oculta los controles de vista previa y los metadatos de un solo clip, y desactiva **Copiar**. Anclar y Eliminar siguen actuando sobre el clip activo.
+- **Zoom persistente e independiente**: La visibilidad del panel y el zoom del texto se restauran entre sesiones, con texto más grande por defecto. El zoom de imagen es independiente, se centra, se ajusta del 100 % al 300 % y permite arrastrar para desplazarse cuando está ampliado.
+- **Después de borrar**: El panel permanece abierto después de borrar clips.
 
 ### Tarjetas de clip
 Cada tarjeta muestra:

@@ -94,7 +94,13 @@ Right-click any clip for actions:
 | **Delete** | Remove the clip from history |
 
 ### Detail Panel
-Press `I` to toggle the clip detail sidebar, with the full content preview, metadata, and actions to **copy**, **preview** (images) and **pin/unpin**.
+Press `I` to toggle the integrated Full Screen detail column. It sits beside the grid and displaces it without covering the cards; marquee selection is disabled inside the panel.
+
+The preview and metadata update with the active clip. The title shows its slot number, previous/next controls navigate between clips, and the panel stays open after clips are deleted.
+
+For a single clip, the panel provides content preview, copy and pin/unpin controls. Panel visibility and text zoom persist, with larger text by default. Image zoom is independent, centered, adjustable from 100% to 300%, and supports drag-to-pan.
+
+With multiple clips selected, it shows the selected count and a stacked-cards icon, hides single-clip preview controls and metadata, and disables **Copy**. Pin and Delete still act on the active clip.
 
 > ℹ️ The detail panel has no edit action; clips are edited via the context menu (**Edit**), which opens the editor.
 

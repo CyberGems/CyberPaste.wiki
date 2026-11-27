@@ -61,5 +61,6 @@ La cabecera del panel es un enlace de marca CyberGems al sitio web, seguida de u
 ## Notas de comportamiento
 
 - El menú es una ventana aparte: se cierra al perder el foco, al hacer clic fuera o con `Esc`.
+- **Marca al pasar el cursor**: En las cabeceras de la Tarjeta principal y Más de CyberGems, la marca y el icono se iluminan a la vez. Ambos iconos de marca comparten el mismo efecto de zoom sutil.
 - Las versiones portable e instalada comparten el mismo monitor del portapapeles, el atajo global y la integración con la bandeja, así que no las ejecutes a la vez.
 - Si no se capturan elementos, comprueba que CyberPaste sigue en la bandeja antes de revisar la lista de apps ignoradas. Consulta [Preguntas frecuentes](FAQ-es) y [Notificaciones](Notifications-es).

@@ -44,7 +44,7 @@ Perform actions on selected clips:
 | Shortcut | Action |
 |---|---|
 | **Space** | Open the selected clip's action menu (arrows + Enter to choose) |
-| **I** | Toggle the clip detail panel |
+| **I** | Toggle the integrated Full Screen detail panel |
 | **F1** | Open About |
 | **Alt+P** | Pin / unpin selected clip |
 | **Ctrl+P** | Pin / unpin the window (keep it open) |
@@ -92,7 +92,7 @@ Adjust the view and zoom:
 | Shortcut | Action |
 |---|---|
 | **Ctrl+M** | Toggle Full / Compact mode |
-| **Ctrl+Wheel** | Adjust grid zoom in Full Screen mode (0.6× – 1.75×) or row density in Compact mode (Small / Medium / Large) |
+| **Ctrl+Wheel** | Adjust grid zoom in Full Screen mode (0.6× – 1.75×) or row density in Compact mode (Small / Medium / Large); the detail panel uses its own zoom controls |
 
 ---
 
@@ -130,7 +130,7 @@ Both global hotkeys can be changed:
 |---|---|
 | **Ctrl+Click** | Multi-select toggle |
 | **Shift+Click** | Range select |
-| **Ctrl+Wheel** | Zoom (Full Screen mode) |
+| **Ctrl+Wheel** | Grid zoom (Full Screen mode); the detail panel uses its own zoom controls |
 | **Ctrl+A** | Select all |
 
 ---

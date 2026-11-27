@@ -137,6 +137,8 @@ While the pause is active, this tab shows a banner with the resume time (or "Unt
 | **Show hover peek** | Expanded preview on card hover |
 | **Type filter** | Default filter chip |
 
+The detail panel's visibility and text zoom persist across sessions. Image zoom is independent and does not change the text zoom.
+
 ---
 
 ## Folders

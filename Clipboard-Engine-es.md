@@ -47,6 +47,7 @@ Las imágenes del portapapeles se capturan y se guardan:
 - Generación de miniaturas para cuadrículas rápidas
 - Extracción de texto por OCR disponible
 - Visor de imágenes a pantalla completa con zoom
+- Al pegar imágenes del historial en el Explorador, se nombran `Clipboard_image.png`, `Clipboard_image(01).png`, `Clipboard_image(02).png`, y así sucesivamente
 - Al iniciar, los registros PNG antiguos guardados como texto base64 se reparan en archivos PNG binarios con los metadatos de tamaño corregidos
 
 ### Enlaces

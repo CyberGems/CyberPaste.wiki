@@ -61,5 +61,6 @@ The flyout header is a CyberGems brand link to the website, followed by one row 
 ## Behaviour Notes
 
 - The menu is a separate window: it closes when it loses focus, when you click outside it, or with `Esc`.
+- **Branding hover**: In the Main Card and More from CyberGems headers, the brand and icon light up together. Both brand icons share the same subtle zoom effect.
 - The portable and installed builds share the same clipboard monitor, global shortcut and tray integration, so never run both at once.
 - If clips are not being captured, check that CyberPaste is still running in the tray before looking at the ignored-apps list. See [FAQ](FAQ) and [Notifications](Notifications).

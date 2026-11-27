@@ -70,6 +70,14 @@ Aquí puedes consultar las funciones y el uso detallado de CyberPaste.
 
 ## Novedades
 
+### v1.33.0 (2026-11-26)
+- **Panel de detalles reactivo**: El panel de Pantalla Completa está integrado en el diseño, desplaza la cuadrícula sin taparla y sigue al clip activo con vista previa, metadatos y navegación anterior/siguiente. Permanece abierto después de borrar.
+- **Selección múltiple y arrastre**: La selección múltiple muestra un recuento y un icono de tarjetas apiladas, oculta los controles de vista previa y los metadatos de un solo clip, y desactiva Copiar. Anclar y Eliminar siguen actuando sobre el clip activo. El resaltado por arrastre se limita a las tarjetas seleccionadas y no funciona dentro del panel.
+- **Zoom y desplazamiento**: El zoom del texto persiste, mientras que el zoom de imagen es independiente, se centra y se ajusta del 100 % al 300 % con arrastre para desplazarse.
+- **Nombres de imágenes en el Explorador**: Al pegar imágenes del historial en el Explorador se usan `Clipboard_image.png`, `Clipboard_image(01).png`, `Clipboard_image(02).png`, y así sucesivamente.
+- **Marca de la bandeja**: Las marcas e iconos de la Tarjeta principal y Más de CyberGems se iluminan a la vez al pasar el cursor, con un zoom sutil en ambos iconos de marca.
+- **Documentación de privacidad**: La documentación de privacidad en inglés y español se actualiza para reflejar el comportamiento local-first actual y el tratamiento de datos.
+
 ### v1.32.0 (2026-11-25)
 - **Actualizaciones**: avisos flotantes de actualización compartidos en Completo y Compacto, comprobaciones opcionales al iniciar y comprobaciones manuales en Acerca de.
 - **Navegación**: F1 abre Acerca de, se corrigen los atajos de ventana y Ayuda, las búsquedas recientes se abren automáticamente y las tiras de carpetas se desplazan con suavidad.

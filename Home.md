@@ -70,6 +70,14 @@ Here you can learn about the functions and detailed usage of CyberPaste.
 
 ## What's New
 
+### v1.33.0 (2026-11-26)
+- **Reactive detail panel**: The Full Screen panel is integrated into the layout, shifts the grid without covering it, and follows the active clip with preview, metadata and previous/next navigation. It stays open after deletion.
+- **Multi-selection and drag**: Multi-select shows a count and stacked-cards icon, hides single-clip preview controls and metadata, and disables Copy. Pin and Delete still act on the active clip. Marquee highlighting is limited to the selected cards and does not run inside the panel.
+- **Zoom and pan**: Text zoom persists, while image zoom is independent, centered and adjustable from 100% to 300% with drag-to-pan.
+- **Explorer image names**: Pasting history images into Explorer uses `Clipboard_image.png`, `Clipboard_image(01).png`, `Clipboard_image(02).png`, and so on.
+- **Tray branding**: Main Card and More from CyberGems marks and icons brighten together on hover, with a subtle zoom on both brand icons.
+- **Privacy documentation**: English and Spanish privacy guidance is refreshed to match current local-first behavior and data handling.
+
 ### v1.32.0 (2026-11-25)
 - **Updates**: Shared floating update notices work in Full and Compact, with opt-in startup checks and manual checks in About.
 - **Navigation**: F1 opens About, window and Help shortcuts are corrected, recent searches open automatically, and folder strips scroll smoothly.

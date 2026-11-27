@@ -44,7 +44,7 @@ Realiza acciones sobre los clips seleccionados:
 | Atajo | Acción |
 |---|---|
 | **Espacio** | Abrir el menú de acciones del clip seleccionado (flechas + Intro para elegir) |
-| **I** | Alternar el panel de detalles del clip |
+| **I** | Alternar el panel de detalles integrado del Modo Pantalla Completa |
 | **F1** | Abrir Acerca de |
 | **Alt+P** | Anclar / desanclar el clip seleccionado |
 | **Ctrl+P** | Anclar / desanclar la ventana (mantenerla abierta) |
@@ -92,7 +92,7 @@ Ajusta la vista y el zoom:
 | Atajo | Acción |
 |---|---|
 | **Ctrl+M** | Alternar entre Modo Pantalla Completa / Compacto |
-| **Ctrl+Rueda** | Ajustar el zoom de la cuadrícula en el Modo Pantalla Completa (0,6× – 1,75×) o la densidad de filas en el Modo Compacto (Pequeño / Mediano / Grande) |
+| **Ctrl+Rueda** | Ajustar el zoom de la cuadrícula en el Modo Pantalla Completa (0,6× – 1,75×) o la densidad de filas en el Modo Compacto (Pequeño / Mediano / Grande); el panel de detalles usa sus propios controles de zoom |
 
 ---
 
@@ -130,7 +130,7 @@ Ambos atajos globales se pueden cambiar:
 |---|---|
 | **Ctrl+Clic** | Alternar selección múltiple |
 | **Mayús+Clic** | Selección de rango |
-| **Ctrl+Rueda** | Zoom (Modo Pantalla Completa) |
+| **Ctrl+Rueda** | Zoom de la cuadrícula (Modo Pantalla Completa); el panel de detalles usa sus propios controles de zoom |
 | **Ctrl+A** | Seleccionar todo |
 
 ---

@@ -34,6 +34,10 @@ Configure an external image editor:
 2. Set **Image editor path** to your preferred editor
 3. Right-click an image clip → **Open external viewer**
 
+### Detail Panel Preview
+- **Detail panel**: Image zoom is independent, centered, and adjustable from 100% to 300%, with drag-to-pan when enlarged.
+- **Full visor**: Zoom covers the wider 5% to 800% range through the mouse wheel or toolbar, also with drag-to-pan.
+
 ---
 
 ## OCR Text Extraction

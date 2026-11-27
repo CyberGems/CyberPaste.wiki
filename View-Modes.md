@@ -21,9 +21,17 @@ Full Screen Mode presents clips in a responsive multi-column grid with rich visu
 - **Responsive grid** — Columns adjust to window width
 - **Panoramic card format** — Toggle between standard cards and widescreen panoramic format
 - **Zoom scaling** — `Ctrl+Wheel` adjusts grid scale (0.6× – 1.75×)
-- **Marquee drag selection** — Click and drag from empty areas to multi-select cards for batch actions or bulk deletion
+- **Marquee drag selection**: Click and drag from empty areas to multi-select cards for batch actions or bulk deletion. Only cards in the selected set are highlighted, even when the previously active clip is outside it
 - **2D navigation** — Arrow keys navigate rows and columns
 - **Scroll direction** — Vertical or horizontal layout options
+
+### Full-mode Detail Panel
+- **Integrated column**: Opens beside the grid and displaces it without covering the cards.
+- **Toggle and selection**: Press `I` to open or close it. Marquee selection is disabled inside the panel.
+- **Reactive content**: The preview and metadata follow the active clip. The title shows its slot number, and previous/next controls navigate between clips.
+- **Multi-selection**: Shows the selected count and a stacked-cards icon, hides single-clip preview controls and metadata, and disables **Copy**. Pin and Delete still act on the active clip.
+- **Persistent, independent zoom**: Panel visibility and text zoom are restored across sessions, with larger text by default. Image zoom is independent, centered, adjustable from 100% to 300%, and supports drag-to-pan when enlarged.
+- **After deletion**: The panel stays open after clips are deleted.
 
 ### Clip Cards
 Each card displays:

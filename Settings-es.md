@@ -137,6 +137,8 @@ Mientras la pausa está activa, esta pestaña muestra un banner con la hora de r
 | **Mostrar vista rápida** | Vista previa ampliada al pasar el cursor por una tarjeta |
 | **Filtro de tipo** | Chip de filtro predeterminado |
 
+La visibilidad del panel de detalles y el zoom del texto persisten entre sesiones. El zoom de imagen es independiente y no cambia el zoom del texto.
+
 ---
 
 ## Carpetas

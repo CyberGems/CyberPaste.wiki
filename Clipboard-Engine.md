@@ -47,6 +47,7 @@ Clipboard images are captured and stored:
 - Thumbnail generation for fast grids
 - OCR text extraction available
 - Full-screen image viewer with zoom
+- Pasting history images into Explorer names them `Clipboard_image.png`, `Clipboard_image(01).png`, `Clipboard_image(02).png`, and so on
 - At startup, legacy PNG records stored as base64 text are repaired into binary PNG files with corrected size metadata
 
 ### URLs

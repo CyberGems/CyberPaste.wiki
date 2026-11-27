@@ -34,6 +34,10 @@ Configura un editor de imágenes externo:
 2. Define la **Ruta del editor de imágenes** con tu editor preferido
 3. Haz clic derecho en un clip de imagen → **Abrir visor externo**
 
+### Vista previa del panel de detalles
+- **Panel de detalles**: El zoom de imagen es independiente, se centra y se ajusta del 100 % al 300 %, con arrastre para desplazarse cuando está ampliado.
+- **Visor completo**: Permite un rango más amplio, del 5 % al 800 %, mediante la rueda o la barra de herramientas, y también permite arrastrar para desplazarse.
+
 ---
 
 ## Extracción de texto por OCR

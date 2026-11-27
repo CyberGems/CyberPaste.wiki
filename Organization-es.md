@@ -94,7 +94,13 @@ Haz clic derecho en cualquier clip para ver las acciones:
 | **Eliminar** | Quita el clip del historial |
 
 ### Panel de detalles
-Pulsa `I` para alternar la barra lateral de detalles del clip, con la vista previa completa del contenido, los metadatos y acciones para **copiar**, **vista previa** (imágenes) y **anclar/desanclar**.
+Pulsa `I` para alternar la columna de detalles integrada del Modo Pantalla Completa. Se sitúa junto a la cuadrícula y la desplaza sin tapar las tarjetas; la selección por arrastre está desactivada dentro del panel.
+
+La vista previa y los metadatos se actualizan con el clip activo. El título muestra su número de ranura, los controles anterior/siguiente navegan entre clips y el panel permanece abierto después de borrar clips.
+
+Para un solo clip, el panel ofrece vista previa del contenido, controles para copiar y anclar/desanclar. La visibilidad del panel y el zoom del texto persisten, con texto más grande por defecto. El zoom de imagen es independiente, se centra, se ajusta del 100 % al 300 % y permite arrastrar para desplazarse.
+
+Con varios clips seleccionados, muestra el recuento y un icono de tarjetas apiladas, oculta los controles de vista previa y los metadatos de un solo clip, y desactiva **Copiar**. Anclar y Eliminar siguen actuando sobre el clip activo.
 
 > ℹ️ El panel de detalles no tiene acción de edición; los clips se editan desde el menú contextual (**Editar**), que abre el editor.
 
