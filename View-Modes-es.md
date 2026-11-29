@@ -20,7 +20,7 @@ El Modo Pantalla Completa presenta los clips en una cuadrícula adaptable de var
 ### Diseño
 - **Cuadrícula adaptable** — Las columnas se ajustan al ancho de la ventana
 - **Formato de tarjeta panorámico** — Alterna entre tarjetas estándar y formato panorámico apaisado
-- **Escala de zoom** — `Ctrl+Rueda` ajusta la escala de la cuadrícula (0,6× – 1,75×)
+- **Escala de zoom**: `Ctrl+Rueda` o `Ctrl+↑` / `Ctrl+↓` ajustan la escala de la cuadrícula (60 %–175 %). Cada paso del teclado cambia la escala en 10 puntos porcentuales; el botón central del porcentaje restablece el 100 %
 - **Selección por arrastre con marco**: Haz clic y arrastra desde zonas vacías para seleccionar varias tarjetas y aplicar acciones por lote o borrarlas. Solo se resaltan las tarjetas del conjunto seleccionado, aunque el clip activo anterior quede fuera
 - **Navegación 2D** — Las flechas navegan por filas y columnas
 - **Dirección de desplazamiento** — Opciones de diseño vertical u horizontal

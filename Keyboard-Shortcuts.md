@@ -95,6 +95,10 @@ Adjust the view and zoom:
 |---|---|
 | **Ctrl+M** | Toggle Full / Compact mode |
 | **Ctrl+Wheel** | Adjust grid zoom in Full Screen mode (0.6× – 1.75×) or row density in Compact mode (Small / Medium / Large); the detail panel uses its own zoom controls |
+| **Ctrl+↑** | Increase Full-mode grid zoom by 10 percentage points, up to 175% |
+| **Ctrl+↓** | Decrease Full-mode grid zoom by 10 percentage points, down to 60% |
+
+Ctrl+↑ and Ctrl+↓ apply only in Full mode and preserve normal editing behavior inside text fields. The zoom buttons show their shortcuts, and the center percentage button restores 100%. These controls affect the clip grid; the detail panel keeps its own zoom.
 
 ---
 

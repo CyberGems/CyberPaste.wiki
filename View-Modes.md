@@ -20,7 +20,7 @@ Full Screen Mode presents clips in a responsive multi-column grid with rich visu
 ### Layout
 - **Responsive grid** — Columns adjust to window width
 - **Panoramic card format** — Toggle between standard cards and widescreen panoramic format
-- **Zoom scaling** — `Ctrl+Wheel` adjusts grid scale (0.6× – 1.75×)
+- **Zoom scaling**: `Ctrl+Wheel` or `Ctrl+↑` / `Ctrl+↓` adjusts grid scale (60%–175%). Keyboard steps change the scale by 10 percentage points; the center percentage button restores 100%
 - **Marquee drag selection**: Click and drag from empty areas to multi-select cards for batch actions or bulk deletion. Only cards in the selected set are highlighted, even when the previously active clip is outside it
 - **2D navigation** — Arrow keys navigate rows and columns
 - **Scroll direction** — Vertical or horizontal layout options

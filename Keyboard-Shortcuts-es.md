@@ -95,6 +95,10 @@ Ajusta la vista y el zoom:
 |---|---|
 | **Ctrl+M** | Alternar entre Modo Pantalla Completa / Compacto |
 | **Ctrl+Rueda** | Ajustar el zoom de la cuadrícula en el Modo Pantalla Completa (0,6× – 1,75×) o la densidad de filas en el Modo Compacto (Pequeño / Mediano / Grande); el panel de detalles usa sus propios controles de zoom |
+| **Ctrl+↑** | Aumentar el zoom de la cuadrícula en modo Completo en 10 puntos porcentuales, hasta el 175 % |
+| **Ctrl+↓** | Reducir el zoom de la cuadrícula en modo Completo en 10 puntos porcentuales, hasta el 60 % |
+
+Ctrl+↑ y Ctrl+↓ se aplican solo en modo Completo y conservan la edición normal dentro de los campos de texto. Los botones de zoom muestran sus atajos y el botón central del porcentaje restablece el 100 %. Estos controles afectan a la cuadrícula; el panel de detalles mantiene su propio zoom.
 
 ---
 
