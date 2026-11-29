@@ -8,6 +8,38 @@ Pick the situation that sounds like you, follow two or three steps, and you are 
 
 ---
 
+## First launch
+
+A new profile opens a three-step welcome assistant before clipboard capture begins. Existing profiles open their history as usual.
+
+### 1. Language
+
+Choose your language. The interface changes immediately, and any example clips you include will use this language too. You can change it later in Settings.
+
+![Choose the app and example-clip language](https://raw.githubusercontent.com/CyberGems/CyberPaste/main/docs/screenshots/onboarding-language-en.png)
+
+### 2. Appearance
+
+Choose CyberPaste, Gray, Light or System. The theme applies immediately throughout the assistant. Select Compact for a dense list or Full for a grid; the two schematic previews show the layouts without adding more controls.
+
+![Live theme selection and equally sized schematic view previews](https://raw.githubusercontent.com/CyberGems/CyberPaste/main/docs/screenshots/onboarding-appearance-en.png)
+
+### 3. First copy
+
+Review the shortcut that opens CyberPaste from any app, then use **Try copying** to put the practice phrase on the Windows clipboard. You can paste it into another app; capture begins after you finish the welcome assistant.
+
+**Include five sample clips** is enabled by default. Keep it checked for localized text, an image, code and a link, or uncheck it to start with an empty history. The example image is included with the app and needs no download.
+
+![Practice copy and example clips enabled by default](https://raw.githubusercontent.com/CyberGems/CyberPaste/main/docs/screenshots/onboarding-ready-en.png)
+
+### Pause or revisit the welcome assistant
+
+- Closing the assistant saves your choices and current step. Open CyberPaste again with the global shortcut or tray icon to continue, including after restarting the app.
+- **Start CyberPaste** completes setup and starts capture. The clipboard window opens unpinned.
+- Use **Settings → General → Open welcome** to revisit the assistant. This preserves your history and current capture/pin choices, and never adds example clips again.
+
+---
+
 ## 1. Recover something you copied an hour ago
 
 You copied a link, then copied something else, and now the first one is gone. Not with CyberPaste.
