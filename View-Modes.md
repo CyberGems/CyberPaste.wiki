@@ -14,7 +14,7 @@ Full Screen Mode presents clips in a responsive multi-column grid with rich visu
 - **Work-area fullscreen** — The window fills the monitor's entire work area, so taskbars docked on any edge stay visible and clickable
 - **Flush presentation** — No side margins and square corners while filled; Mica/acrylic vibrancy still applies
 - **Fixed size** — The grid always fills the work area; the window is not user-resizable in Full Screen mode and has no maximize button
-- **Cursor monitor** — Opens on the monitor under the mouse pointer
+- **Monitor selection**: On opening, Full uses the shared window-position preference in General settings. Smart (the default) prefers the active text caret, then the mouse pointer, then the active window; Cursor follows the mouse, and Caret prefers the text caret, then the active window. Switching from Compact to Full keeps the current window's monitor
 - **Hide on outside click** — With *Hide when focus is lost* enabled, only clicks outside the work area (taskbar, another monitor or another app) hide the window; clicking inside the grid keeps it open
 
 ### Layout
@@ -23,7 +23,7 @@ Full Screen Mode presents clips in a responsive multi-column grid with rich visu
 - **Zoom scaling**: `Ctrl+Wheel` or `Ctrl+↑` / `Ctrl+↓` adjusts grid scale (60%–175%). Keyboard steps change the scale by 10 percentage points; the center percentage button restores 100%
 - **Marquee drag selection**: Click and drag from empty areas to multi-select cards for batch actions or bulk deletion. Only cards in the selected set are highlighted, even when the previously active clip is outside it
 - **2D navigation** — Arrow keys navigate rows and columns
-- **Scroll direction** — Vertical or horizontal layout options
+- **Vertical scrolling**: Clips flow through a multicolumn grid with vertical scrolling
 
 ### Full-mode Detail Panel
 - **Integrated column**: Opens beside the grid and displaces it without covering the cards.
@@ -45,8 +45,8 @@ Each card displays:
 ### Hover Peek
 Hover over a card to see an expanded preview without opening the clip (toggle: `full_peek_enabled`):
 - **Images** — High-res preview with metadata (dimensions, file size), scaled up to 1280×800 px fitting the natural aspect ratio
-- **Text** — Up to 4000 characters of content
-- **Positioning** — Centers on the card, clamped on all four sides to the viewport
+- **Text**: Opens only when the complete text exceeds the card. Text clips use the same Segoe UI typeface as Compact; long content uses the available clip-section height and can scroll inside the peek
+- **Positioning**: Text starts at the top of the clip section; images center on the card. Both stay within the viewport
 - **Dismiss** — Move mouse away or press Escape to close
 - Does not open when the window appears under an unmoved cursor (since v1.19)
 

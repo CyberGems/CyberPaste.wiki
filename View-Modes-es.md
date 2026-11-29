@@ -14,7 +14,7 @@ El Modo Pantalla Completa presenta los clips en una cuadrícula adaptable de var
 - **Pantalla completa del área de trabajo** — La ventana ocupa todo el área de trabajo del monitor, de modo que las barras de tareas acopladas a cualquier borde siguen visibles y se puede hacer clic en ellas
 - **Presentación al ras** — Sin márgenes laterales y con esquinas rectas mientras está llena; se mantiene la transparencia Mica/acrylic
 - **Tamaño fijo** — La cuadrícula llena siempre el área de trabajo; la ventana no la puede redimensionar el usuario en el Modo Pantalla Completa y no tiene botón de maximizar
-- **Monitor del cursor** — Se abre en el monitor bajo el puntero del ratón
+- **Elección de monitor**: Al abrirse, Full usa la preferencia común de posición de General. Inteligente (predeterminado) prioriza el cursor de escritura, después el ratón y por último la ventana activa; Cursor sigue al ratón y Caret prioriza el cursor de escritura y después la ventana activa. Al pasar de Compacto a Full se conserva el monitor de la ventana actual
 - **Ocultar al hacer clic fuera** — Con *Ocultar al perder el foco* activado, solo los clics fuera del área de trabajo (barra de tareas, otro monitor u otra app) ocultan la ventana; hacer clic dentro de la cuadrícula la mantiene abierta
 
 ### Diseño
@@ -23,7 +23,7 @@ El Modo Pantalla Completa presenta los clips en una cuadrícula adaptable de var
 - **Escala de zoom**: `Ctrl+Rueda` o `Ctrl+↑` / `Ctrl+↓` ajustan la escala de la cuadrícula (60 %–175 %). Cada paso del teclado cambia la escala en 10 puntos porcentuales; el botón central del porcentaje restablece el 100 %
 - **Selección por arrastre con marco**: Haz clic y arrastra desde zonas vacías para seleccionar varias tarjetas y aplicar acciones por lote o borrarlas. Solo se resaltan las tarjetas del conjunto seleccionado, aunque el clip activo anterior quede fuera
 - **Navegación 2D** — Las flechas navegan por filas y columnas
-- **Dirección de desplazamiento** — Opciones de diseño vertical u horizontal
+- **Desplazamiento vertical**: Los clips se distribuyen en una cuadrícula de varias columnas con desplazamiento vertical
 
 ### Panel de detalles de Pantalla Completa
 - **Columna integrada**: Se abre junto a la cuadrícula y la desplaza sin tapar las tarjetas.
@@ -45,8 +45,8 @@ Cada tarjeta muestra:
 ### Vista rápida al pasar el cursor
 Pasa el cursor por una tarjeta para ver una vista previa ampliada sin abrir el clip (opción: `full_peek_enabled`):
 - **Imágenes** — Vista previa de alta resolución con metadatos (dimensiones, tamaño de archivo), ampliada hasta 1280×800 px respetando la proporción natural
-- **Texto** — Hasta 4000 caracteres de contenido
-- **Posicionamiento** — Se centra en la tarjeta, limitada por los cuatro lados al viewport
+- **Texto**: Solo se abre cuando el texto completo supera la tarjeta. Los clips de texto usan Segoe UI, igual que Compacto; el contenido largo aprovecha la altura disponible de la sección de clips y permite desplazarse dentro de la vista rápida
+- **Posicionamiento**: El texto comienza en la parte superior de la sección de clips y las imágenes se centran en la tarjeta. Ambos permanecen dentro de la ventana
 - **Cerrar** — Aleja el ratón o pulsa Escape para cerrarla
 - No se abre cuando la ventana aparece bajo un cursor que no se ha movido (desde v1.19)
 

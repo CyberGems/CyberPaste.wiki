@@ -17,6 +17,7 @@ CyberPaste is configured through an organized multi-tab Settings window: **Gener
 | **Start with Windows** | Auto-launch at sign-in |
 | **Title Bar Animations** | Animated title bar effects |
 | **Hide when focus is lost** | Hide the window after a click outside it. Pinning the window keeps it open |
+| **Window position** | Shared by both views: Smart (default), Cursor or Caret. Positions Compact and chooses the display for Full |
 
 ### Sounds
 | Setting | Description |
@@ -120,7 +121,6 @@ While the pause is active, this tab shows a banner with the resume time (or "Unt
 | **Show scrollbar / source icon / time / type icon / number** | Row detail toggles |
 | **Sidebar collapsed** | Collapse the folder sidebar by default |
 | **Folder layout** | Sidebar (vertical) or horizontal bar |
-| **View position** | Where the compact window appears (cursor / caret; cursor by default) |
 | **Clip Numbering** | Positional or countdown |
 
 ---
@@ -131,7 +131,6 @@ While the pause is active, this tab shows a banner with the resume time (or "Unt
 |---|---|
 | **Grid scale** | Zoom level (percentage, 60% – 175%) |
 | **Grid columns** | Column count (auto or fixed) |
-| **Scroll direction** | Vertical or horizontal |
 | **Show scrollbar / source icon / time / type icon / number** | Card detail toggles |
 | **Show HUD** | Shortcut hints + hotkey badge in the title bar |
 | **Show hover peek** | Expanded preview on card hover |

@@ -17,6 +17,7 @@ CyberPaste se configura desde una ventana de Configuración organizada en pesta�
 | **Iniciar con Windows** | Arranca automáticamente al iniciar sesión |
 | **Animación de barra de título** | Efectos animados en la barra de título |
 | **Ocultar al perder el foco** | Oculta la ventana tras un clic fuera de ella. Fijar la ventana la mantiene abierta |
+| **Posición de la ventana** | Común a ambas vistas: Inteligente (predeterminado), Cursor o Caret. Ubica Compacto y elige el monitor de Completo |
 
 ### Sonidos
 | Opción | Descripción |
@@ -120,7 +121,6 @@ Mientras la pausa está activa, esta pestaña muestra un banner con la hora de r
 | **Mostrar barra de desplazamiento / icono de origen / hora / icono de tipo / número** | Interruptores de detalle de las filas |
 | **Barra lateral plegada** | Plega la barra lateral de carpetas de forma predeterminada |
 | **Diseño de carpetas** | Barra lateral (vertical) o barra horizontal |
-| **Posición de la vista** | Dónde aparece la ventana compacta (cursor / caret; cursor de forma predeterminada) |
 | **Numeración de Clips** | Posicional o cuenta atrás |
 
 ---
@@ -131,7 +131,6 @@ Mientras la pausa está activa, esta pestaña muestra un banner con la hora de r
 |---|---|
 | **Escala de cuadrícula** | Nivel de zoom (porcentaje, 60 % – 175 %) |
 | **Columnas de cuadrícula** | Número de columnas (automático o fijo) |
-| **Dirección de desplazamiento** | Diseño vertical u horizontal |
 | **Mostrar barra de desplazamiento / icono de origen / hora / icono de tipo / número** | Interruptores de detalle de las tarjetas |
 | **Mostrar HUD** | Pistas de atajos + insignia del atajo global en la barra de título |
 | **Mostrar vista rápida** | Vista previa ampliada al pasar el cursor por una tarjeta |
