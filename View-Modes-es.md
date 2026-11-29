@@ -47,7 +47,7 @@ Pasa el cursor por una tarjeta para ver una vista previa ampliada sin abrir el c
 - **Imágenes** — Vista previa de alta resolución con metadatos (dimensiones, tamaño de archivo), ampliada hasta 1280×800 px respetando la proporción natural
 - **Texto**: Solo se abre cuando el texto completo supera la tarjeta. Los clips de texto usan Segoe UI, igual que Compacto; el contenido largo aprovecha la altura disponible de la sección de clips y permite desplazarse dentro de la vista rápida
 - **Posicionamiento**: El texto comienza en la parte superior de la sección de clips y las imágenes se centran en la tarjeta. Ambos permanecen dentro de la ventana
-- **Cerrar** — Aleja el ratón o pulsa Escape para cerrarla
+- **Cerrar**: Las imágenes se ocultan al mover un poco el cursor, incluso sobre la vista previa. El texto permanece abierto al mover el cursor y desplazarse dentro de la vista previa; para cerrarlo, retira el cursor o pulsa Escape
 - No se abre cuando la ventana aparece bajo un cursor que no se ha movido (desde v1.19)
 
 ### Ajustes de la cuadrícula
@@ -79,7 +79,7 @@ El Modo Compacto ofrece una lista de alta densidad para ver el máximo número d
 ### Diseño
 - **Lista de una sola columna** — Máximo de clips visibles a la vez
 - **Altura de fila y zoom de densidad** — Altura de fila configurable; `Ctrl+Rueda` alterna dinámicamente la densidad de filas (Pequeño 34 px, Mediano 40 px, Grande 48 px)
-- **Vista rápida al pasar el cursor** — Pasa el cursor por un clip para ver la vista previa completa
+- **Vista rápida al pasar el cursor**: Al pasar el cursor se carga el texto completo del clip; entra en la vista previa y usa la rueda para leer los clips largos
 - **Altura automática** — La altura de fila se ajusta al contenido
 - **Vista rápida de imagen** — Los clips de imagen muestran una miniatura al pasar el cursor
 

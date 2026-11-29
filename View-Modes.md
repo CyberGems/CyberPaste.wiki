@@ -47,7 +47,7 @@ Hover over a card to see an expanded preview without opening the clip (toggle: `
 - **Images** — High-res preview with metadata (dimensions, file size), scaled up to 1280×800 px fitting the natural aspect ratio
 - **Text**: Opens only when the complete text exceeds the card. Text clips use the same Segoe UI typeface as Compact; long content uses the available clip-section height and can scroll inside the peek
 - **Positioning**: Text starts at the top of the clip section; images center on the card. Both stay within the viewport
-- **Dismiss** — Move mouse away or press Escape to close
+- **Dismiss**: Image peeks close after a short pointer move, even inside the preview. Text stays open while moving or scrolling inside it; move away or press Escape to close
 - Does not open when the window appears under an unmoved cursor (since v1.19)
 
 ### Grid Settings
@@ -79,7 +79,7 @@ Compact Mode provides a high-density list for maximum clip visibility.
 ### Layout
 - **Single-column list** — Maximum clips visible at once
 - **Row height & density zoom** — Configurable row height; `Ctrl+Wheel` dynamically cycles row density (Small 34px, Medium 40px, Large 48px)
-- **Hover peek** — Hover over a clip to see full preview
+- **Hover peek**: Text previews load the complete clip on hover; move into the preview and use the wheel to read long clips
 - **Auto-height** — Row height adjusts to content
 - **Image peek** — Image clips show a thumbnail preview on hover
 
