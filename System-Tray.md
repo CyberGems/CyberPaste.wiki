@@ -2,7 +2,7 @@
 
 # System Tray
 
-CyberPaste is a tray-resident clipboard manager. The tray icon opens its own popup menu, in the app theme and language (English, Spanish, German, French, Japanese and Chinese).
+CyberPaste is a tray-resident clipboard manager. The tray icon opens its own popup menu, in the app theme and language (English, Spanish, German, French, Italian and Portuguese).
 
 ---
 

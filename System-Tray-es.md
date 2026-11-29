@@ -2,7 +2,7 @@
 
 # Bandeja del sistema
 
-CyberPaste es un gestor del portapapeles que vive en la bandeja. El icono abre su propio menú emergente, en el tema y el idioma de la app (inglés, español, alemán, francés, japonés y chino).
+CyberPaste es un gestor del portapapeles que vive en la bandeja. El icono abre su propio menú emergente, en el tema y el idioma de la app (inglés, español, alemán, francés, italiano y portugués).
 
 ---
 
