@@ -121,6 +121,7 @@ Pasa el cursor por una fila para ver una vista previa ampliada sin abrir el clip
 - **Lectura**: Entra en la vista rápida de texto y usa la rueda para leer contenido largo. Permanece abierta mientras el cursor esté dentro
 - **Imágenes**: Muestra una vista previa ampliada. Se cierra al mover un poco el cursor, incluso dentro de la vista previa
 - **Cerrar**: Retira el cursor de la vista rápida de texto o pulsa Escape para cerrarla
+- **Volver a abrir**: Sal de la fila de origen y vuelve a entrar para mostrar de nuevo la misma vista rápida. Pasar entre la miniatura, el texto y los iconos de acciones dentro de esa fila no la reactiva
 - **Navegación**: Cambiar de carpeta, modificar o limpiar una búsqueda, o alternar entre Compacto y Full cierra la vista rápida y cancela las vistas previas pendientes. Mueve de nuevo el cursor para abrir otra
 
 ### Ajustes del Modo Compacto

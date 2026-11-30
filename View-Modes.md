@@ -121,6 +121,7 @@ Hover over a row to see an expanded preview without opening the clip. Toggle hov
 - **Reading**: Move into the text peek and use the wheel to read long content. It stays open while the pointer is inside
 - **Images**: Shows a larger preview. A short pointer move closes it, even when the pointer is inside the preview
 - **Dismiss**: Move away from a text peek or press Escape to close it
+- **Reopen**: Leave the source row and reenter to show the same peek again. Moving between the thumbnail, text and action icons within that row does not reenable it
 - **Navigation**: Changing folders, editing or clearing a search, or switching between Compact and Full closes the peek and cancels pending previews. Move the pointer again to open a new peek
 
 ### Compact Settings
