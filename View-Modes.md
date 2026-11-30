@@ -51,6 +51,7 @@ Hover over a card to see an expanded preview without opening the clip. Toggle ho
 - **Typeface**: Plain and rich text use the same Segoe UI typeface as Compact; code keeps its monospaced font
 - **Positioning**: Text starts at the top of the clip section; images center on the card. Both stay within the viewport
 - **Dismiss**: Image peeks close after a short pointer move, even inside the preview. Text stays open while moving or scrolling inside it; move away or press Escape to close
+- **Navigation**: Changing folders, editing or clearing a search, or switching between Compact and Full closes the peek and cancels pending previews. Move the pointer again to open a new peek
 - Does not open when the window appears under an unmoved cursor (since v1.19)
 
 ### Grid Settings
@@ -117,6 +118,7 @@ Hover over a row to see an expanded preview without opening the clip. Toggle hov
 - **Reading**: Move into the text peek and use the wheel to read long content. It stays open while the pointer is inside
 - **Images**: Shows a larger preview. A short pointer move closes it, even when the pointer is inside the preview
 - **Dismiss**: Move away from a text peek or press Escape to close it
+- **Navigation**: Changing folders, editing or clearing a search, or switching between Compact and Full closes the peek and cancels pending previews. Move the pointer again to open a new peek
 
 ### Compact Settings
 | Setting | Description |

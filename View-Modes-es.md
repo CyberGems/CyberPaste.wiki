@@ -51,6 +51,7 @@ Pasa el cursor por una tarjeta para ver una vista previa ampliada sin abrir el c
 - **Tipografía**: El texto plano y enriquecido usan Segoe UI, igual que Compacto; el código conserva su fuente monoespaciada
 - **Posicionamiento**: El texto comienza en la parte superior de la sección de clips y las imágenes se centran en la tarjeta. Ambos permanecen dentro de la ventana
 - **Cerrar**: Las imágenes se ocultan al mover un poco el cursor, incluso sobre la vista previa. El texto permanece abierto al mover el cursor y desplazarse dentro de la vista previa; para cerrarlo, retira el cursor o pulsa Escape
+- **Navegación**: Cambiar de carpeta, modificar o limpiar una búsqueda, o alternar entre Compacto y Full cierra la vista rápida y cancela las vistas previas pendientes. Mueve de nuevo el cursor para abrir otra
 - No se abre cuando la ventana aparece bajo un cursor que no se ha movido (desde v1.19)
 
 ### Ajustes de la cuadrícula
@@ -117,6 +118,7 @@ Pasa el cursor por una fila para ver una vista previa ampliada sin abrir el clip
 - **Lectura**: Entra en la vista rápida de texto y usa la rueda para leer contenido largo. Permanece abierta mientras el cursor esté dentro
 - **Imágenes**: Muestra una vista previa ampliada. Se cierra al mover un poco el cursor, incluso dentro de la vista previa
 - **Cerrar**: Retira el cursor de la vista rápida de texto o pulsa Escape para cerrarla
+- **Navegación**: Cambiar de carpeta, modificar o limpiar una búsqueda, o alternar entre Compacto y Full cierra la vista rápida y cancela las vistas previas pendientes. Mueve de nuevo el cursor para abrir otra
 
 ### Ajustes del Modo Compacto
 | Opción | Descripción |
