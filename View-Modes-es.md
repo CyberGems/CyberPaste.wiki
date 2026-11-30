@@ -49,6 +49,7 @@ Pasa el cursor por una tarjeta para ver una vista previa ampliada sin abrir el c
 - **Cuándo aparece el texto**: Solo se abre cuando el texto completo no cabe en la tarjeta, midiendo la fuente, el ajuste de líneas y el espacio disponible reales
 - **Texto completo**: Carga el clip completo al pasar el cursor, en lugar de la vista previa abreviada de la lista. El contenido largo aprovecha la altura disponible de la sección de clips; entra en la vista rápida y usa la rueda para seguir leyendo
 - **Tipografía**: El texto plano y enriquecido usan Segoe UI, igual que Compacto; el código conserva su fuente monoespaciada
+- **Barra de título**: Permanece nítida y fuera del desenfoque de fondo de la vista rápida, tanto en Compacto como en Full
 - **Posicionamiento**: El texto comienza en la parte superior de la sección de clips y las imágenes se centran en la tarjeta. Ambos permanecen dentro de la ventana
 - **Cerrar**: Las imágenes se ocultan al mover un poco el cursor, incluso sobre la vista previa. El texto permanece abierto al mover el cursor y desplazarse dentro de la vista previa; para cerrarlo, retira el cursor o pulsa Escape
 - **Navegación**: Cambiar de carpeta, modificar o limpiar una búsqueda, o alternar entre Compacto y Full cierra la vista rápida y cancela las vistas previas pendientes. Mueve de nuevo el cursor para abrir otra
@@ -115,6 +116,7 @@ Pasa el cursor por una fila para ver una vista previa ampliada sin abrir el clip
 - **Cuándo aparece el texto**: Solo se abre cuando el texto completo no cabe en la fila de una sola línea. La comprobación usa la fuente y el ancho de texto reales, incluido el espacio que dejan la barra lateral y los iconos de la fila
 - **Texto completo**: Carga el clip completo al pasar el cursor, en lugar de la vista previa abreviada de la lista. Los saltos de línea se conservan dentro de la vista rápida
 - **Tipografía**: El texto plano y enriquecido usan Segoe UI, igual que las filas y las vistas rápidas de texto de Full; el código conserva su fuente monoespaciada
+- **Barra de título**: Permanece nítida y fuera del desenfoque de fondo de la vista rápida, tanto en Compacto como en Full
 - **Lectura**: Entra en la vista rápida de texto y usa la rueda para leer contenido largo. Permanece abierta mientras el cursor esté dentro
 - **Imágenes**: Muestra una vista previa ampliada. Se cierra al mover un poco el cursor, incluso dentro de la vista previa
 - **Cerrar**: Retira el cursor de la vista rápida de texto o pulsa Escape para cerrarla

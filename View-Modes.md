@@ -49,6 +49,7 @@ Hover over a card to see an expanded preview without opening the clip. Toggle ho
 - **Text eligibility**: Opens only when the complete text does not fit the card, measured with the card's actual font, wrapping and available space
 - **Complete text**: Loads the full clip on hover, rather than the abbreviated list preview. Long content uses the available clip-section height; move into the peek and use the wheel to keep reading
 - **Typeface**: Plain and rich text use the same Segoe UI typeface as Compact; code keeps its monospaced font
+- **Title bar**: Remains sharp and outside the peek's background blur in both Compact and Full
 - **Positioning**: Text starts at the top of the clip section; images center on the card. Both stay within the viewport
 - **Dismiss**: Image peeks close after a short pointer move, even inside the preview. Text stays open while moving or scrolling inside it; move away or press Escape to close
 - **Navigation**: Changing folders, editing or clearing a search, or switching between Compact and Full closes the peek and cancels pending previews. Move the pointer again to open a new peek
@@ -115,6 +116,7 @@ Hover over a row to see an expanded preview without opening the clip. Toggle hov
 - **Text eligibility**: Opens only when the complete text does not fit the single-line row. The check uses the actual font and available text width, including the space left by the sidebar and row icons
 - **Complete text**: Loads the full clip on hover, rather than the abbreviated list preview. Line breaks remain visible inside the peek
 - **Typeface**: Plain and rich text use the same Segoe UI typeface as the rows and Full-mode text peeks; code keeps its monospaced font
+- **Title bar**: Remains sharp and outside the peek's background blur in both Compact and Full
 - **Reading**: Move into the text peek and use the wheel to read long content. It stays open while the pointer is inside
 - **Images**: Shows a larger preview. A short pointer move closes it, even when the pointer is inside the preview
 - **Dismiss**: Move away from a text peek or press Escape to close it
