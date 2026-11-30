@@ -43,9 +43,12 @@ Cada tarjeta muestra:
 - **Indicador de anclaje** — Insignia visual de los clips anclados
 
 ### Vista rápida al pasar el cursor
-Pasa el cursor por una tarjeta para ver una vista previa ampliada sin abrir el clip (opción: `full_peek_enabled`):
+Pasa el cursor por una tarjeta para ver una vista previa ampliada sin abrir el clip. Activa o desactiva las vistas rápidas con `Ctrl+E`:
+
 - **Imágenes** — Vista previa de alta resolución con metadatos (dimensiones, tamaño de archivo), ampliada hasta 1280×800 px respetando la proporción natural
-- **Texto**: Solo se abre cuando el texto completo supera la tarjeta. Los clips de texto usan Segoe UI, igual que Compacto; el contenido largo aprovecha la altura disponible de la sección de clips y permite desplazarse dentro de la vista rápida
+- **Cuándo aparece el texto**: Solo se abre cuando el texto completo no cabe en la tarjeta, midiendo la fuente, el ajuste de líneas y el espacio disponible reales
+- **Texto completo**: Carga el clip completo al pasar el cursor, en lugar de la vista previa abreviada de la lista. El contenido largo aprovecha la altura disponible de la sección de clips; entra en la vista rápida y usa la rueda para seguir leyendo
+- **Tipografía**: El texto plano y enriquecido usan Segoe UI, igual que Compacto; el código conserva su fuente monoespaciada
 - **Posicionamiento**: El texto comienza en la parte superior de la sección de clips y las imágenes se centran en la tarjeta. Ambos permanecen dentro de la ventana
 - **Cerrar**: Las imágenes se ocultan al mover un poco el cursor, incluso sobre la vista previa. El texto permanece abierto al mover el cursor y desplazarse dentro de la vista previa; para cerrarlo, retira el cursor o pulsa Escape
 - No se abre cuando la ventana aparece bajo un cursor que no se ha movido (desde v1.19)
@@ -79,9 +82,7 @@ El Modo Compacto ofrece una lista de alta densidad para ver el máximo número d
 ### Diseño
 - **Lista de una sola columna** — Máximo de clips visibles a la vez
 - **Altura de fila y zoom de densidad** — Altura de fila configurable; `Ctrl+Rueda` alterna dinámicamente la densidad de filas (Pequeño 34 px, Mediano 40 px, Grande 48 px)
-- **Vista rápida al pasar el cursor**: Al pasar el cursor se carga el texto completo del clip; entra en la vista previa y usa la rueda para leer los clips largos
 - **Altura automática** — La altura de fila se ajusta al contenido
-- **Vista rápida de imagen** — Los clips de imagen muestran una miniatura al pasar el cursor
 
 ### Navegación por carpetas
 Dos estilos de navegación por carpetas:
@@ -105,6 +106,17 @@ Cada fila muestra:
 - **Icono de origen** — Icono pequeño de la aplicación
 - **Marca de tiempo** — Tiempo relativo (p. ej. «hace 2 min») en una columna reservada para que los iconos de tipo y origen sigan alineados
 - **Número de clip** — Número secuencial pequeño
+
+### Vista rápida al pasar el cursor
+
+Pasa el cursor por una fila para ver una vista previa ampliada sin abrir el clip. Activa o desactiva las vistas rápidas con `Ctrl+E`:
+
+- **Cuándo aparece el texto**: Solo se abre cuando el texto completo no cabe en la fila de una sola línea. La comprobación usa la fuente y el ancho de texto reales, incluido el espacio que dejan la barra lateral y los iconos de la fila
+- **Texto completo**: Carga el clip completo al pasar el cursor, en lugar de la vista previa abreviada de la lista. Los saltos de línea se conservan dentro de la vista rápida
+- **Tipografía**: El texto plano y enriquecido usan Segoe UI, igual que las filas y las vistas rápidas de texto de Full; el código conserva su fuente monoespaciada
+- **Lectura**: Entra en la vista rápida de texto y usa la rueda para leer contenido largo. Permanece abierta mientras el cursor esté dentro
+- **Imágenes**: Muestra una vista previa ampliada. Se cierra al mover un poco el cursor, incluso dentro de la vista previa
+- **Cerrar**: Retira el cursor de la vista rápida de texto o pulsa Escape para cerrarla
 
 ### Ajustes del Modo Compacto
 | Opción | Descripción |

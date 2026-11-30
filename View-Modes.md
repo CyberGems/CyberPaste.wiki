@@ -43,9 +43,12 @@ Each card displays:
 - **Pin indicator** — Visual badge for pinned clips
 
 ### Hover Peek
-Hover over a card to see an expanded preview without opening the clip (toggle: `full_peek_enabled`):
+Hover over a card to see an expanded preview without opening the clip. Toggle hover peeks with `Ctrl+E`:
+
 - **Images** — High-res preview with metadata (dimensions, file size), scaled up to 1280×800 px fitting the natural aspect ratio
-- **Text**: Opens only when the complete text exceeds the card. Text clips use the same Segoe UI typeface as Compact; long content uses the available clip-section height and can scroll inside the peek
+- **Text eligibility**: Opens only when the complete text does not fit the card, measured with the card's actual font, wrapping and available space
+- **Complete text**: Loads the full clip on hover, rather than the abbreviated list preview. Long content uses the available clip-section height; move into the peek and use the wheel to keep reading
+- **Typeface**: Plain and rich text use the same Segoe UI typeface as Compact; code keeps its monospaced font
 - **Positioning**: Text starts at the top of the clip section; images center on the card. Both stay within the viewport
 - **Dismiss**: Image peeks close after a short pointer move, even inside the preview. Text stays open while moving or scrolling inside it; move away or press Escape to close
 - Does not open when the window appears under an unmoved cursor (since v1.19)
@@ -79,9 +82,7 @@ Compact Mode provides a high-density list for maximum clip visibility.
 ### Layout
 - **Single-column list** — Maximum clips visible at once
 - **Row height & density zoom** — Configurable row height; `Ctrl+Wheel` dynamically cycles row density (Small 34px, Medium 40px, Large 48px)
-- **Hover peek**: Text previews load the complete clip on hover; move into the preview and use the wheel to read long clips
 - **Auto-height** — Row height adjusts to content
-- **Image peek** — Image clips show a thumbnail preview on hover
 
 ### Folder Navigation
 Two folder navigation styles:
@@ -105,6 +106,17 @@ Each row displays:
 - **Source icon** — Small application icon
 - **Timestamp** — Relative time (e.g., "2m ago") in a reserved column so type and source icons stay aligned
 - **Clip number** — Small sequential number
+
+### Hover Peek
+
+Hover over a row to see an expanded preview without opening the clip. Toggle hover peeks with `Ctrl+E`:
+
+- **Text eligibility**: Opens only when the complete text does not fit the single-line row. The check uses the actual font and available text width, including the space left by the sidebar and row icons
+- **Complete text**: Loads the full clip on hover, rather than the abbreviated list preview. Line breaks remain visible inside the peek
+- **Typeface**: Plain and rich text use the same Segoe UI typeface as the rows and Full-mode text peeks; code keeps its monospaced font
+- **Reading**: Move into the text peek and use the wheel to read long content. It stays open while the pointer is inside
+- **Images**: Shows a larger preview. A short pointer move closes it, even when the pointer is inside the preview
+- **Dismiss**: Move away from a text peek or press Escape to close it
 
 ### Compact Settings
 | Setting | Description |
