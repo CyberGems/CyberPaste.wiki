@@ -11,7 +11,7 @@ CyberPaste is configured through an organized multi-tab Settings window: **Gener
 ### Appearance
 | Setting | Description |
 |---|---|
-| **Language** | Auto (system), Deutsch, English, Español, Français, 日本語, 中文 |
+| **Language** | Auto (system), Deutsch, English, Español, Français, Italiano, Português (Brasil) |
 | **Theme** | 3 themes: Light, Dark, and CyberPaste. System is a fourth option that follows Windows. Pixel-aligned theme preview cards offer direct selection |
 | **Rounded Corners** | Window corner rounding |
 | **Start with Windows** | Auto-launch at sign-in |
@@ -79,7 +79,7 @@ Right-click any editable field to open CyberPaste's themed context menu. It offe
 | **Auto-paste** | Paste the clip after selecting it (on by default) |
 | **Auto-inject paste** | Simulates Ctrl+V after pasting (for apps where simulated paste is needed) |
 | **Type to search** | Start searching immediately upon typing |
-| **Reset view on paste** | Return to default view and folder after pasting |
+| **Reset view on paste** | Enabled by default. Return to the configured view and folder after pasting, and clear search before reopening the window |
 | **Image editor path** | Custom executable for external image inspection |
 | **Preserve rich formatting when copying and pasting** | Keeps the RTF/HTML side channel for rich targets; turning it off always pastes plain text |
 

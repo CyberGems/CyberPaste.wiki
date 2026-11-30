@@ -11,7 +11,7 @@ CyberPaste se configura desde una ventana de Configuración organizada en pesta�
 ### Apariencia
 | Opción | Descripción |
 |---|---|
-| **Idioma** | Automático (sistema), Deutsch, English, Español, Français, 日本語, 中文 |
+| **Idioma** | Automático (sistema), Deutsch, English, Español, Français, Italiano, Português (Brasil) |
 | **Tema** | 3 temas: Claro, Oscuro y CyberPaste. Sistema es una cuarta opción que sigue a Windows. Las tarjetas de vista previa alineadas al píxel permiten la selección directa |
 | **Esquinas Redondeadas** | Redondeo de las esquinas de la ventana |
 | **Iniciar con Windows** | Arranca automáticamente al iniciar sesión |
@@ -79,7 +79,7 @@ Haz clic derecho en cualquier campo editable para abrir el menú contextual tem�
 | **Pegado automático** | Pega el clip tras seleccionarlo (activado por defecto) |
 | **Inyección de pegado automática** | Simula Ctrl+V después de pegar (para apps que necesitan el pegado simulado) |
 | **Escribir para buscar** | Empieza a buscar en cuanto escribes |
-| **Restablecer vista al pegar** | Vuelve a la vista y carpeta predeterminadas después de pegar |
+| **Restablecer vista al pegar** | Activado por defecto. Vuelve a la vista y carpeta configuradas después de pegar y limpia la búsqueda antes de reabrir la ventana |
 | **Ruta del editor de imágenes** | Ejecutable personalizado para la inspección externa de imágenes |
 | **Conservar formato enriquecido al copiar y pegar** | Mantiene el canal secundario RTF/HTML para destinos enriquecidos; al desactivarlo se pega siempre texto plano |
 
