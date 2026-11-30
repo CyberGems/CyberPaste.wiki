@@ -35,7 +35,7 @@ Full Screen Mode presents clips in a responsive multi-column grid with rich visu
 
 ### Clip Cards
 Each card displays:
-- **Content preview** — Text snippet or image thumbnail
+- **Content preview**: Text fills the available card area and fades at the bottom when clipped. Normal text wraps at word boundaries; images show a thumbnail
 - **Type icon** — Visual indicator of content type
 - **Source icon & app label** — Application badge the clip originated from
 - **Timestamp** — When the clip was captured
@@ -52,6 +52,7 @@ Hover over a card to see an expanded preview without opening the clip. Toggle ho
 - **Title bar**: Remains sharp and outside the peek's background blur in both Compact and Full
 - **Positioning**: Text starts at the top of the clip section; images center on the card. Both stay within the viewport
 - **Dismiss**: Image peeks close after a short pointer move, even inside the preview. Text stays open while moving or scrolling inside it; move away or press Escape to close
+- **Reopen**: After dismissing a peek, leave its source card and reenter to show it again. Moving between the content, header and footer stays within the same visit
 - **Navigation**: Changing folders, editing or clearing a search, or switching between Compact and Full closes the peek and cancels pending previews. Move the pointer again to open a new peek
 - Does not open when the window appears under an unmoved cursor (since v1.19)
 
@@ -193,7 +194,7 @@ The menu stays within the viewport, supports clear-history, keyboard navigation 
 In Full, `Ctrl+H` also reveals search; in Compact, it toggles history directly.
 
 ### Mouse Navigation
-- **Click** — Paste clip
+- **Click**: In Full, the card header selects the clip. Click the central content area to paste, or double-click there if configured. Footer buttons keep their actions; the source-app icon still filters by app. Compact follows its configured click behavior
 - **Ctrl+Click** — Multi-select toggle (bulk mode)
 - **Shift+Click** — Range select (bulk mode)
 - **Right-click** — Open context menu

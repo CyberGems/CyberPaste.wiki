@@ -35,7 +35,7 @@ El Modo Pantalla Completa presenta los clips en una cuadrícula adaptable de var
 
 ### Tarjetas de clip
 Cada tarjeta muestra:
-- **Vista previa del contenido** — Fragmento de texto o miniatura de imagen
+- **Vista previa del contenido**: El texto aprovecha el área disponible de la tarjeta y se desvanece al recortarse en el borde inferior. El texto normal respeta los límites de las palabras; las imágenes muestran una miniatura
 - **Icono de tipo** — Indicador visual del tipo de contenido
 - **Icono de origen y etiqueta de app** — Insignia de la aplicación de la que procede el clip
 - **Marca de tiempo** — Cuándo se capturó el clip
@@ -52,6 +52,7 @@ Pasa el cursor por una tarjeta para ver una vista previa ampliada sin abrir el c
 - **Barra de título**: Permanece nítida y fuera del desenfoque de fondo de la vista rápida, tanto en Compacto como en Full
 - **Posicionamiento**: El texto comienza en la parte superior de la sección de clips y las imágenes se centran en la tarjeta. Ambos permanecen dentro de la ventana
 - **Cerrar**: Las imágenes se ocultan al mover un poco el cursor, incluso sobre la vista previa. El texto permanece abierto al mover el cursor y desplazarse dentro de la vista previa; para cerrarlo, retira el cursor o pulsa Escape
+- **Volver a abrir**: Tras cerrar una vista rápida, sal de su tarjeta de origen y vuelve a entrar para verla de nuevo. Pasar entre el contenido, el encabezado y el footer sigue siendo la misma visita
 - **Navegación**: Cambiar de carpeta, modificar o limpiar una búsqueda, o alternar entre Compacto y Full cierra la vista rápida y cancela las vistas previas pendientes. Mueve de nuevo el cursor para abrir otra
 - No se abre cuando la ventana aparece bajo un cursor que no se ha movido (desde v1.19)
 
@@ -193,7 +194,7 @@ El menú permanece dentro del viewport, permite borrar el historial, navegar con
 En Completo, `Ctrl+H` también revela la búsqueda; en Compacto, alterna el historial directamente.
 
 ### Navegación con ratón
-- **Clic** — Pegar clip
+- **Clic**: En Full, el encabezado de la tarjeta selecciona el clip. Haz clic en el área central para pegar, o doble clic si así está configurado. Los botones del footer conservan sus acciones; el icono de la app de origen sigue filtrando por app. Compacto respeta su comportamiento de clic configurado
 - **Ctrl+Clic** — Alternar selección múltiple (modo por lotes)
 - **Mayús+Clic** — Selección de rango (modo por lotes)
 - **Clic derecho** — Abrir el menú contextual
