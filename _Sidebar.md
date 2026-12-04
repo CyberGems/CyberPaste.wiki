@@ -7,6 +7,7 @@
 
 **Primeros pasos**
 - [¿Cómo se usa CyberPaste?](How-Do-You-Use-es)
+- [Idiomas y localización](Languages-and-Localization-es)
 
 **Funciones principales**
 - [Motor del portapapeles](Clipboard-Engine-es)
@@ -35,6 +36,7 @@
 
 **Getting Started**
 - [How Do You Use CyberPaste?](How-Do-You-Use)
+- [Languages and localization](Languages-and-Localization)
 
 **Core Features**
 - [Clipboard Engine](Clipboard-Engine)
