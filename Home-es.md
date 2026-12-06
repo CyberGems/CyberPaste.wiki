@@ -20,7 +20,7 @@ Aquí puedes consultar las funciones y el uso detallado de CyberPaste.
 |---|---|
 | **Motor del portapapeles** | Contenido enriquecido: texto, código (HTML incluido), texto enriquecido (RTF), imágenes, enlaces y archivos |
 | **Modos de vista** | Modo Pantalla Completa (cuadrícula) y Modo Compacto (lista de alta densidad) |
-| **Modo Emojis** | Colección de emojis dedicada con búsqueda bilingüe y pegado instantáneo |
+| **Modo Emojis** | Colección de emojis dedicada con búsqueda en los seis idiomas de la interfaz y pegado instantáneo |
 | **Organización** | Carpetas, favoritos, anclaje y gestión por lotes |
 | **Acciones de IA** | Resumir, traducir, explicar código y corregir gramática |
 | **OCR** | Extrae texto de imágenes mediante Windows Media OCR |

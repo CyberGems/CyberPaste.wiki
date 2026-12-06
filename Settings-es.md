@@ -48,7 +48,7 @@ Atajos de ventana y barra de título.
 | **Ctrl+H** | Revelar la búsqueda y alternar el historial en Completo; alternar el historial en Compacto |
 
 ### Campos de texto
-Haz clic derecho en cualquier campo editable para abrir el menú contextual temático de CyberPaste. Ofrece Deshacer, Rehacer, Cortar, Copiar, Pegar, Seleccionar todo y Eliminar, cada uno con su icono y etiqueta en inglés o español. Las acciones se desactivan cuando no se pueden aplicar y siempre actúan solo sobre el campo que abrió el menú.
+Haz clic derecho en cualquier campo editable para abrir el menú contextual temático de CyberPaste. Ofrece Deshacer, Rehacer, Cortar, Copiar, Pegar, Seleccionar todo y Eliminar, cada uno con su icono y su etiqueta en todos los idiomas incluidos. Las acciones se desactivan cuando no se pueden aplicar y siempre actúan solo sobre el campo que abrió el menú.
 
 ### Otros
 | Opción | Descripción |

@@ -30,6 +30,7 @@ The following optional features use network requests:
 - **Startup update checks:** When enabled, CyberPaste contacts the GitHub Releases update feed at startup
 - **Manual update checks:** About → Check Now contacts GitHub Releases on demand
 - **Release-note requests:** Viewing release notes requests them from GitHub
+- **GitHub Star:** pressing Star in About, More or the tray uses your own GitHub CLI session to star the repository, or opens its page in your browser if the CLI is unavailable
 
 Destination servers can see your IP address.
 

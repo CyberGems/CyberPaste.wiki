@@ -48,7 +48,7 @@ Window and title-bar shortcuts.
 | **Ctrl+H** | Reveal search and toggle history in Full; toggle history in Compact |
 
 ### Text Fields
-Right-click any editable field to open CyberPaste's themed context menu. It offers Undo, Redo, Cut, Copy, Paste, Select all and Delete, each with an icon and an English or Spanish label. Actions are disabled when they cannot be applied, and every action applies only to the field that opened the menu.
+Right-click any editable field to open CyberPaste's themed context menu. It offers Undo, Redo, Cut, Copy, Paste, Select all and Delete, each with its icon and its label in every shipped language. Actions are disabled when they cannot be applied, and every action applies only to the field that opened the menu.
 
 ### Other
 | Setting | Description |

@@ -31,6 +31,7 @@ El contenido del usuario no se traduce. Los títulos de artículos, notas, nombr
 ## Reserva y limitaciones
 
 - Se usa el inglés cuando falta una traducción.
+- El alemán, el francés, el italiano y el portugués (Brasil) no tienen revisor nativo registrado, así que considera su redacción sin verificar.
 - Las fechas y los números siguen las reglas del idioma seleccionado cuando la app lo admite.
 - Las capturas del README y la wiki se mantienen en inglés y español. Son material de documentación, no una afirmación de que la interfaz solo admita dos idiomas.
 

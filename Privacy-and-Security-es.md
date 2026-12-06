@@ -30,6 +30,7 @@ Las siguientes funciones opcionales usan solicitudes de red:
 - **Comprobaciones al iniciar:** cuando están activadas, CyberPaste contacta con el feed de actualizaciones de GitHub Releases al arrancar
 - **Comprobaciones manuales:** Acerca de → Buscar ahora contacta con GitHub Releases cuando lo solicitas
 - **Solicitudes de notas de versión:** al consultar las notas de la versión se solicitan a GitHub
+- **Star en GitHub:** al pulsar Star en Acerca de, Más o la bandeja se usa tu propia sesión de GitHub CLI para marcar el repositorio; si la CLI no está disponible, se abre su página en el navegador
 
 Los servidores de destino pueden ver tu dirección IP.
 

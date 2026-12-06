@@ -31,6 +31,7 @@ User content is not translated. Article titles, notes, file names and clipboard 
 ## Fallback and limitations
 
 - English is used when a translation is missing.
+- German, French, Italian and Portuguese (Brazil) have no native reviewer on record, so treat their wording as unverified.
 - Dates and numbers follow the formatting rules of the selected language where the app supports them.
 - Screenshots in the README and wiki stay in English and Spanish. They are documentation assets, not a claim that the interface only supports two languages.
 

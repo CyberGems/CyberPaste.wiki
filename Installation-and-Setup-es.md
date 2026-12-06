@@ -67,8 +67,8 @@ Para continuar:
 ### Requisitos previos
 | Herramienta | Versión |
 |---|---|
-| **Node.js** | 18+ (CI usa Node 20) |
-| **Rust** | 1.77+ |
+| **Node.js** | 20.19+ (CI usa 20, 22 y 24 en distintos workflows) |
+| **Rust** | Estable actual (CI usa `dtolnay/rust-toolchain@stable`) |
 | **npm** | Se incluye con Node.js |
 
 ### Preparación

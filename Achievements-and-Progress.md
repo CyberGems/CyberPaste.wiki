@@ -39,7 +39,7 @@ The all-types achievement counts the five clip categories: text, code, image, UR
 
 ## Controls
 
-Open **Settings → Achievements & Progress** (or select **Logros** directly from the TitleBar **···** menu) to:
+Open **Settings → Achievements & Progress** (or select **Achievements** directly from the TitleBar **···** menu) to:
 
 - Disable progress collection without deleting existing progress
 - Disable achievement notifications separately
