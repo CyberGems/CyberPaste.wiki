@@ -94,7 +94,7 @@ CyberPaste descarta automáticamente los eventos vacíos de vaciado del portapap
 ### Cifrado en reposo
 La base de datos SQLite es un archivo estándar sin cifrar:
 - Se puede abrir con cualquier navegador de SQLite
-- Las claves de API de IA se protegen con DPAPI de Windows y se guardan con el prefijo `dpapi:` en `%APPDATA%\me.cybergems.cyberpaste\settings.json`; las claves antiguas en texto plano se migran al cargar los ajustes
+- Las claves de API de IA se protegen con DPAPI de Windows y se guardan con el prefijo `dpapi:` en `%APPDATA%\CyberPaste\settings.json`; las claves antiguas en texto plano se migran al cargar los ajustes
 - Para entornos sensibles, considera la protección a nivel de sistema operativo (BitLocker, permisos de cuenta de usuario estándar)
 
 ---

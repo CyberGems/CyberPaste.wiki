@@ -94,7 +94,7 @@ CyberPaste automatically discards empty clipboard-clear events, whitespace-only 
 ### Encryption at Rest
 The SQLite database is a standard, unencrypted file:
 - Can be opened with any SQLite browser
-- AI API keys are protected with Windows DPAPI and stored as `dpapi:` values in `%APPDATA%\me.cybergems.cyberpaste\settings.json`; legacy plaintext keys are migrated when the settings load
+- AI API keys are protected with Windows DPAPI and stored as `dpapi:` values in `%APPDATA%\CyberPaste\settings.json`; legacy plaintext keys are migrated when the settings load
 - For sensitive environments, consider OS-level protection (BitLocker, standard user account permissions)
 
 ---

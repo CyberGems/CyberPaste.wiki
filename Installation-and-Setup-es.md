@@ -141,10 +141,10 @@ Las actualizaciones internas no están disponibles en ediciones portable ni de t
 |---|---|
 | **Base de datos** | `%APPDATA%\CyberPaste\cyber_paste.db` |
 | **Imágenes** | `%APPDATA%\CyberPaste\images\` |
-| **Ajustes** | `%APPDATA%\me.cybergems.cyberpaste\settings.json` |
+| **Ajustes** | `%APPDATA%\CyberPaste\settings.json` |
 | **Registros** (compilaciones de release) | `%LOCALAPPDATA%\me.cybergems.cyberpaste\logs\` |
 
-> ℹ️ La base de datos y las imágenes viven bajo `CyberPaste`; el archivo de ajustes y los registros usan el identificador de app `me.cybergems.cyberpaste` (los directorios de datos y registros de Tauri). En compilaciones de depuración, los registros van a stdout/webview en lugar de a archivos.
+> ℹ️ La base de datos, las imágenes y el archivo de ajustes viven bajo `%APPDATA%\CyberPaste`, que es la carpeta de perfil propia de la app y lo único que [`get_data_dir()`](https://github.com/CyberGems/CyberPaste/blob/main/src-tauri/src/lib.rs) resuelve para los datos de perfil. Los registros son la excepción: usan el directorio de registros de Tauri bajo el identificador `me.cybergems.cyberpaste`. En compilaciones de depuración, los registros van a stdout/webview en lugar de a archivos.
 
 ---
 
@@ -160,11 +160,10 @@ Las actualizaciones internas no están disponibles en ediciones portable ni de t
 - La carpeta de instalación recordada (se guarda en el registro para restaurarla al reinstalar)
 
 ### Qué se conserva
-- Base de datos e imágenes (`%APPDATA%\CyberPaste`)
-- Ajustes (`%APPDATA%\me.cybergems.cyberpaste`)
+- Base de datos, imágenes y ajustes (`%APPDATA%\CyberPaste`)
 
 ### Entrada de inicio automático
 - Si desactivas **Iniciar con Windows** en Configuración antes de desinstalar, la entrada Run se elimina limpiamente
 - Si la opción estaba activada, la entrada bajo `HKCU\Software\Microsoft\Windows\CurrentVersion\Run` puede permanecer; elimínala manualmente (o vuelve a ejecutar la app antigua, desactívala y desinstala)
 
-> ⚠️ Para eliminar todos los datos, borra manualmente `%APPDATA%\CyberPaste` y `%APPDATA%\me.cybergems.cyberpaste` después de desinstalar.
+> ⚠️ Para eliminar todos los datos, borra manualmente `%APPDATA%\CyberPaste` después de desinstalar.

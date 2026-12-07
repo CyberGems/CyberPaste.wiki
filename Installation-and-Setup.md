@@ -141,10 +141,10 @@ In-app updates are unavailable in portable and app-store editions.
 |---|---|
 | **Database** | `%APPDATA%\CyberPaste\cyber_paste.db` |
 | **Images** | `%APPDATA%\CyberPaste\images\` |
-| **Settings** | `%APPDATA%\me.cybergems.cyberpaste\settings.json` |
+| **Settings** | `%APPDATA%\CyberPaste\settings.json` |
 | **Logs** (release builds) | `%LOCALAPPDATA%\me.cybergems.cyberpaste\logs\` |
 
-> ℹ️ The database and images live under `CyberPaste`; the settings file and logs use the app identifier `me.cybergems.cyberpaste` (Tauri's app data/log directories). In debug builds, logs go to stdout/webview instead of files.
+> ℹ️ The database, images and settings file live under `%APPDATA%\CyberPaste`, which is the app's own profile folder and the only place [`get_data_dir()`](https://github.com/CyberGems/CyberPaste/blob/main/src-tauri/src/lib.rs) resolves for profile data. Logs are the exception: they use Tauri's log directory under the app identifier `me.cybergems.cyberpaste`. In debug builds, logs go to stdout/webview instead of files.
 
 ---
 
@@ -160,11 +160,10 @@ In-app updates are unavailable in portable and app-store editions.
 - The remembered install folder (kept in the registry to restore on reinstall)
 
 ### What Is Kept
-- Database and images (`%APPDATA%\CyberPaste`)
-- Settings (`%APPDATA%\me.cybergems.cyberpaste`)
+- Database, images and settings (`%APPDATA%\CyberPaste`)
 
 ### Auto-Start Entry
 - If you disable **Start with Windows** in Settings before uninstalling, the Run entry is removed cleanly
 - If the toggle was ON, the entry under `HKCU\Software\Microsoft\Windows\CurrentVersion\Run` may remain; remove it manually (or re-run the old app, toggle OFF, uninstall)
 
-> ⚠️ To remove all data, manually delete `%APPDATA%\CyberPaste` and `%APPDATA%\me.cybergems.cyberpaste` after uninstalling.
+> ⚠️ To remove all data, manually delete `%APPDATA%\CyberPaste` after uninstalling.
