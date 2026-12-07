@@ -15,7 +15,7 @@ Funcionan desde cualquier aplicación:
 | Atajo | Acción | Configurable |
 |---|---|---|
 | **Ctrl+Shift+V** | Alternar la ventana del portapapeles | Sí (Configuración → General → Atajos) |
-| **Ctrl+M** | Alternar la vista Completa/Compacta | Sí (Configuración → General → Atajos) |
+| **Ctrl+M** | Alternar la vista Completa/COMPACT | Sí (Configuración → General → Atajos) |
 
 ---
 
@@ -26,10 +26,10 @@ Navega por los clips dentro de la ventana del portapapeles:
 | Atajo | Acción |
 |---|---|
 | **↑ ↓** | Navegar por los clips (dirección de la lista) |
-| **← →** | Moverse entre tarjetas (Modo Pantalla Completa) o cambiar de carpeta (Modo Compacto) |
-| **Mayús+↑ / Mayús+↓** | Ampliar la selección de rango arriba/abajo (Modo Compacto) |
+| **← →** | Moverse entre tarjetas (Modo Pantalla Completa) o cambiar de carpeta (COMPACT) |
+| **Mayús+↑ / Mayús+↓** | Ampliar la selección de rango arriba/abajo (COMPACT) |
 | **Mayús+← / Mayús+→** | Ampliar la selección de rango a izquierda/derecha (Modo Pantalla Completa) |
-| **Ctrl+← / Ctrl+→** | Cambiar de carpeta en ambos modos. En Compacto, `←` / `→` solos hacen lo mismo |
+| **Ctrl+← / Ctrl+→** | Cambiar de carpeta en ambos modos. En COMPACT, `←` / `→` solos hacen lo mismo |
 | **Intro** | Pegar el clip seleccionado |
 | **Ctrl+C** | Copiar el clip seleccionado al portapapeles (sin pegar) |
 | **Ctrl+Intro** | Copiar el clip seleccionado como texto plano (sin pegar) |
@@ -52,7 +52,7 @@ Realiza acciones sobre los clips seleccionados:
 | **Ctrl+P** | Anclar / desanclar la ventana (mantenerla abierta) |
 | **Ctrl+E** | Alternar la vista rápida al pasar el cursor |
 | **Alt+E** | Alternar el Modo Emojis |
-| **Ctrl+H** | Revelar la búsqueda y alternar el historial en Completo; alternar el historial en Compacto |
+| **Ctrl+H** | Revelar la búsqueda y alternar el historial en Completo; alternar el historial en COMPACT |
 | **Ctrl+R** | Restablecer tamaño de ventana |
 | **Alt+M** | Abrir el menú Más |
 | **Alt+L** | Bloquear la app ahora (cuando el bloqueo está activado) |
@@ -60,12 +60,12 @@ Realiza acciones sobre los clips seleccionados:
 | **Win+Arriba** | Maximizar la ventana (gesto de Windows) |
 | **Win+Abajo** | Restaurar una ventana maximizada o minimizar una ventana restaurada (gesto de Windows) |
 | **Alt+F4** | Salir de CyberPaste, incluso cuando la X la oculta o pregunta qué hacer |
-| **Ctrl+L** | Alternar el diseño Compacto |
+| **Ctrl+L** | Alternar el diseño COMPACT |
 | **Supr** | Eliminar el clip seleccionado |
 | **Ctrl+Z** | Deshacer la eliminación |
 | **Ctrl+A** | Seleccionar todos los clips (modo por lotes) |
 | **Ctrl+F** | Enfocar el campo de búsqueda |
-| **Ctrl+1 … Ctrl+9** | Pegar directamente el clip n.º N (Modo Compacto) |
+| **Ctrl+1 … Ctrl+9** | Pegar directamente el clip n.º N (COMPACT) |
 | **Mayús+F10 / tecla Menú contextual** | Abrir el menú contextual del clip seleccionado |
 | **Escape** | Limpiar la búsqueda / cerrar el modal / cerrar la ventana |
 
@@ -78,12 +78,12 @@ Realiza acciones sobre los clips seleccionados:
 | Atajo | Acción |
 |---|---|
 | **Ctrl+F** | Enfocar el cuadro de búsqueda |
-| **Ctrl+H** | Revelar la búsqueda y alternar el historial en Completo; alternar el historial en Compacto |
+| **Ctrl+H** | Revelar la búsqueda y alternar el historial en Completo; alternar el historial en COMPACT |
 | **Cualquier tecla al escribir** | Escribir para buscar (una tecla imprimible activa y rellena la búsqueda) |
 | **Ctrl+Retroceso** | Limpiar la búsqueda (mientras el campo está enfocado) |
 | **Escape** | Limpiar la consulta de búsqueda y después cerrar |
 
-Las búsquedas recientes se abren automáticamente debajo del campo de búsqueda enfocado en Completo y Compacto. Usa `↑` / `↓` para navegar, `Intro` para reutilizar una consulta y `Escape` para cerrar el menú y devolver el foco a la búsqueda.
+Las búsquedas recientes se abren automáticamente debajo del campo de búsqueda enfocado en Completo y COMPACT. Usa `↑` / `↓` para navegar, `Intro` para reutilizar una consulta y `Escape` para cerrar el menú y devolver el foco a la búsqueda.
 
 ---
 
@@ -93,8 +93,8 @@ Ajusta la vista y el zoom:
 
 | Atajo | Acción |
 |---|---|
-| **Ctrl+M** | Alternar entre Modo Pantalla Completa / Compacto |
-| **Ctrl+Rueda** | Ajustar el zoom de la cuadrícula en el Modo Pantalla Completa (0,6× – 1,75×) o la densidad de filas en el Modo Compacto (Pequeño / Mediano / Grande); el panel de detalles usa sus propios controles de zoom |
+| **Ctrl+M** | Alternar entre Modo Pantalla Completa / COMPACT |
+| **Ctrl+Rueda** | Ajustar el zoom de la cuadrícula en el Modo Pantalla Completa (0,6× – 1,75×) o la densidad de filas en COMPACT (Pequeño / Mediano / Grande); el panel de detalles usa sus propios controles de zoom |
 | **Ctrl+↑** | Aumentar el zoom de la cuadrícula en modo Completo en 10 puntos porcentuales, hasta el 175 % |
 | **Ctrl+↓** | Reducir el zoom de la cuadrícula en modo Completo en 10 puntos porcentuales, hasta el 60 % |
 

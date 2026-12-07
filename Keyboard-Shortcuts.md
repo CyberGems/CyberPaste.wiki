@@ -15,7 +15,7 @@ These work from any application:
 | Shortcut | Action | Configurable |
 |---|---|---|
 | **Ctrl+Shift+V** | Toggle clipboard window | Yes (Settings → General → Shortcuts) |
-| **Ctrl+M** | Toggle Full/Compact view | Yes (Settings → General → Shortcuts) |
+| **Ctrl+M** | Toggle Full/COMPACT view | Yes (Settings → General → Shortcuts) |
 
 ---
 
@@ -26,10 +26,10 @@ Navigate clips within the clipboard window:
 | Shortcut | Action |
 |---|---|
 | **↑ ↓** | Navigate clips (list direction) |
-| **← →** | Move between cards (Full Screen mode) or switch folders (Compact mode) |
-| **Shift+↑ / Shift+↓** | Extend range selection up/down (Compact mode) |
+| **← →** | Move between cards (Full Screen mode) or switch folders (COMPACT mode) |
+| **Shift+↑ / Shift+↓** | Extend range selection up/down (COMPACT mode) |
 | **Shift+← / Shift+→** | Extend range selection left/right (Full Screen mode) |
-| **Ctrl+← / Ctrl+→** | Switch folders in both modes. In Compact, `←` / `→` alone do the same |
+| **Ctrl+← / Ctrl+→** | Switch folders in both modes. In COMPACT, `←` / `→` alone do the same |
 | **Enter** | Paste selected clip |
 | **Ctrl+C** | Copy selected clip to clipboard (no paste) |
 | **Ctrl+Enter** | Copy selected clip as plain text (no paste) |
@@ -52,7 +52,7 @@ Perform actions on selected clips:
 | **Ctrl+P** | Pin / unpin the window (keep it open) |
 | **Ctrl+E** | Toggle hover peek |
 | **Alt+E** | Toggle Emoji Mode |
-| **Ctrl+H** | Reveal search and toggle history in Full; toggle history in Compact |
+| **Ctrl+H** | Reveal search and toggle history in Full; toggle history in COMPACT |
 | **Ctrl+R** | Reset window size |
 | **Alt+M** | Open the More menu |
 | **Alt+L** | Lock the app now (when App Lock is enabled) |
@@ -60,12 +60,12 @@ Perform actions on selected clips:
 | **Win+Up** | Maximize the window (Windows gesture) |
 | **Win+Down** | Restore a maximized window or minimize a restored window (Windows gesture) |
 | **Alt+F4** | Exit CyberPaste, even when the X hides it or asks what to do |
-| **Ctrl+L** | Toggle the Compact layout |
+| **Ctrl+L** | Toggle the COMPACT layout |
 | **Delete** | Delete selected clip |
 | **Ctrl+Z** | Undo delete |
 | **Ctrl+A** | Select all clips (bulk mode) |
 | **Ctrl+F** | Focus search input |
-| **Ctrl+1 … Ctrl+9** | Paste clip #N directly (Compact mode) |
+| **Ctrl+1 … Ctrl+9** | Paste clip #N directly (COMPACT mode) |
 | **Shift+F10 / Context Menu key** | Open the selected clip's context menu |
 | **Escape** | Clear search / close modal / close window |
 
@@ -78,12 +78,12 @@ Perform actions on selected clips:
 | Shortcut | Action |
 |---|---|
 | **Ctrl+F** | Focus search box |
-| **Ctrl+H** | Reveal search and toggle history in Full; toggle history in Compact |
+| **Ctrl+H** | Reveal search and toggle history in Full; toggle history in COMPACT |
 | **Any typing** | Type-to-search (a printable key activates and fills the search) |
 | **Ctrl+Backspace** | Clear search (while search is focused) |
 | **Escape** | Clear search query, then close |
 
-Recent searches open automatically below the focused search field in Full and Compact. Use `↑` / `↓` to navigate, `Enter` to reuse a query, and `Escape` to close the menu and restore search focus.
+Recent searches open automatically below the focused search field in Full and COMPACT. Use `↑` / `↓` to navigate, `Enter` to reuse a query, and `Escape` to close the menu and restore search focus.
 
 ---
 
@@ -93,8 +93,8 @@ Adjust the view and zoom:
 
 | Shortcut | Action |
 |---|---|
-| **Ctrl+M** | Toggle Full / Compact mode |
-| **Ctrl+Wheel** | Adjust grid zoom in Full Screen mode (0.6× – 1.75×) or row density in Compact mode (Small / Medium / Large); the detail panel uses its own zoom controls |
+| **Ctrl+M** | Toggle Full / COMPACT mode |
+| **Ctrl+Wheel** | Adjust grid zoom in Full Screen mode (0.6× – 1.75×) or row density in COMPACT mode (Small / Medium / Large); the detail panel uses its own zoom controls |
 | **Ctrl+↑** | Increase Full-mode grid zoom by 10 percentage points, up to 175% |
 | **Ctrl+↓** | Decrease Full-mode grid zoom by 10 percentage points, down to 60% |
 

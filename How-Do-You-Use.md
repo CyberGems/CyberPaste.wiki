@@ -20,7 +20,7 @@ Choose your language. The interface changes immediately, and any example clips y
 
 ### 2. Appearance
 
-Choose CyberPaste, Gray, Light or System. The theme applies immediately throughout the assistant. Select Compact for a dense list or Full for a grid; the two schematic previews show the layouts without adding more controls.
+Choose CyberPaste, Gray, Light or System. The theme applies immediately throughout the assistant. Select COMPACT for a dense list or Full for a grid; the two schematic previews show the layouts without adding more controls.
 
 ![Live theme selection and equally sized schematic view previews](https://raw.githubusercontent.com/CyberGems/CyberPaste/main/docs/screenshots/onboarding-appearance-en.png)
 
@@ -116,7 +116,7 @@ You want the history out of your way until the exact second you need it.
 
 1. Keep the global hotkey `Ctrl+Shift+V` for instant recall from any app.
 2. Turn on **auto-paste** so selecting a clip types it straight into the active window.
-3. Try **Compact Mode** if you prefer a dense list over the full grid.
+3. Try **COMPACT Mode** if you prefer a dense list over the full grid.
 
 Tip: Space opens the action menu for the selected clip, so you can work fully from the keyboard.
 

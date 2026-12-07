@@ -2,7 +2,7 @@
 
 # Settings
 
-CyberPaste is configured through an organized multi-tab Settings window: **General**, **Clipboard**, **Notifications**, **Compact Mode**, **Full Screen Mode**, **Security**, **Folders**, **AI**, **Backup & Data**, and **Achievements & Progress**. Changes are saved automatically, and the search box at the top finds settings across every tab.
+CyberPaste is configured through an organized multi-tab Settings window: **General**, **Clipboard**, **Notifications**, **COMPACT Mode**, **Full Screen Mode**, **Security**, **Folders**, **AI**, **Backup & Data**, and **Achievements & Progress**. Changes are saved automatically, and the search box at the top finds settings across every tab.
 
 ---
 
@@ -17,7 +17,7 @@ CyberPaste is configured through an organized multi-tab Settings window: **Gener
 | **Start with Windows** | Auto-launch at sign-in |
 | **Title Bar Animations** | Animated title bar effects |
 | **Hide when focus is lost** | Hide the window after a click outside it. Pinning the window keeps it open |
-| **Window position** | Shared by both views: Smart (default), Cursor or Caret. Positions Compact and chooses the display for Full |
+| **Window position** | Shared by both views: Smart (default), Cursor or Caret. Positions COMPACT and chooses the display for Full |
 
 ### Sounds
 | Setting | Description |
@@ -29,7 +29,7 @@ CyberPaste is configured through an organized multi-tab Settings window: **Gener
 | Setting | Description |
 |---|---|
 | **Toggle window** | Main hotkey (default: Ctrl+Shift+V) |
-| **View mode toggle** | Switch Full/Compact (default: Ctrl+M) |
+| **View mode toggle** | Switch Full/COMPACT (default: Ctrl+M) |
 
 Window and title-bar shortcuts.
 
@@ -42,10 +42,10 @@ Window and title-bar shortcuts.
 | **Alt+F4** | Exit CyberPaste |
 | **Win+Up** | Maximize the window (Windows gesture) |
 | **Win+Down** | Restore or minimize the window (Windows gesture) |
-| **Ctrl+L** | Toggle Compact layout |
-| **Ctrl+← / Ctrl+→** | Switch folders in Full and Compact |
-| **← / →** | Switch folders in Compact |
-| **Ctrl+H** | Reveal search and toggle history in Full; toggle history in Compact |
+| **Ctrl+L** | Toggle COMPACT layout |
+| **Ctrl+← / Ctrl+→** | Switch folders in Full and COMPACT |
+| **← / →** | Switch folders in COMPACT |
+| **Ctrl+H** | Reveal search and toggle history in Full; toggle history in COMPACT |
 
 ### Text Fields
 Right-click any editable field to open CyberPaste's themed context menu. It offers Undo, Redo, Cut, Copy, Paste, Select all and Delete, each with its icon and its label in every shipped language. Actions are disabled when they cannot be applied, and every action applies only to the field that opened the menu.
@@ -111,7 +111,7 @@ While the pause is active, this tab shows a banner with the resume time (or "Unt
 
 ---
 
-## Compact Mode
+## COMPACT Mode
 
 | Setting | Description |
 |---|---|

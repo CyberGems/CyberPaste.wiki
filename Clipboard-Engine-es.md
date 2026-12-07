@@ -127,7 +127,7 @@ Cada clip guarda:
 
 La búsqueda es una consulta SQL paginada contra la base de datos local:
 - Coincidencia `LIKE` sin distinción de mayúsculas sobre `text_preview` y `content`
-- Filtrado por tipo en el servidor en el Modo Pantalla Completa (en el cliente en el Modo Compacto)
+- Filtrado por tipo en el servidor en el Modo Pantalla Completa (en el cliente en COMPACT)
 - Resultados paginados (limit/offset) con carga diferida de solo la vista previa para contenido grande
 - Desplazamiento virtual en la interfaz para listas fluidas
 

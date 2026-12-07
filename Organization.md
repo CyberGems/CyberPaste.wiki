@@ -64,7 +64,7 @@ Select multiple clips for bulk operations:
 ### Bulk Actions
 The bulk action bar appears with the selection count ("N clips selected"):
 
-| Action | Full Screen Mode | Compact Mode |
+| Action | Full Screen Mode | COMPACT Mode |
 |---|---|---|
 | **Move to folder** | ✅ | ✅ |
 | **Delete** | ✅ | ✅ |
@@ -115,10 +115,10 @@ Open the editor to modify clip content:
 
 ## Clip Numbering
 
-Clips can show a sequential number on cards/rows. Configurable in Settings → Compact Mode → Layout & Navigation:
+Clips can show a sequential number on cards/rows. Configurable in Settings → COMPACT Mode → Layout & Navigation:
 - **Positional** — The clip's position in the list (1 is the newest)
 - **Countdown** — Numbering from the history limit down
-- The numbers also drive `Ctrl+1 … Ctrl+9` quick paste in Compact mode
+- The numbers also drive `Ctrl+1 … Ctrl+9` quick paste in COMPACT mode
 
 ---
 

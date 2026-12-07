@@ -14,7 +14,7 @@ Full Screen Mode presents clips in a responsive multi-column grid with rich visu
 - **Work-area fullscreen** — The window fills the monitor's entire work area, so taskbars docked on any edge stay visible and clickable
 - **Flush presentation** — No side margins and square corners while filled; Mica/acrylic vibrancy still applies
 - **Fixed size** — The grid always fills the work area; the window is not user-resizable in Full Screen mode and has no maximize button
-- **Monitor selection**: On opening, Full uses the shared window-position preference in General settings. Smart (the default) prefers the active text caret, then the mouse pointer, then the active window; Cursor follows the mouse, and Caret prefers the text caret, then the active window. Switching from Compact to Full keeps the current window's monitor
+- **Monitor selection**: On opening, Full uses the shared window-position preference in General settings. Smart (the default) prefers the active text caret, then the mouse pointer, then the active window; Cursor follows the mouse, and Caret prefers the text caret, then the active window. Switching from COMPACT to Full keeps the current window's monitor
 - **Hide on outside click** — With *Hide when focus is lost* enabled, only clicks outside the work area (taskbar, another monitor or another app) hide the window; clicking inside the grid keeps it open
 
 ### Layout
@@ -48,12 +48,12 @@ Hover over a card to see an expanded preview without opening the clip. Toggle ho
 - **Images** — High-res preview with metadata (dimensions, file size), scaled up to 1280×800 px fitting the natural aspect ratio
 - **Text eligibility**: Opens only when the complete text does not fit the card, measured with the card's actual font, wrapping and available space
 - **Complete text**: Loads the full clip on hover, rather than the abbreviated list preview. Long content uses the available clip-section height; move into the peek and use the wheel to keep reading
-- **Typeface**: Plain and rich text use the same Segoe UI typeface as Compact; code keeps its monospaced font
-- **Title bar**: Remains sharp and outside the peek's background blur in both Compact and Full
+- **Typeface**: Plain and rich text use the same Segoe UI typeface as COMPACT; code keeps its monospaced font
+- **Title bar**: Remains sharp and outside the peek's background blur in both COMPACT and Full
 - **Positioning**: Text starts at the top of the clip section; images center on the card. Both stay within the viewport
 - **Dismiss**: Image peeks close after a short pointer move, even inside the preview. Text stays open while moving or scrolling inside it; move away or press Escape to close
 - **Reopen**: After dismissing a peek, leave its source card and reenter to show it again. Moving between the content, header and footer stays within the same visit
-- **Navigation**: Changing folders, editing or clearing a search, or switching between Compact and Full closes the peek and cancels pending previews. Move the pointer again to open a new peek
+- **Navigation**: Changing folders, editing or clearing a search, or switching between COMPACT and Full closes the peek and cancels pending previews. Move the pointer again to open a new peek
 - Does not open when the window appears under an unmoved cursor (since v1.19)
 
 ### Grid Settings
@@ -75,12 +75,12 @@ When enabled, the title bar shows a cycling **keyboard shortcut hints** badge (`
 
 ---
 
-## Compact Mode
+## COMPACT Mode
 
-Compact Mode provides a high-density list for maximum clip visibility.
+COMPACT Mode provides a high-density list for maximum clip visibility.
 
 ### Window Behavior
-- **Floating panel** — Unlike Full Screen mode, Compact stays a resizable, freely positioned window (maximize with `Win+Up`), with rounded corners and configurable caret/cursor placement
+- **Floating panel** — Unlike Full Screen mode, COMPACT stays a resizable, freely positioned window (maximize with `Win+Up`), with rounded corners and configurable caret/cursor placement
 
 ### Layout
 - **Single-column list** — Maximum clips visible at once
@@ -96,7 +96,7 @@ Two folder navigation styles:
 
 Folder strips use smooth wheel scrolling with normalized line and page deltas, clamped at the folder boundaries. Hover effects and tooltips are suppressed until scrolling settles.
 
-The Compact footer keeps Enter-to-paste and Esc-to-hide fixed.
+The COMPACT footer keeps Enter-to-paste and Esc-to-hide fixed.
 
 - The center line slowly rotates type-to-search, folder arrows, hover peek, and density zoom shortcuts in the same muted text.
 - When filters (such as type or source application) are active, the footer displays combined active filter badges alongside the filtered clip count.
@@ -105,7 +105,7 @@ The Compact footer keeps Enter-to-paste and Esc-to-hide fixed.
 ### Clip Rows
 Each row displays:
 - **Content preview** — Single-line text or thumbnail
-- **Type icon** — Compact content type indicator
+- **Type icon** — COMPACT content type indicator
 - **Source icon** — Small application icon
 - **Timestamp** — Relative time (e.g., "2m ago") in a reserved column so type and source icons stay aligned
 - **Clip number** — Small sequential number
@@ -117,14 +117,14 @@ Hover over a row to see an expanded preview without opening the clip. Toggle hov
 - **Text eligibility**: Opens only when the complete text does not fit the single-line row. The check uses the actual font and available text width, including the space left by the sidebar and row icons
 - **Complete text**: Loads the full clip on hover, rather than the abbreviated list preview. Line breaks remain visible inside the peek
 - **Typeface**: Plain and rich text use the same Segoe UI typeface as the rows and Full-mode text peeks; code keeps its monospaced font
-- **Title bar**: Remains sharp and outside the peek's background blur in both Compact and Full
+- **Title bar**: Remains sharp and outside the peek's background blur in both COMPACT and Full
 - **Reading**: Move into the text peek and use the wheel to read long content. It stays open while the pointer is inside
 - **Images**: Shows a larger preview. A short pointer move closes it, even when the pointer is inside the preview
 - **Dismiss**: Move away from a text peek or press Escape to close it
 - **Reopen**: Leave the source row and reenter to show the same peek again. Moving between the thumbnail, text and action icons within that row does not reenable it
-- **Navigation**: Changing folders, editing or clearing a search, or switching between Compact and Full closes the peek and cancels pending previews. Move the pointer again to open a new peek
+- **Navigation**: Changing folders, editing or clearing a search, or switching between COMPACT and Full closes the peek and cancels pending previews. Move the pointer again to open a new peek
 
-### Compact Settings
+### COMPACT Settings
 | Setting | Description |
 |---|---|
 | **Row height** | Height of each clip row |
@@ -143,7 +143,7 @@ Hover over a row to see an expanded preview without opening the clip. Toggle hov
 ## Switching Between Modes
 
 ### Keyboard Shortcut
-Press `Ctrl+M` to toggle between Full and Compact modes.
+Press `Ctrl+M` to toggle between Full and COMPACT modes.
 
 ### Morph Transition
 Switching between views animates the window resize (~200 ms ease) behind a dimmed backdrop that fades in and out:
@@ -181,8 +181,8 @@ Click a chip to filter. The chip shows a live count of matching clips. Since v1.
 | Key | Action |
 |---|---|
 | **↑ ↓** | Navigate clips (list direction) |
-| **← →** | Move between cards (Full) or switch folders (Compact) |
-| **Ctrl+← / Ctrl+→** | Switch folders in both modes. In Compact, `←` / `→` alone do the same |
+| **← →** | Move between cards (Full) or switch folders (COMPACT) |
+| **Ctrl+← / Ctrl+→** | Switch folders in both modes. In COMPACT, `←` / `→` alone do the same |
 | **Enter** | Paste selected clip |
 | **Space** | Open the selected clip's action menu |
 | **I** | Toggle the detail panel |
@@ -190,12 +190,12 @@ Click a chip to filter. The chip shows a live count of matching clips. Since v1.
 | **Home / End** | Jump to first / last clip |
 
 ### Search History
-Recent searches open automatically below the focused field in Full and Compact.
+Recent searches open automatically below the focused field in Full and COMPACT.
 The menu stays within the viewport, supports clear-history, keyboard navigation and outside-click dismissal, and restores search focus with Escape.
-In Full, `Ctrl+H` also reveals search; in Compact, it toggles history directly.
+In Full, `Ctrl+H` also reveals search; in COMPACT, it toggles history directly.
 
 ### Mouse Navigation
-- **Click**: In Full, the card header selects the clip. Click the central content area to paste, or double-click there if configured. Footer buttons keep their actions; the source-app icon still filters by app. Compact follows its configured click behavior
+- **Click**: In Full, the card header selects the clip. Click the central content area to paste, or double-click there if configured. Footer buttons keep their actions; the source-app icon still filters by app. COMPACT follows its configured click behavior
 - **Ctrl+Click** — Multi-select toggle (bulk mode)
 - **Shift+Click** — Range select (bulk mode)
 - **Right-click** — Open context menu

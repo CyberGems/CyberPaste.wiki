@@ -20,7 +20,7 @@ Elige tu idioma. La interfaz cambia al instante y los clips de ejemplo que inclu
 
 ### 2. Apariencia
 
-Elige CyberPaste, Gris, Claro o Sistema. El tema se aplica inmediatamente a todo el asistente. Selecciona Compacta para una lista densa o Completa para una cuadrícula; los dos esquemas muestran las vistas sin añadir más controles.
+Elige CyberPaste, Gris, Claro o Sistema. El tema se aplica inmediatamente a todo el asistente. Selecciona COMPACT para una lista densa o Completa para una cuadrícula; los dos esquemas muestran las vistas sin añadir más controles.
 
 ![Selección de tema en vivo y esquemas de las vistas con la misma altura](https://raw.githubusercontent.com/CyberGems/CyberPaste/main/docs/screenshots/onboarding-appearance-es.png)
 
@@ -116,7 +116,7 @@ Quieres que el historial no estorbe hasta el segundo exacto en que lo necesitas.
 
 1. Mantén el atajo global `Ctrl+Shift+V` para recuperarlo al instante desde cualquier app.
 2. Activa el **pegado automático** para que al seleccionar un clip se escriba directamente en la ventana activa.
-3. Prueba el **Modo Compacto** si prefieres una lista densa a la cuadrícula completa.
+3. Prueba el **COMPACT** si prefieres una lista densa a la cuadrícula completa.
 
 Consejo: Espacio abre el menú de acciones del clip seleccionado, así que puedes trabajar por completo desde el teclado.
 

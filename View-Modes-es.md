@@ -14,7 +14,7 @@ El Modo Pantalla Completa presenta los clips en una cuadrícula adaptable de var
 - **Pantalla completa del área de trabajo** — La ventana ocupa todo el área de trabajo del monitor, de modo que las barras de tareas acopladas a cualquier borde siguen visibles y se puede hacer clic en ellas
 - **Presentación al ras** — Sin márgenes laterales y con esquinas rectas mientras está llena; se mantiene la transparencia Mica/acrylic
 - **Tamaño fijo** — La cuadrícula llena siempre el área de trabajo; la ventana no la puede redimensionar el usuario en el Modo Pantalla Completa y no tiene botón de maximizar
-- **Elección de monitor**: Al abrirse, Full usa la preferencia común de posición de General. Inteligente (predeterminado) prioriza el cursor de escritura, después el ratón y por último la ventana activa; Cursor sigue al ratón y Caret prioriza el cursor de escritura y después la ventana activa. Al pasar de Compacto a Full se conserva el monitor de la ventana actual
+- **Elección de monitor**: Al abrirse, Full usa la preferencia común de posición de General. Inteligente (predeterminado) prioriza el cursor de escritura, después el ratón y por último la ventana activa; Cursor sigue al ratón y Caret prioriza el cursor de escritura y después la ventana activa. Al pasar de COMPACT a Full se conserva el monitor de la ventana actual
 - **Ocultar al hacer clic fuera** — Con *Ocultar al perder el foco* activado, solo los clics fuera del área de trabajo (barra de tareas, otro monitor u otra app) ocultan la ventana; hacer clic dentro de la cuadrícula la mantiene abierta
 
 ### Diseño
@@ -48,12 +48,12 @@ Pasa el cursor por una tarjeta para ver una vista previa ampliada sin abrir el c
 - **Imágenes** — Vista previa de alta resolución con metadatos (dimensiones, tamaño de archivo), ampliada hasta 1280×800 px respetando la proporción natural
 - **Cuándo aparece el texto**: Solo se abre cuando el texto completo no cabe en la tarjeta, midiendo la fuente, el ajuste de líneas y el espacio disponible reales
 - **Texto completo**: Carga el clip completo al pasar el cursor, en lugar de la vista previa abreviada de la lista. El contenido largo aprovecha la altura disponible de la sección de clips; entra en la vista rápida y usa la rueda para seguir leyendo
-- **Tipografía**: El texto plano y enriquecido usan Segoe UI, igual que Compacto; el código conserva su fuente monoespaciada
-- **Barra de título**: Permanece nítida y fuera del desenfoque de fondo de la vista rápida, tanto en Compacto como en Full
+- **Tipografía**: El texto plano y enriquecido usan Segoe UI, igual que COMPACT; el código conserva su fuente monoespaciada
+- **Barra de título**: Permanece nítida y fuera del desenfoque de fondo de la vista rápida, tanto en COMPACT como en Full
 - **Posicionamiento**: El texto comienza en la parte superior de la sección de clips y las imágenes se centran en la tarjeta. Ambos permanecen dentro de la ventana
 - **Cerrar**: Las imágenes se ocultan al mover un poco el cursor, incluso sobre la vista previa. El texto permanece abierto al mover el cursor y desplazarse dentro de la vista previa; para cerrarlo, retira el cursor o pulsa Escape
 - **Volver a abrir**: Tras cerrar una vista rápida, sal de su tarjeta de origen y vuelve a entrar para verla de nuevo. Pasar entre el contenido, el encabezado y el footer sigue siendo la misma visita
-- **Navegación**: Cambiar de carpeta, modificar o limpiar una búsqueda, o alternar entre Compacto y Full cierra la vista rápida y cancela las vistas previas pendientes. Mueve de nuevo el cursor para abrir otra
+- **Navegación**: Cambiar de carpeta, modificar o limpiar una búsqueda, o alternar entre COMPACT y Full cierra la vista rápida y cancela las vistas previas pendientes. Mueve de nuevo el cursor para abrir otra
 - No se abre cuando la ventana aparece bajo un cursor que no se ha movido (desde v1.19)
 
 ### Ajustes de la cuadrícula
@@ -75,12 +75,12 @@ Cuando está activado, la barra de título muestra una insignia que rota **pista
 
 ---
 
-## Modo Compacto
+## COMPACT
 
-El Modo Compacto ofrece una lista de alta densidad para ver el máximo número de clips.
+COMPACT ofrece una lista de alta densidad para ver el máximo número de clips.
 
 ### Comportamiento de la ventana
-- **Panel flotante** — A diferencia del Modo Pantalla Completa, Compacto sigue siendo una ventana redimensionable y libremente colocable (maximizar con `Win+Arriba`), con esquinas redondeadas y posición configurable junto al cursor o al caret
+- **Panel flotante** — A diferencia del Modo Pantalla Completa, COMPACT sigue siendo una ventana redimensionable y libremente colocable (maximizar con `Win+Arriba`), con esquinas redondeadas y posición configurable junto al cursor o al caret
 
 ### Diseño
 - **Lista de una sola columna** — Máximo de clips visibles a la vez
@@ -96,7 +96,7 @@ Dos estilos de navegación por carpetas:
 
 Las tiras de carpetas usan desplazamiento suave con deltas normalizados de línea y página, limitado a los bordes de la lista de carpetas. Los efectos al pasar el cursor y los tooltips se suprimen hasta que termina el desplazamiento.
 
-El pie del Modo Compacto mantiene fijas las indicaciones de Intro para pegar y Esc para ocultar.
+El pie de COMPACT mantiene fijas las indicaciones de Intro para pegar y Esc para ocultar.
 
 - La línea central rota lentamente las pistas de escribir para buscar, flechas de carpeta, vista rápida y zoom de densidad con el mismo texto discreto.
 - Cuando hay filtros activos (por tipo o aplicación de origen), el pie muestra insignias combinadas de los filtros activos junto al recuento de clips filtrados.
@@ -117,14 +117,14 @@ Pasa el cursor por una fila para ver una vista previa ampliada sin abrir el clip
 - **Cuándo aparece el texto**: Solo se abre cuando el texto completo no cabe en la fila de una sola línea. La comprobación usa la fuente y el ancho de texto reales, incluido el espacio que dejan la barra lateral y los iconos de la fila
 - **Texto completo**: Carga el clip completo al pasar el cursor, en lugar de la vista previa abreviada de la lista. Los saltos de línea se conservan dentro de la vista rápida
 - **Tipografía**: El texto plano y enriquecido usan Segoe UI, igual que las filas y las vistas rápidas de texto de Full; el código conserva su fuente monoespaciada
-- **Barra de título**: Permanece nítida y fuera del desenfoque de fondo de la vista rápida, tanto en Compacto como en Full
+- **Barra de título**: Permanece nítida y fuera del desenfoque de fondo de la vista rápida, tanto en COMPACT como en Full
 - **Lectura**: Entra en la vista rápida de texto y usa la rueda para leer contenido largo. Permanece abierta mientras el cursor esté dentro
 - **Imágenes**: Muestra una vista previa ampliada. Se cierra al mover un poco el cursor, incluso dentro de la vista previa
 - **Cerrar**: Retira el cursor de la vista rápida de texto o pulsa Escape para cerrarla
 - **Volver a abrir**: Sal de la fila de origen y vuelve a entrar para mostrar de nuevo la misma vista rápida. Pasar entre la miniatura, el texto y los iconos de acciones dentro de esa fila no la reactiva
-- **Navegación**: Cambiar de carpeta, modificar o limpiar una búsqueda, o alternar entre Compacto y Full cierra la vista rápida y cancela las vistas previas pendientes. Mueve de nuevo el cursor para abrir otra
+- **Navegación**: Cambiar de carpeta, modificar o limpiar una búsqueda, o alternar entre COMPACT y Full cierra la vista rápida y cancela las vistas previas pendientes. Mueve de nuevo el cursor para abrir otra
 
-### Ajustes del Modo Compacto
+### Ajustes de COMPACT
 | Opción | Descripción |
 |---|---|
 | **Altura de fila** | Altura de cada fila de clip |
@@ -143,7 +143,7 @@ Pasa el cursor por una fila para ver una vista previa ampliada sin abrir el clip
 ## Cambiar entre modos
 
 ### Atajo de teclado
-Pulsa `Ctrl+M` para alternar entre los modos Pantalla Completa y Compacto.
+Pulsa `Ctrl+M` para alternar entre los modos Pantalla Completa y COMPACT.
 
 ### Transición morph
 El cambio entre vistas anima el redimensionado de la ventana (~200 ms con easing) tras un fondo atenuado que aparece y se desvanece:
@@ -181,8 +181,8 @@ Haz clic en un chip para filtrar. El chip muestra un recuento en vivo de las coi
 | Tecla | Acción |
 |---|---|
 | **↑ ↓** | Navegar por los clips (dirección de la lista) |
-| **← →** | Moverse entre tarjetas (Completo) o cambiar de carpeta (Compacto) |
-| **Ctrl+← / Ctrl+→** | Cambiar de carpeta en ambos modos. En Compacto, `←` / `→` solos hacen lo mismo |
+| **← →** | Moverse entre tarjetas (Completo) o cambiar de carpeta (COMPACT) |
+| **Ctrl+← / Ctrl+→** | Cambiar de carpeta en ambos modos. En COMPACT, `←` / `→` solos hacen lo mismo |
 | **Intro** | Pegar el clip seleccionado |
 | **Espacio** | Abrir el menú de acciones del clip seleccionado |
 | **I** | Alternar el panel de detalles |
@@ -190,12 +190,12 @@ Haz clic en un chip para filtrar. El chip muestra un recuento en vivo de las coi
 | **Inicio / Fin** | Saltar al primer / último clip |
 
 ### Historial de búsqueda
-Las búsquedas recientes se abren automáticamente debajo del campo enfocado en Completo y Compacto.
+Las búsquedas recientes se abren automáticamente debajo del campo enfocado en Completo y COMPACT.
 El menú permanece dentro del viewport, permite borrar el historial, navegar con el teclado y cerrarlo al hacer clic fuera, y devuelve el foco a la búsqueda con `Escape`.
-En Completo, `Ctrl+H` también revela la búsqueda; en Compacto, alterna el historial directamente.
+En Completo, `Ctrl+H` también revela la búsqueda; en COMPACT, alterna el historial directamente.
 
 ### Navegación con ratón
-- **Clic**: En Full, el encabezado de la tarjeta selecciona el clip. Haz clic en el área central para pegar, o doble clic si así está configurado. Los botones del footer conservan sus acciones; el icono de la app de origen sigue filtrando por app. Compacto respeta su comportamiento de clic configurado
+- **Clic**: En Full, el encabezado de la tarjeta selecciona el clip. Haz clic en el área central para pegar, o doble clic si así está configurado. Los botones del footer conservan sus acciones; el icono de la app de origen sigue filtrando por app. COMPACT respeta su comportamiento de clic configurado
 - **Ctrl+Clic** — Alternar selección múltiple (modo por lotes)
 - **Mayús+Clic** — Selección de rango (modo por lotes)
 - **Clic derecho** — Abrir el menú contextual

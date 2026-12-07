@@ -2,7 +2,7 @@
 
 # Configuración
 
-CyberPaste se configura desde una ventana de Configuración organizada en pestañas: **General**, **Portapapeles**, **Notificaciones**, **Modo Compacto**, **Modo Pantalla Completa**, **Seguridad**, **Carpetas**, **IA**, **Respaldo y Datos** y **Logros y progreso**. Los cambios se guardan automáticamente y el cuadro de búsqueda de la parte superior encuentra opciones en todas las pestañas.
+CyberPaste se configura desde una ventana de Configuración organizada en pestañas: **General**, **Portapapeles**, **Notificaciones**, **COMPACT**, **Modo Pantalla Completa**, **Seguridad**, **Carpetas**, **IA**, **Respaldo y Datos** y **Logros y progreso**. Los cambios se guardan automáticamente y el cuadro de búsqueda de la parte superior encuentra opciones en todas las pestañas.
 
 ---
 
@@ -17,7 +17,7 @@ CyberPaste se configura desde una ventana de Configuración organizada en pesta�
 | **Iniciar con Windows** | Arranca automáticamente al iniciar sesión |
 | **Animación de barra de título** | Efectos animados en la barra de título |
 | **Ocultar al perder el foco** | Oculta la ventana tras un clic fuera de ella. Fijar la ventana la mantiene abierta |
-| **Posición de la ventana** | Común a ambas vistas: Inteligente (predeterminado), Cursor o Caret. Ubica Compacto y elige el monitor de Completo |
+| **Posición de la ventana** | Común a ambas vistas: Inteligente (predeterminado), Cursor o Caret. Ubica COMPACT y elige el monitor de Completo |
 
 ### Sonidos
 | Opción | Descripción |
@@ -29,7 +29,7 @@ CyberPaste se configura desde una ventana de Configuración organizada en pesta�
 | Opción | Descripción |
 |---|---|
 | **Alternar ventana** | Atajo principal (predeterminado: Ctrl+Shift+V) |
-| **Alternar modo de vista** | Cambia entre Completo y Compacto (predeterminado: Ctrl+M) |
+| **Alternar modo de vista** | Cambia entre Completo y COMPACT (predeterminado: Ctrl+M) |
 
 Atajos de ventana y barra de título.
 
@@ -42,10 +42,10 @@ Atajos de ventana y barra de título.
 | **Alt+F4** | Salir de CyberPaste |
 | **Win+Arriba** | Maximizar la ventana (gesto de Windows) |
 | **Win+Abajo** | Restaurar o minimizar la ventana (gesto de Windows) |
-| **Ctrl+L** | Alternar el diseño Compacto |
-| **Ctrl+← / Ctrl+→** | Cambiar de carpeta en Completo y Compacto |
-| **← / →** | Cambiar de carpeta en Compacto |
-| **Ctrl+H** | Revelar la búsqueda y alternar el historial en Completo; alternar el historial en Compacto |
+| **Ctrl+L** | Alternar el diseño COMPACT |
+| **Ctrl+← / Ctrl+→** | Cambiar de carpeta en Completo y COMPACT |
+| **← / →** | Cambiar de carpeta en COMPACT |
+| **Ctrl+H** | Revelar la búsqueda y alternar el historial en Completo; alternar el historial en COMPACT |
 
 ### Campos de texto
 Haz clic derecho en cualquier campo editable para abrir el menú contextual temático de CyberPaste. Ofrece Deshacer, Rehacer, Cortar, Copiar, Pegar, Seleccionar todo y Eliminar, cada uno con su icono y su etiqueta en todos los idiomas incluidos. Las acciones se desactivan cuando no se pueden aplicar y siempre actúan solo sobre el campo que abrió el menú.
@@ -111,7 +111,7 @@ Mientras la pausa está activa, esta pestaña muestra un banner con la hora de r
 
 ---
 
-## Modo Compacto
+## COMPACT
 
 | Opción | Descripción |
 |---|---|

@@ -119,7 +119,7 @@ CyberPaste uses the Tauri updater. Tauri verifies updater-package signatures, wh
 
 ### How It Works
 Update checks are opt-in. Enable **Settings → General → Other → Update notifications** for startup checks, or choose **About → Check Now**.
-An available update opens the same floating notice in **Full** and **Compact**, also accessible from the title-bar update indicator.
+An available update opens the same floating notice in **Full** and **COMPACT**, also accessible from the title-bar update indicator.
 The notice supports downloading, background download, cancellation, skipping a version, and **Restart to update**.
 In-app updates are unavailable in portable and app-store editions.
 

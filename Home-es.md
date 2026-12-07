@@ -19,7 +19,7 @@ Aquí puedes consultar las funciones y el uso detallado de CyberPaste.
 | Función | Descripción |
 |---|---|
 | **Motor del portapapeles** | Contenido enriquecido: texto, código (HTML incluido), texto enriquecido (RTF), imágenes, enlaces y archivos |
-| **Modos de vista** | Modo Pantalla Completa (cuadrícula) y Modo Compacto (lista de alta densidad) |
+| **Modos de vista** | Modo Pantalla Completa (cuadrícula) y COMPACT (lista de alta densidad) |
 | **Modo Emojis** | Colección de emojis dedicada con búsqueda en los seis idiomas de la interfaz y pegado instantáneo |
 | **Organización** | Carpetas, favoritos, anclaje y gestión por lotes |
 | **Acciones de IA** | Resumir, traducir, explicar código y corregir gramática |
@@ -49,7 +49,7 @@ Aquí puedes consultar las funciones y el uso detallado de CyberPaste.
 
 ### Funciones principales
 - [Motor del portapapeles](Clipboard-Engine-es) — Tipos de contenido, monitorización y captura
-- [Modos de vista](View-Modes-es) — Modo Pantalla Completa y Modo Compacto
+- [Modos de vista](View-Modes-es) — Modo Pantalla Completa y COMPACT
 - [Organización](Organization-es) — Carpetas, favoritos y gestión por lotes
 - [Acciones de IA](AI-Actions-es) — Acciones inteligentes, proveedores y prompts
 - [Visor y OCR](OCR-and-Image-Viewer-es) — Extracción de texto y visualización de imágenes

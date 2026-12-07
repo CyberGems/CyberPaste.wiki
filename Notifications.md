@@ -20,7 +20,7 @@ CyberPaste uses smart HUD toast notifications to keep you informed about clipboa
 ### System Notifications
 | Event | Content |
 |---|---|
-| **Update available** | Opens the shared floating update notice in Full or Compact. |
+| **Update available** | Opens the shared floating update notice in Full or COMPACT. |
 | **Welcome** | Shown at startup |
 | **Errors** | Non-intrusive notices when an action fails |
 
@@ -31,7 +31,7 @@ CyberPaste uses smart HUD toast notifications to keep you informed about clipboa
 Update notices are shared in-app panels, not HUD toasts.
 
 Update checks are opt-in. Enable **Settings → General → Other → Update notifications** for startup checks, or choose **About → Check Now**.
-An available update opens the same floating notice in **Full** and **Compact**, also accessible from the title-bar update indicator.
+An available update opens the same floating notice in **Full** and **COMPACT**, also accessible from the title-bar update indicator.
 The notice supports downloading, background download, cancellation, skipping a version, and **Restart to update**.
 In-app updates are unavailable in portable and app-store editions.
 

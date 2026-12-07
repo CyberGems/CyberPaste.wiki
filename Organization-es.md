@@ -64,7 +64,7 @@ Selecciona varios clips para operaciones por lotes:
 ### Acciones por lote
 La barra de acciones por lote aparece con el recuento de selección («N clips seleccionados»):
 
-| Acción | Modo Pantalla Completa | Modo Compacto |
+| Acción | Modo Pantalla Completa | COMPACT |
 |---|---|---|
 | **Mover a carpeta** | ✅ | ✅ |
 | **Eliminar** | ✅ | ✅ |
@@ -115,10 +115,10 @@ Abre el editor para modificar el contenido del clip:
 
 ## Numeración de clips
 
-Los clips pueden mostrar un número secuencial en tarjetas/filas. Se configura en Configuración → Modo Compacto → Diseño y Navegación:
+Los clips pueden mostrar un número secuencial en tarjetas/filas. Se configura en Configuración → COMPACT → Diseño y Navegación:
 - **Posicional** — La posición del clip en la lista (1 es el más reciente)
 - **Cuenta atrás** — Numeración descendente desde el límite del historial
-- Los números también controlan el pegado rápido `Ctrl+1 … Ctrl+9` en el Modo Compacto
+- Los números también controlan el pegado rápido `Ctrl+1 … Ctrl+9` en COMPACT
 
 ---
 

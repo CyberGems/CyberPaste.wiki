@@ -119,7 +119,7 @@ CyberPaste utiliza el actualizador de Tauri. Tauri verifica las firmas de los pa
 
 ### Cómo funciona
 Las comprobaciones son opcionales. Activa **Configuración → General → Otros → Avisos de actualización** para comprobar al iniciar, o elige **Acerca de → Buscar ahora**.
-Una actualización disponible abre el mismo aviso flotante en **Completo** y **Compacto**, también accesible desde el indicador de la barra de título.
+Una actualización disponible abre el mismo aviso flotante en **Completo** y **COMPACT**, también accesible desde el indicador de la barra de título.
 Permite descargar, descargar en segundo plano, cancelar, omitir una versión y **Reiniciar para actualizar**.
 Las actualizaciones internas no están disponibles en ediciones portable ni de tienda.
 
