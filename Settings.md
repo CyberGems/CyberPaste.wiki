@@ -12,7 +12,7 @@ CyberPaste is configured through an organized multi-tab Settings window: **Gener
 | Setting | Description |
 |---|---|
 | **Language** | Auto (system), Deutsch, English, Español, Français, Italiano, Português (Brasil) |
-| **Theme** | 3 themes: Light, Dark, and CyberPaste. System is a fourth option that follows Windows. Pixel-aligned theme preview cards offer direct selection |
+| **Theme** | 3 themes: Light, Dark, and CyberPaste. System follows Windows (CyberPaste when dark, Light when light) as a fourth option, not a fourth look. Pixel-aligned theme preview cards offer direct selection |
 | **Rounded Corners** | Window corner rounding |
 | **Start with Windows** | Auto-launch at sign-in |
 | **Title Bar Animations** | Animated title bar effects |
