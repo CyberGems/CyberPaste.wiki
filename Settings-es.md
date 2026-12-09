@@ -13,6 +13,7 @@ CyberPaste se configura desde una ventana de Configuración organizada en pesta�
 |---|---|
 | **Idioma** | Automático (sistema), Deutsch, English, Español, Français, Italiano, Português (Brasil) |
 | **Tema** | 3 temas: Claro, Oscuro y CyberPaste. Sistema sigue a Windows (CyberPaste si está en oscuro, Claro si está en claro) como cuarta opción, no como una cuarta apariencia. Las tarjetas de vista previa alineadas al píxel permiten la selección directa |
+| **Tinte de acento** | Cian, Azul, Violeta, Verde, Ámbar o Rosa para los temas CyberPaste y Claro; Sistema los sigue y Gris conserva su tono neutro |
 | **Esquinas Redondeadas** | Redondeo de las esquinas de la ventana |
 | **Iniciar con Windows** | Arranca automáticamente al iniciar sesión |
 | **Animación de barra de título** | Efectos animados en la barra de título |

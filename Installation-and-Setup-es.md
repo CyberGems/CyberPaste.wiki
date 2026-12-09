@@ -37,6 +37,8 @@ Hasta que se publique el paquete, usa el instalador NSIS o el ZIP portable de m�
 3. Sigue el asistente de instalación
 4. Inicia CyberPaste
 
+> El asistente de instalación pregunta el idioma al iniciarse: inglés, español, alemán, francés, italiano o portugués de Brasil. Esta elección afecta solo al instalador; el idioma de la app se ajusta en el asistente inicial o en Configuración.
+
 ### Portable
 1. Descarga el `CyberPaste_<versión>_x64-portable.zip` más reciente desde [Releases](https://github.com/CyberGems/CyberPaste/releases/latest)
 2. Extráelo en una carpeta con permisos de escritura

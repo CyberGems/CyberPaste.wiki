@@ -39,7 +39,7 @@ Los avisos rutinarios permanecen en silencio hasta que termina la pausa, mientra
 
 | Elemento | Acción |
 |---|---|
-| **Fijar icono en la bandeja...** | Abre el aviso de anclaje con un acceso directo a la configuración de iconos de la barra de tareas de Windows. |
+| **Fijar icono en la bandeja...** | Abre el aviso animado de anclaje con un acceso directo a la configuración de iconos de la barra de tareas de Windows. |
 | **Documentación online** | Abre el wiki de CyberPaste. |
 | **Preguntas frecuentes** | Abre las FAQ del wiki. |
 | **Registro de cambios** | Abre la lista de versiones. |
@@ -48,7 +48,7 @@ Los avisos rutinarios permanecen en silencio hasta que termina la pausa, mientra
 | **Acerca de...** | Abre Acerca de CyberPaste. |
 | **Buscar actualizaciones...** | Busca una versión nueva a petición. |
 
-Los tooltips de la bandeja se limitan a 63 caracteres y usan puntos suspensivos cuando se truncan. La casilla del aviso de anclaje sigue el tema de la app.
+Los tooltips de la bandeja se limitan a 63 caracteres y usan puntos suspensivos cuando se truncan. La casilla del aviso de anclaje sigue el tema de la app y empieza marcada, así que al cerrarlo no vuelve a aparecer.
 
 ---
 

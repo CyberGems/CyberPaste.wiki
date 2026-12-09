@@ -39,7 +39,7 @@ Routine notification toasts stay silent until the pause ends, while clipboard ca
 
 | Item | Action |
 |---|---|
-| **Pin icon to taskbar...** | Opens the tray pin tip with a shortcut to the Windows taskbar-icon settings. |
+| **Pin icon to taskbar...** | Opens the animated tray pin tip with a shortcut to the Windows taskbar-icon settings. |
 | **Online Documentation** | Opens the CyberPaste wiki. |
 | **Frequently Asked Questions** | Opens the wiki FAQ. |
 | **Changelog** | Opens the release list. |
@@ -48,7 +48,7 @@ Routine notification toasts stay silent until the pause ends, while clipboard ca
 | **About...** | Opens About CyberPaste. |
 | **Check for Update...** | Looks for a new release on demand. |
 
-Tray tooltips are capped at 63 characters and use an ellipsis when truncated. The pin-tip checkbox follows the app theme.
+Tray tooltips are capped at 63 characters and use an ellipsis when truncated. The pin-tip checkbox follows the app theme and starts checked, so dismissing the tip is the last time it appears.
 
 ---
 

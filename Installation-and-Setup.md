@@ -37,6 +37,8 @@ Until the package is published, use the NSIS installer or portable ZIP below. Th
 3. Follow the setup wizard
 4. Launch CyberPaste
 
+> The setup wizard asks for a language at startup: English, Spanish, German, French, Italian or Portuguese (Brazil). This choice affects the installer only; the app language is set in the welcome assistant or Settings.
+
 ### Portable
 1. Download the latest `CyberPaste_<version>_x64-portable.zip` from [Releases](https://github.com/CyberGems/CyberPaste/releases/latest)
 2. Extract to a writable folder
