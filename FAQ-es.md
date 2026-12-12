@@ -14,7 +14,7 @@ CyberPaste es un gestor gratuito y de código abierto del historial del portapap
 Los perfiles nuevos y vacíos reciben cinco clips variados de ejemplo, incluido un ejemplo de Código; los clips existentes se conservan.
 
 ### ¿CyberPaste es gratuito?
-Sí. CyberPaste es completamente gratuito y de código abierto bajo licencia GPLv3. No hay funciones de pago, anuncios ni rastreo. Puedes ayudar a que siga siendo gratuito [aquí](https://github.com/CyberGems/CyberPaste#%EF%B8%8F-donate).
+Sí. CyberPaste es completamente gratuito y de código abierto bajo licencia GPL-3.0-only. No hay funciones de pago, anuncios ni rastreo. Puedes ayudar a que siga siendo gratuito [aquí](https://github.com/CyberGems/CyberPaste#%EF%B8%8F-donate).
 
 ### ¿Qué versiones de Windows son compatibles?
 Windows 10 (64 bits) o posterior, incluido Windows 11.

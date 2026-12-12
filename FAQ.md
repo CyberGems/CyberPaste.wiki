@@ -14,7 +14,7 @@ CyberPaste is a free, open-source clipboard history manager for Windows. It stor
 Fresh empty profiles receive five mixed starter clips, including one Code example; existing clips are preserved.
 
 ### Is CyberPaste free?
-Yes. CyberPaste is completely free and open source under the GPLv3 license. There are no paid features, ads, or tracking. You can help keep it free [here](https://github.com/CyberGems/CyberPaste#%EF%B8%8F-donate).
+Yes. CyberPaste is completely free and open source under the GPL-3.0-only license. There are no paid features, ads, or tracking. You can help keep it free [here](https://github.com/CyberGems/CyberPaste#%EF%B8%8F-donate).
 
 ### What Windows versions are supported?
 Windows 10 (64-bit) or later, including Windows 11.
