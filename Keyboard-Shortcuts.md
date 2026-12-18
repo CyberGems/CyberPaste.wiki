@@ -8,6 +8,16 @@ Complete reference for all CyberPaste keyboard shortcuts.
 
 **Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for hotkeys that work from any app, which here means the global window hotkey you can change in Settings.
 
+## Keyboard shortcuts sheet
+
+The shortcuts sheet lists every CyberPaste shortcut by group, including the current show/hide and view-toggle hotkeys. Open it with **Ctrl+/** or from **More → Help → Keyboard shortcuts**, and from the tray Help menu.
+
+The sheet supports search, filters entries as you type, and clears the query before closing with **Escape**. Close it with **Escape**, its close button, or a click outside.
+
+| Shortcut | Action |
+|---|---|
+| **Ctrl+/** | Open the keyboard shortcuts sheet |
+
 ## Global Shortcuts
 
 These work from any application:

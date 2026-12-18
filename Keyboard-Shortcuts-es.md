@@ -8,6 +8,16 @@ Referencia completa de todos los atajos de teclado de CyberPaste.
 
 **Los atajos de ventana usan un modificador más una tecla.** Las combinaciones de dos modificadores quedan para los atajos que funcionan desde cualquier aplicación, que aquí es el atajo global de la ventana que puedes cambiar en Configuración.
 
+## Hoja de atajos de teclado
+
+La hoja de atajos enumera por grupos todos los atajos de CyberPaste, incluidos los atajos actuales de mostrar/ocultar y de cambiar la vista. Ábrela con **Ctrl+/** o desde **Más → Ayuda → Atajos de teclado**, y desde el menú Ayuda de la bandeja.
+
+La hoja admite búsqueda, filtra las entradas mientras escribes y limpia la consulta antes de cerrarse con **Escape**. Ciérrala con **Escape**, su botón de cierre o un clic fuera.
+
+| Atajo | Acción |
+|---|---|
+| **Ctrl+/** | Abrir la hoja de atajos de teclado |
+
 ## Atajos globales
 
 Funcionan desde cualquier aplicación:
