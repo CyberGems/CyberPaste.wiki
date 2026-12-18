@@ -10,14 +10,13 @@ This guide covers installing CyberPaste, building from source, and keeping it up
 
 | Requirement | Minimum |
 |---|---|
-| **OS** | Windows 10 (64-bit) or later |
+| **Operating system** | Windows 10 (64-bit) or later |
 | **Architecture** | x64 |
-| **WebView2** | Required — the installer bootstraps it automatically; the portable build requires it already present |
-| **Runtime** | None (Tauri bundles all other dependencies) |
+| **Processor** | Dual-core 1 GHz or equivalent |
+| **Memory** | 2 GB |
 | **Disk space** | ~50 MB |
-| **RAM** | 2 GB |
-
----
+| **Runtime** | WebView2 Evergreen Runtime (installer bootstraps it; portable needs it present) |
+| **Privileges** | Standard user |
 
 ## Installation Methods
 
