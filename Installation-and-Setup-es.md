@@ -36,7 +36,7 @@ Hasta que se publique el paquete, usa el instalador NSIS o el ZIP portable de m�
 3. Sigue el asistente de instalación
 4. Inicia CyberPaste
 
-> El asistente de instalación pregunta el idioma al iniciarse: inglés, español, alemán, francés, italiano o portugués de Brasil. Esta elección afecta solo al instalador; el idioma de la app se ajusta en el asistente inicial o en Configuración.
+> El asistente de instalación pregunta el idioma al iniciarse: inglés, español, alemán, francés, italiano o portugués de Brasil. Esta elección afecta solo al instalador; el idioma de la app se ajusta en la guía de bienvenida o en Configuración. El instalador también ofrece la opción **Iniciar con Windows**, desmarcada por defecto.
 
 ### Portable
 1. Descarga el `CyberPaste_<versión>_x64-portable.zip` más reciente desde [Releases](https://github.com/CyberGems/CyberPaste/releases/latest)
@@ -101,14 +101,14 @@ src-tauri/target/release/bundle/nsis/CyberPaste_<versión>_x64-setup.exe
 
 ## Inicio automático
 
-CyberPaste puede arrancar automáticamente al iniciar sesión:
+CyberPaste puede arrancar automáticamente al iniciar sesión. El instalador ofrece **Iniciar con Windows** desmarcado por defecto en instalaciones nuevas; las actualizaciones conservan tu elección.
 
 ### Activar/desactivar
 - **Configuración** → General → **Iniciar con Windows**
 - O bien: Configuración de Windows → Aplicaciones → Inicio → Activar CyberPaste
 
 ### Cómo funciona
-CyberPaste se registra en el inicio de Windows mediante el plugin de autostart de Tauri, escribiendo una entrada bajo `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`.
+CyberPaste y su instalador escriben la misma entrada bajo `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`, con la ruta del ejecutable entre comillas y `--autostart`. Al arrancar y al abrir Configuración, la app sincroniza su interruptor guardado con la entrada real del registro. El desinstalador elimina la entrada de inicio.
 
 > Desde **v1.19.1**, la entrada Run se escribe con la **ruta del ejecutable entre comillas**, lo que corrige el inicio automático cuando CyberPaste está instalado en `C:\Program Files\...` (antes la ruta sin comillas con espacios nunca arrancaba, incluso con la opción activada).
 
@@ -164,7 +164,7 @@ Las actualizaciones internas no están disponibles en ediciones portable ni de t
 - Base de datos, imágenes y ajustes (`%APPDATA%\CyberPaste`)
 
 ### Entrada de inicio automático
-- Si desactivas **Iniciar con Windows** en Configuración antes de desinstalar, la entrada Run se elimina limpiamente
-- Si la opción estaba activada, la entrada bajo `HKCU\Software\Microsoft\Windows\CurrentVersion\Run` puede permanecer; elimínala manualmente (o vuelve a ejecutar la app antigua, desactívala y desinstala)
+- Una desinstalación normal elimina la entrada `CyberPaste` bajo `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`, tanto si **Iniciar con Windows** estaba activado como si no
+- Las actualizaciones y las desinstalaciones en modo actualización conservan la entrada para que la elección del usuario sobreviva a la actualización
 
 > ⚠️ Para eliminar todos los datos, borra manualmente `%APPDATA%\CyberPaste` después de desinstalar.

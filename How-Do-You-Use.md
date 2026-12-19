@@ -10,33 +10,30 @@ Pick the situation that sounds like you, follow two or three steps, and you are 
 
 ## First launch
 
-A new profile opens a three-step welcome assistant before clipboard capture begins. Existing profiles open their history as usual.
+A new profile opens a three-step welcome guide before clipboard capture begins. Existing profiles open their history as usual.
 
-### 1. Language
+### 1. Welcome
 
-Choose your language. The interface changes immediately, and any example clips you include will use this language too. You can change it later in Settings.
+Choose your language for the interface and example clips, then select CyberPaste, Gray, Light or System and an accent tint. Language and theme changes apply immediately. You can change all of them later in Settings.
 
-![Choose the app and example-clip language](https://raw.githubusercontent.com/CyberGems/CyberPaste/main/docs/screenshots/onboarding-language-en.png)
+![Welcome step with language choices, live themes and accent tints](https://raw.githubusercontent.com/CyberGems/CyberPaste/main/docs/screenshots/onboarding-language-en.png)
 
-### 2. Appearance
+### 2. View and sample clips
 
-Choose CyberPaste, Gray, Light or System. The theme applies immediately throughout the assistant. Select COMPACT for a dense list or Full for a grid; the two schematic previews show the layouts without adding more controls.
+Choose COMPACT for a dense list or Full for the grid. The schematic previews show each layout. **Include five sample clips** is enabled by default: keep it checked for localized text, an image, code and a link, or uncheck it to start with an empty history. The example image is included with the app and needs no download.
 
-![Live theme selection and equally sized schematic view previews](https://raw.githubusercontent.com/CyberGems/CyberPaste/main/docs/screenshots/onboarding-appearance-en.png)
+![View step with schematic previews and sample clips enabled](https://raw.githubusercontent.com/CyberGems/CyberPaste/main/docs/screenshots/onboarding-appearance-en.png)
 
-### 3. First copy
+### 3. Ready
 
-Review the shortcut that opens CyberPaste from any app, then use **Try copying** to put the practice phrase on the Windows clipboard. You can paste it into another app; capture begins after you finish the welcome assistant.
+Review the shortcut that opens CyberPaste from any app, then use **Try copying** to put the practice phrase on the Windows clipboard. You can paste it into another app. Choose **Get started** to finish setup and start capture; the clipboard window opens unpinned.
 
-**Include five sample clips** is enabled by default. Keep it checked for localized text, an image, code and a link, or uncheck it to start with an empty history. The example image is included with the app and needs no download.
+![Ready step with shortcut and practice copy](https://raw.githubusercontent.com/CyberGems/CyberPaste/main/docs/screenshots/onboarding-ready-en.png)
 
-![Practice copy and example clips enabled by default](https://raw.githubusercontent.com/CyberGems/CyberPaste/main/docs/screenshots/onboarding-ready-en.png)
+### Skip, close, or revisit the welcome guide
 
-### Pause or revisit the welcome assistant
-
-- Closing the assistant saves your choices and current step. Open CyberPaste again with the global shortcut or tray icon to continue, including after restarting the app.
-- **Start CyberPaste** completes setup and starts capture. The clipboard window opens unpinned.
-- Use **Settings → General → Open welcome** to revisit the assistant. This preserves your history and current capture/pin choices, and never adds example clips again.
+- **Skip**, the close button, `Esc` and closing the window all finish onboarding and start capture immediately. Your language, theme and view choices are saved; sample clips are only added when you choose **Get started** with the option checked.
+- Use **Settings → General → Welcome guide → Show welcome guide** to revisit the guide. It opens with your current choices, preserves your history and capture/pin state, and never adds example clips again.
 
 ---
 

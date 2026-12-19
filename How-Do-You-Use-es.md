@@ -10,33 +10,30 @@ Elige la situación en la que te reconoces, sigue dos o tres pasos y listo. Cada
 
 ## Primer inicio
 
-Un perfil nuevo abre una bienvenida de tres pasos antes de que comience la captura. Los perfiles existentes abren su historial como siempre.
+Un perfil nuevo abre una guía de bienvenida de tres pasos antes de que comience la captura. Los perfiles existentes abren su historial como siempre.
 
-### 1. Idioma
+### 1. Bienvenida
 
-Elige tu idioma. La interfaz cambia al instante y los clips de ejemplo que incluyas también usarán ese idioma. Puedes cambiarlo después en Configuración.
+Elige el idioma de la interfaz y de los clips de ejemplo y selecciona CyberPaste, Gris, Claro o Sistema y un acento. Los cambios de idioma y tema se aplican al instante. Puedes cambiar todo ello después en Configuración.
 
-![Selección del idioma de la aplicación y de los clips de ejemplo](https://raw.githubusercontent.com/CyberGems/CyberPaste/main/docs/screenshots/onboarding-language-es.png)
+![Paso de bienvenida con idiomas, temas en vivo y acentos](https://raw.githubusercontent.com/CyberGems/CyberPaste/main/docs/screenshots/onboarding-language-es.png)
 
-### 2. Apariencia
+### 2. Vista y clips de ejemplo
 
-Elige CyberPaste, Gris, Claro o Sistema. El tema se aplica inmediatamente a todo el asistente. Selecciona COMPACT para una lista densa o Completa para una cuadrícula; los dos esquemas muestran las vistas sin añadir más controles.
+Elige COMPACT para una lista densa o Completa para la cuadrícula. Los esquemas muestran cada diseño. **Incluir cinco clips de ejemplo** está activado por defecto: déjalo marcado para incluir texto, una imagen, código y un enlace en tu idioma, o desmárcalo para empezar con el historial vacío. La imagen de ejemplo viene incluida y no necesita descargarse.
 
-![Selección de tema en vivo y esquemas de las vistas con la misma altura](https://raw.githubusercontent.com/CyberGems/CyberPaste/main/docs/screenshots/onboarding-appearance-es.png)
+![Paso de vista con esquemas y clips de ejemplo activados](https://raw.githubusercontent.com/CyberGems/CyberPaste/main/docs/screenshots/onboarding-appearance-es.png)
 
-### 3. Primera copia
+### 3. Listo
 
-Consulta el atajo que abre CyberPaste desde cualquier aplicación y usa **Probar copia** para poner la frase de práctica en el portapapeles de Windows. Puedes pegarla en otra aplicación; la captura comienza al terminar la bienvenida.
+Consulta el atajo que abre CyberPaste desde cualquier aplicación y usa **Probar copia** para poner la frase de práctica en el portapapeles de Windows. Puedes pegarla en otra aplicación. Pulsa **Empezar** para terminar la configuración e iniciar la captura; la ventana del portapapeles se abre sin fijar.
 
-**Incluir cinco clips de ejemplo** está activado por defecto. Déjalo marcado para incluir texto, una imagen, código y un enlace en tu idioma, o desmárcalo para empezar con el historial vacío. La imagen de ejemplo viene incluida y no necesita descargarse.
+![Paso final con atajo y copia de práctica](https://raw.githubusercontent.com/CyberGems/CyberPaste/main/docs/screenshots/onboarding-ready-es.png)
 
-![Copia de práctica y clips de ejemplo activados por defecto](https://raw.githubusercontent.com/CyberGems/CyberPaste/main/docs/screenshots/onboarding-ready-es.png)
+### Omitir, cerrar o volver a la guía de bienvenida
 
-### Pausar o volver a ver la bienvenida
-
-- Cerrar el asistente guarda tus opciones y el paso actual. Abre CyberPaste con el atajo global o el icono de bandeja para continuar, incluso después de reiniciar la aplicación.
-- **Empezar con CyberPaste** termina la configuración e inicia la captura. La ventana del portapapeles se abre sin fijar.
-- Usa **Configuración → General → Ver bienvenida** para repetir el recorrido. Esto conserva tu historial y tus opciones de captura y fijación, y nunca vuelve a añadir clips de ejemplo.
+- **Omitir**, el botón de cerrar, `Esc` y cerrar la ventana terminan la bienvenida e inician la captura de inmediato. Se guardan tus opciones de idioma, tema y vista; los clips de ejemplo solo se añaden al pulsar **Empezar** con la opción marcada.
+- Usa **Configuración → General → Guía de bienvenida → Mostrar guía** para volver a abrirla. Se muestra con tus opciones actuales, conserva tu historial y el estado de captura y fijación, y nunca vuelve a añadir clips de ejemplo.
 
 ---
 

@@ -36,7 +36,7 @@ Until the package is published, use the NSIS installer or portable ZIP below. Th
 3. Follow the setup wizard
 4. Launch CyberPaste
 
-> The setup wizard asks for a language at startup: English, Spanish, German, French, Italian or Portuguese (Brazil). This choice affects the installer only; the app language is set in the welcome assistant or Settings.
+> The setup wizard asks for a language at startup: English, Spanish, German, French, Italian or Portuguese (Brazil). This choice affects the installer only; the app language is set in the welcome guide or Settings. The installer also offers an unchecked **Start with Windows** option.
 
 ### Portable
 1. Download the latest `CyberPaste_<version>_x64-portable.zip` from [Releases](https://github.com/CyberGems/CyberPaste/releases/latest)
@@ -101,14 +101,14 @@ src-tauri/target/release/bundle/nsis/CyberPaste_<version>_x64-setup.exe
 
 ## Auto-Start
 
-CyberPaste can launch automatically when you sign in:
+CyberPaste can launch automatically when you sign in. The installer offers **Start with Windows** unchecked by default for fresh installs; updates keep your existing choice.
 
 ### Enable/Disable
 - **Settings** → General → **Start with Windows**
 - Or: Windows Settings → Apps → Startup → Toggle CyberPaste
 
 ### How It Works
-CyberPaste registers itself in the Windows startup via the Tauri autostart plugin, writing an entry under `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`.
+CyberPaste and its installer write the same entry under `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`, with the quoted executable path and `--autostart`. On startup and when Settings opens, the app reconciles its saved toggle with the real registry entry. The uninstaller removes the startup entry.
 
 > Since **v1.19.1**, the Run entry is written with a **quoted executable path**, fixing autostart when CyberPaste is installed under `C:\Program Files\...` (previously the unquoted path with spaces never launched, even with the toggle ON).
 
@@ -164,7 +164,7 @@ In-app updates are unavailable in portable and app-store editions.
 - Database, images and settings (`%APPDATA%\CyberPaste`)
 
 ### Auto-Start Entry
-- If you disable **Start with Windows** in Settings before uninstalling, the Run entry is removed cleanly
-- If the toggle was ON, the entry under `HKCU\Software\Microsoft\Windows\CurrentVersion\Run` may remain; remove it manually (or re-run the old app, toggle OFF, uninstall)
+- A normal uninstall removes the `CyberPaste` entry under `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`, whether **Start with Windows** was enabled or not
+- Updates and update-mode uninstalls keep the entry so the user's choice survives the upgrade
 
 > ⚠️ To remove all data, manually delete `%APPDATA%\CyberPaste` after uninstalling.
