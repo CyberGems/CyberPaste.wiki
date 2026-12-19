@@ -30,7 +30,7 @@ CyberPaste usa avisos emergentes HUD inteligentes para informarte de los eventos
 
 Los avisos de actualización son paneles internos compartidos, no avisos HUD.
 
-Las comprobaciones son opcionales. Activa **Configuración → General → Otros → Avisos de actualización** para comprobar al iniciar, o elige **Acerca de → Buscar ahora**.
+Las comprobaciones están activadas por defecto. Desactiva **Configuración → General → Otros → Avisos de actualización** para evitar la comprobación al iniciar, o elige **Acerca de → Buscar ahora** para comprobar manualmente.
 Una actualización disponible abre el mismo aviso flotante en **Completo** y **COMPACT**, también accesible desde el indicador de la barra de título.
 Permite descargar, descargar en segundo plano, cancelar, omitir una versión y **Reiniciar para actualizar**.
 Las actualizaciones internas no están disponibles en ediciones portable ni de tienda.
