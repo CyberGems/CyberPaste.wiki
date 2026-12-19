@@ -14,6 +14,8 @@ The shortcuts sheet lists every CyberPaste shortcut by group, including the curr
 
 The sheet supports search, filters entries as you type, and clears the query before closing with **Escape**. Close it with **Escape**, its close button, or a click outside.
 
+![Keyboard shortcuts sheet with grouped shortcuts, current hotkeys and search field](images/wiki-shortcuts-modal-en.png)
+
 | Shortcut | Action |
 |---|---|
 | **Ctrl+/** | Open the keyboard shortcuts sheet |

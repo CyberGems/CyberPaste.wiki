@@ -14,6 +14,8 @@ La hoja de atajos enumera por grupos todos los atajos de CyberPaste, incluidos l
 
 La hoja admite búsqueda, filtra las entradas mientras escribes y limpia la consulta antes de cerrarse con **Escape**. Ciérrala con **Escape**, su botón de cierre o un clic fuera.
 
+![Hoja de atajos de teclado con grupos de atajos, atajos actuales y buscador](images/wiki-shortcuts-modal-es.png)
+
 | Atajo | Acción |
 |---|---|
 | **Ctrl+/** | Abrir la hoja de atajos de teclado |
