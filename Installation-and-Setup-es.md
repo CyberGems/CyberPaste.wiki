@@ -63,6 +63,18 @@ Para continuar:
 
 ---
 
+## Primer arranque
+
+En el primer inicio con un perfil nuevo, CyberPaste abre una guía de bienvenida de tres pasos:
+
+1. **Bienvenida**: elige el idioma de la interfaz, el tema y el tinte de acento
+2. **Vista y ejemplos**: elige **COMPACT** o **Completa** y si quieres incluir cinco clips de ejemplo en el idioma elegido
+3. **Listo**: revisa el atajo que abre CyberPaste y, si quieres, copia una frase de práctica para probar la captura
+
+Usa **Omitir** o el botón de cerrar para terminar antes; los perfiles existentes omiten la guía y la captura empieza al cerrarla. Al reabrirla, tu historial se conserva y no se vuelven a añadir clips de ejemplo. Para volver a abrir la guía, usa **Configuración → General → Guía de bienvenida → Mostrar guía**.
+
+---
+
 ## Compilar desde el código fuente
 
 ### Requisitos previos

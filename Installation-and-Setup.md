@@ -63,6 +63,18 @@ To continue:
 
 ---
 
+## First run
+
+On the first launch with a new profile, CyberPaste opens a three-step welcome guide:
+
+1. **Welcome**: choose the interface language, theme and accent tint
+2. **View and sample clips**: choose **COMPACT** or **Full** and whether to include five sample clips in the chosen language
+3. **Ready**: review the shortcut that opens CyberPaste and optionally copy a practice phrase to test capture
+
+Use **Skip** or the close button to finish early; existing profiles skip the guide, and capture starts when the guide closes. On a replay, your history stays untouched and sample clips are not added again. To reopen the guide, use **Settings → General → Welcome guide → Show welcome guide**.
+
+---
+
 ## Building from Source
 
 ### Prerequisites
