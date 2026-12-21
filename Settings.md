@@ -12,8 +12,8 @@ CyberPaste is configured through an organized multi-tab Settings window: **Gener
 | Setting | Description |
 |---|---|
 | **Language** | Auto (system), Deutsch, English, Español, Français, Italiano, Português (Brasil) |
-| **Theme** | 3 themes: Light, Dark, and CyberPaste. System follows Windows (CyberPaste when dark, Light when light) as a fourth option, not a fourth look. Pixel-aligned theme preview cards offer direct selection |
-| **Accent tint** | Cyan, Blue, Violet, Green, Amber or Rose for the CyberPaste and Light themes; System follows them, and Gray stays neutral |
+| **Theme** | 3 themes: CyberPaste, Gray, and Light. System follows Windows (CyberPaste when dark, Light when light) as a fourth option, not a fourth look. Pixel-aligned theme preview cards paint the active accent and offer direct selection |
+| **Accent tint** | Ten tints (Cyan, Blue, Violet, Pink, Rose, Red, Coral, Amber, Green and Silver) recolor the CyberPaste, Gray and Light themes; System follows CyberPaste or Light, and Silver turns Gray monochrome |
 | **Rounded Corners** | Window corner rounding |
 | **Start with Windows** | Auto-launch at sign-in |
 | **Title Bar Animations** | Animated title bar effects |
@@ -57,7 +57,7 @@ Right-click any editable field to open CyberPaste's themed context menu. It offe
 | **Keep CyberPaste visible in the tray** | Guidance for pinning the tray icon in Windows Settings |
 | **Show CyberGems app recommendations** | Show or hide app recommendations |
 
-**Update notifications:** startup checks and shared update notices; off by default. Manual checks are in **About → Check Now**.
+**Update notifications:** startup checks and shared update notices; on by default. Manual checks are in **About → Check Now**.
 
 ---
 

@@ -18,7 +18,7 @@ CyberPaste incluye un visor multimedia adaptable con extracción de texto por OC
 |---|---|
 | **Inspección adaptable de contenido** | Visor universal que muestra imágenes de alta resolución, texto con estilos, código con resaltado de sintaxis, HTML/RTF renderizado, destinos de enlaces e iconos de archivo |
 | **Insignia VISOR y pie de metadatos** | Indicador VISOR en la cabecera y pie compacto con el tipo de clip, la app de origen y las marcas de tiempo de captura |
-| **Apertura sin destellos, al área de trabajo** | La ventana se abre oculta con un primer fotograma temático (oscuro en Oscuro/CyberPaste, claro en Claro) y sin destello blanco. Cuando la última vez estaba maximizada, se construye al tamaño del área de trabajo del monitor de destino, sin salto visible de tamaño |
+| **Apertura sin destellos, al área de trabajo** | La ventana se abre oculta con un primer fotograma temático (oscuro en Gris/CyberPaste, claro en Claro) y sin destello blanco. Cuando la última vez estaba maximizada, se construye al tamaño del área de trabajo del monitor de destino, sin salto visible de tamaño |
 | **Zoom y desplazamiento** | Rueda del ratón o botones de la barra (5 % – 800 %) para contenido, con arrastre para desplazarse cuando está ampliado |
 | **Ajustar a la ventana** | Ajusta el contenido automáticamente al abrir; el doble clic alterna entre ajuste y escala 1:1 |
 | **Copiar y exportar** | Copia con un clic o exporta con Guardar como mediante los diálogos de archivo nativos de Windows |

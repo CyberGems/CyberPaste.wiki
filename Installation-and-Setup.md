@@ -119,7 +119,7 @@ CyberPaste and its installer write the same entry under `HKCU\Software\Microsoft
 CyberPaste uses the Tauri updater. Tauri verifies updater-package signatures, while the distributed installer is not Authenticode code-signed.
 
 ### How It Works
-Update checks are opt-in. Enable **Settings → General → Other → Update notifications** for startup checks, or choose **About → Check Now**.
+Update checks are on by default. Turn off **Settings → General → Other → Update notifications** to skip startup checks, or choose **About → Check Now** to check manually.
 An available update opens the same floating notice in **Full** and **COMPACT**, also accessible from the title-bar update indicator.
 The notice supports downloading, background download, cancellation, skipping a version, and **Restart to update**.
 In-app updates are unavailable in portable and app-store editions.
@@ -127,7 +127,7 @@ In-app updates are unavailable in portable and app-store editions.
 ### Update Settings
 | Setting | Description |
 |---|---|
-| **Update notifications** | Startup checks in Settings → General → Other; off by default |
+| **Update notifications** | Startup checks in Settings → General → Other; on by default |
 
 ### Manual Update
 1. Open **About** from **Help** or the window branding → **Check Now**

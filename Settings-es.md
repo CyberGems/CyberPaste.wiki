@@ -12,8 +12,8 @@ CyberPaste se configura desde una ventana de Configuración organizada en pesta�
 | Opción | Descripción |
 |---|---|
 | **Idioma** | Automático (sistema), Deutsch, English, Español, Français, Italiano, Português (Brasil) |
-| **Tema** | 3 temas: Claro, Oscuro y CyberPaste. Sistema sigue a Windows (CyberPaste si está en oscuro, Claro si está en claro) como cuarta opción, no como una cuarta apariencia. Las tarjetas de vista previa alineadas al píxel permiten la selección directa |
-| **Tinte de acento** | Cian, Azul, Violeta, Verde, Ámbar o Rosa para los temas CyberPaste y Claro; Sistema los sigue y Gris conserva su tono neutro |
+| **Tema** | 3 temas: CyberPaste, Gris y Claro. Sistema sigue a Windows (CyberPaste si está en oscuro, Claro si está en claro) como cuarta opción, no como una cuarta apariencia. Las tarjetas de vista previa alineadas al píxel pintan el acento activo y permiten la selección directa |
+| **Tinte de acento** | Diez tintes (Cian, Azul, Violeta, Fucsia, Rosa, Rojo, Coral, Ámbar, Verde y Plata) recolorean los temas CyberPaste, Gris y Claro; Sistema sigue a CyberPaste o Claro, y Plata convierte Gris en monocromo |
 | **Esquinas Redondeadas** | Redondeo de las esquinas de la ventana |
 | **Iniciar con Windows** | Arranca automáticamente al iniciar sesión |
 | **Animación de barra de título** | Efectos animados en la barra de título |
@@ -57,7 +57,7 @@ Haz clic derecho en cualquier campo editable para abrir el menú contextual tem�
 | **Mantén CyberPaste visible en la bandeja** | Guía para anclar el icono de la bandeja en la Configuración de Windows |
 | **Mostrar recomendaciones de apps de CyberGems** | Muestra u oculta las recomendaciones de aplicaciones |
 
-**Avisos de actualización:** comprobaciones al iniciar y avisos compartidos; desactivados por defecto. Las comprobaciones manuales están en **Acerca de → Buscar ahora**.
+**Avisos de actualización:** comprobaciones al iniciar y avisos compartidos; activados por defecto. Las comprobaciones manuales están en **Acerca de → Buscar ahora**.
 
 ---
 

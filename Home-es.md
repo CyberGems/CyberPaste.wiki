@@ -27,7 +27,7 @@ Aquí puedes consultar las funciones y el uso detallado de CyberPaste.
 | **Notificaciones** | Avisos emergentes HUD con cuenta atrás, horario silencioso y pausa desde la bandeja con duraciones flexibles |
 | **Logros** | Progreso opcional exclusivamente local e hitos a largo plazo |
 | **Privacidad** | 100 % local-first, apps sensibles excluidas y filtrado automático de ruido del portapapeles |
-| **Personalización** | 3 temas (Claro, Oscuro y CyberPaste) más Sistema, que sigue a Windows. El efecto de cristal esmerilado pertenece al tema CyberPaste. Atajo global y pegado automático |
+| **Personalización** | 3 temas (CyberPaste, Gris y Claro) más Sistema, que sigue a Windows, y diez tintes de acento. El efecto de cristal esmerilado pertenece al tema CyberPaste. Atajo global y pegado automático |
 
 ---
 

@@ -27,7 +27,7 @@ Here you can learn about the functions and detailed usage of CyberPaste.
 | **Notifications** | Smart HUD toasts with countdown timers, quiet hours and a tray pause with flexible durations |
 | **Achievements** | Optional local-only progress and long-term milestones |
 | **Privacy** | 100% local-first, ignore sensitive apps, automatic clipboard noise filtering |
-| **Customization** | 3 themes (Light, Dark, CyberPaste) plus System, which follows Windows. Frosted glass belongs to the CyberPaste theme. Global hotkey, auto-paste |
+| **Customization** | 3 themes (CyberPaste, Gray, Light) plus System, which follows Windows, and ten accent tints. Frosted glass belongs to the CyberPaste theme. Global hotkey, auto-paste |
 
 ---
 

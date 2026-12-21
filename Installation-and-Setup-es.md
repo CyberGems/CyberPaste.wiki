@@ -119,7 +119,7 @@ CyberPaste y su instalador escriben la misma entrada bajo `HKCU\Software\Microso
 CyberPaste utiliza el actualizador de Tauri. Tauri verifica las firmas de los paquetes de actualización, mientras que el instalador distribuido no está firmado con Authenticode.
 
 ### Cómo funciona
-Las comprobaciones son opcionales. Activa **Configuración → General → Otros → Avisos de actualización** para comprobar al iniciar, o elige **Acerca de → Buscar ahora**.
+Las comprobaciones están activadas por defecto. Desactiva **Configuración → General → Otros → Avisos de actualización** para evitar la comprobación al iniciar, o elige **Acerca de → Buscar ahora** para comprobar manualmente.
 Una actualización disponible abre el mismo aviso flotante en **Completo** y **COMPACT**, también accesible desde el indicador de la barra de título.
 Permite descargar, descargar en segundo plano, cancelar, omitir una versión y **Reiniciar para actualizar**.
 Las actualizaciones internas no están disponibles en ediciones portable ni de tienda.
@@ -127,7 +127,7 @@ Las actualizaciones internas no están disponibles en ediciones portable ni de t
 ### Ajustes de actualización
 | Opción | Descripción |
 |---|---|
-| **Avisos de actualización** | Comprobaciones al iniciar en Configuración → General → Otros; desactivadas por defecto |
+| **Avisos de actualización** | Comprobaciones al iniciar en Configuración → General → Otros; activadas por defecto |
 
 ### Actualización manual
 1. Abre **Acerca de** desde **Ayuda** o la marca de la ventana → **Buscar ahora**
