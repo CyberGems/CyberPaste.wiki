@@ -10,7 +10,7 @@ Pick the situation that sounds like you, follow two or three steps, and you are 
 
 ## First launch
 
-A new profile opens a three-step welcome guide before clipboard capture begins. Existing profiles open their history as usual.
+A new profile opens the three-step quick setup before clipboard capture begins. Existing profiles open their history as usual.
 
 ### 1. Welcome
 
@@ -30,10 +30,10 @@ Review the shortcut that opens CyberPaste from any app, then use **Try copying**
 
 ![Ready step with shortcut and practice copy](https://raw.githubusercontent.com/CyberGems/CyberPaste/main/docs/screenshots/onboarding-ready-en.png)
 
-### Skip, close, or revisit the welcome guide
+### Skip, close, or revisit the quick setup
 
 - **Skip**, the close button, `Esc` and closing the window all finish onboarding and start capture immediately. Your language, theme and view choices are saved; sample clips are only added when you choose **Get started** with the option checked.
-- Use **Settings → General → Welcome guide → Show welcome guide** to revisit the guide. It opens with your current choices, preserves your history and capture/pin state, and never adds example clips again.
+- Use **Settings → General → Quick setup → Show quick setup** to revisit the quick setup. It opens with your current choices, preserves your history and capture/pin state, and never adds example clips again.
 
 ---
 

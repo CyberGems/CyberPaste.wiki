@@ -36,7 +36,7 @@ Hasta que se publique el paquete, usa el instalador NSIS o el ZIP portable de m�
 3. Sigue el asistente de instalación
 4. Inicia CyberPaste
 
-> El asistente de instalación pregunta el idioma al iniciarse: inglés, español, alemán, francés, italiano o portugués de Brasil. Esta elección afecta solo al instalador; el idioma de la app se ajusta en la guía de bienvenida o en Configuración. El instalador también ofrece la opción **Iniciar con Windows**, desmarcada por defecto.
+> El asistente de instalación pregunta el idioma al iniciarse: inglés, español, alemán, francés, italiano o portugués de Brasil. Esta elección afecta solo al instalador; el idioma de la app se ajusta en la configuración rápida o en Configuración. El instalador también ofrece la opción **Iniciar con Windows**, desmarcada por defecto.
 
 ### Portable
 1. Descarga el `CyberPaste_<versión>_x64-portable.zip` más reciente desde [Releases](https://github.com/CyberGems/CyberPaste/releases/latest)
@@ -65,13 +65,13 @@ Para continuar:
 
 ## Primer arranque
 
-En el primer inicio con un perfil nuevo, CyberPaste abre una guía de bienvenida de tres pasos:
+En el primer inicio con un perfil nuevo, CyberPaste abre la configuración rápida de tres pasos:
 
 1. **Bienvenida**: elige el idioma de la interfaz, el tema y el tinte de acento
 2. **Vista y ejemplos**: elige **COMPACT** o **Completa** y si quieres incluir cinco clips de ejemplo en el idioma elegido
 3. **Listo**: revisa el atajo que abre CyberPaste y, si quieres, copia una frase de práctica para probar la captura
 
-Usa **Omitir** o el botón de cerrar para terminar antes; los perfiles existentes omiten la guía y la captura empieza al cerrarla. Al reabrirla, tu historial se conserva y no se vuelven a añadir clips de ejemplo. Para volver a abrir la guía, usa **Configuración → General → Guía de bienvenida → Mostrar guía**.
+Usa **Omitir** o el botón de cerrar para terminar antes; los perfiles existentes omiten la configuración rápida y la captura empieza al cerrarla. Al reabrirla, tu historial se conserva y no se vuelven a añadir clips de ejemplo. Para volver a abrirla, usa **Configuración → General → Configuración rápida → Mostrar configuración rápida**.
 
 ---
 

@@ -36,7 +36,7 @@ Until the package is published, use the NSIS installer or portable ZIP below. Th
 3. Follow the setup wizard
 4. Launch CyberPaste
 
-> The setup wizard asks for a language at startup: English, Spanish, German, French, Italian or Portuguese (Brazil). This choice affects the installer only; the app language is set in the welcome guide or Settings. The installer also offers an unchecked **Start with Windows** option.
+> The setup wizard asks for a language at startup: English, Spanish, German, French, Italian or Portuguese (Brazil). This choice affects the installer only; the app language is set in the quick setup or Settings. The installer also offers an unchecked **Start with Windows** option.
 
 ### Portable
 1. Download the latest `CyberPaste_<version>_x64-portable.zip` from [Releases](https://github.com/CyberGems/CyberPaste/releases/latest)
@@ -65,13 +65,13 @@ To continue:
 
 ## First run
 
-On the first launch with a new profile, CyberPaste opens a three-step welcome guide:
+On the first launch with a new profile, CyberPaste opens the three-step quick setup:
 
 1. **Welcome**: choose the interface language, theme and accent tint
 2. **View and sample clips**: choose **COMPACT** or **Full** and whether to include five sample clips in the chosen language
 3. **Ready**: review the shortcut that opens CyberPaste and optionally copy a practice phrase to test capture
 
-Use **Skip** or the close button to finish early; existing profiles skip the guide, and capture starts when the guide closes. On a replay, your history stays untouched and sample clips are not added again. To reopen the guide, use **Settings → General → Welcome guide → Show welcome guide**.
+Use **Skip** or the close button to finish early; existing profiles skip the quick setup, and capture starts when it closes. On a replay, your history stays untouched and sample clips are not added again. To reopen it, use **Settings → General → Quick setup → Show quick setup**.
 
 ---
 

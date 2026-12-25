@@ -10,7 +10,7 @@ Elige la situación en la que te reconoces, sigue dos o tres pasos y listo. Cada
 
 ## Primer inicio
 
-Un perfil nuevo abre una guía de bienvenida de tres pasos antes de que comience la captura. Los perfiles existentes abren su historial como siempre.
+Un perfil nuevo abre la configuración rápida de tres pasos antes de que comience la captura. Los perfiles existentes abren su historial como siempre.
 
 ### 1. Bienvenida
 
@@ -30,10 +30,10 @@ Consulta el atajo que abre CyberPaste desde cualquier aplicación y usa **Probar
 
 ![Paso final con atajo y copia de práctica](https://raw.githubusercontent.com/CyberGems/CyberPaste/main/docs/screenshots/onboarding-ready-es.png)
 
-### Omitir, cerrar o volver a la guía de bienvenida
+### Omitir, cerrar o volver a la configuración rápida
 
 - **Omitir**, el botón de cerrar, `Esc` y cerrar la ventana terminan la bienvenida e inician la captura de inmediato. Se guardan tus opciones de idioma, tema y vista; los clips de ejemplo solo se añaden al pulsar **Empezar** con la opción marcada.
-- Usa **Configuración → General → Guía de bienvenida → Mostrar guía** para volver a abrirla. Se muestra con tus opciones actuales, conserva tu historial y el estado de captura y fijación, y nunca vuelve a añadir clips de ejemplo.
+- Usa **Configuración → General → Configuración rápida → Mostrar configuración rápida** para volver a abrirla. Se muestra con tus opciones actuales, conserva tu historial y el estado de captura y fijación, y nunca vuelve a añadir clips de ejemplo.
 
 ---
 
