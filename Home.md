@@ -12,6 +12,10 @@ Here you can learn about the functions and detailed usage of CyberPaste.
 
 > New here? Start with [How do you use CyberPaste?](How-Do-You-Use) for simple everyday examples.
 
+![CyberPaste clipboard history grid with text, code, image and link cards plus category filters](images/main-en.png)
+
+*Clipboard history grid with text, code, image and link clips.*
+
 ---
 
 ## Key Features at a Glance

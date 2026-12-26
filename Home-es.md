@@ -12,6 +12,10 @@ Aquí puedes consultar las funciones y el uso detallado de CyberPaste.
 
 > ¿Es tu primera vez? Empieza por [¿Cómo se usa CyberPaste?](How-Do-You-Use-es) con ejemplos sencillos del día a día.
 
+![Cuadrícula del historial del portapapeles de CyberPaste con tarjetas de texto, código, imágenes y enlaces, además de filtros por categoría](images/main-es.png)
+
+*Cuadrícula del historial con clips de texto, código, imágenes y enlaces.*
+
 ---
 
 ## Funciones principales de un vistazo
