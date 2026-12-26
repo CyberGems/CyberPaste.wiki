@@ -4,6 +4,10 @@
 
 The clipboard engine is the core of CyberPaste. It monitors your clipboard, captures rich content, and stores everything in a local SQLite database for instant recall.
 
+![CyberPaste compact mode listing recent clips with a search bar and category filters](images/compact-en.png)
+
+*Compact clipboard list with search and category filters.*
+
 ---
 
 ## Content Types

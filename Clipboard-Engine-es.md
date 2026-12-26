@@ -4,6 +4,10 @@
 
 El motor del portapapeles es el núcleo de CyberPaste. Monitoriza tu portapapeles, captura contenido enriquecido y guarda todo en una base de datos SQLite local para recuperarlo al instante.
 
+![Modo compacto de CyberPaste con la lista de clips recientes, barra de búsqueda y filtros por categoría](images/compact-es.png)
+
+*Lista compacta del portapapeles con búsqueda y filtros por categoría.*
+
 ---
 
 ## Tipos de contenido
